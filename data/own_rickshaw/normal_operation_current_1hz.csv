@@ -1,0 +1,4321 @@
+time_s,current_A,corrected_current_A,state
+1,7.13,7.13,Driving
+2,8.27,8.27,Driving
+3,18.62,18.62,Driving
+4,8.81,8.81,Driving
+5,12.17,12.17,Driving
+6,8.15,8.15,Driving
+7,4.99,4.99,Driving
+8,6.60,6.60,Driving
+9,1.00,1.00,Driving
+10,1.04,1.04,Driving
+11,1.02,1.02,Driving
+12,0.87,0.87,Driving
+13,12.14,12.14,Driving
+14,15.99,15.99,Driving
+15,24.46,24.46,Driving
+16,14.88,14.88,Driving
+17,13.23,13.23,Driving
+18,9.44,9.44,Driving
+19,28.52,28.52,Driving
+20,16.95,16.95,Driving
+21,17.09,17.09,Driving
+22,14.18,14.18,Driving
+23,17.99,17.99,Driving
+24,1.00,1.00,Driving
+25,8.28,8.28,Driving
+26,8.88,8.88,Driving
+27,8.19,8.19,Driving
+28,0.60,0.00,Not driving
+29,0.38,0.00,Not driving
+30,11.90,11.90,Driving
+31,0.92,0.92,Driving
+32,0.97,0.97,Driving
+33,1.00,1.00,Driving
+34,1.00,1.00,Driving
+35,12.39,12.39,Driving
+36,23.43,23.43,Driving
+37,15.88,15.88,Driving
+38,14.87,14.87,Driving
+39,15.54,15.54,Driving
+40,16.73,16.73,Driving
+41,15.17,15.17,Driving
+42,13.69,13.69,Driving
+43,11.83,11.83,Driving
+44,10.61,10.61,Driving
+45,8.66,8.66,Driving
+46,7.60,7.60,Driving
+47,8.08,8.08,Driving
+48,7.67,7.67,Driving
+49,8.32,8.32,Driving
+50,8.27,8.27,Driving
+51,9.11,9.11,Driving
+52,8.98,8.98,Driving
+53,8.54,8.54,Driving
+54,10.56,10.56,Driving
+55,8.88,8.88,Driving
+56,1.09,1.09,Driving
+57,1.07,1.07,Driving
+58,1.04,1.04,Driving
+59,0.47,0.00,Not driving
+60,15.62,15.62,Driving
+61,12.32,12.32,Driving
+62,1.02,1.02,Driving
+63,1.03,1.03,Driving
+64,1.03,1.03,Driving
+65,1.03,1.03,Driving
+66,1.02,1.02,Driving
+67,1.07,1.07,Driving
+68,0.99,0.99,Driving
+69,0.99,0.99,Driving
+70,0.99,0.99,Driving
+71,0.95,0.95,Driving
+72,0.92,0.92,Driving
+73,0.84,0.00,Not driving
+74,0.76,0.00,Not driving
+75,11.29,11.29,Driving
+76,17.79,17.79,Driving
+77,19.71,19.71,Driving
+78,12.82,12.82,Driving
+79,18.36,18.36,Driving
+80,14.56,14.56,Driving
+81,10.25,10.25,Driving
+82,10.65,10.65,Driving
+83,11.18,11.18,Driving
+84,11.91,11.91,Driving
+85,7.53,7.53,Driving
+86,6.94,6.94,Driving
+87,6.12,6.12,Driving
+88,14.95,14.95,Driving
+89,27.45,27.45,Driving
+90,26.16,26.16,Driving
+91,17.92,17.92,Driving
+92,14.47,14.47,Driving
+93,23.57,23.57,Driving
+94,24.54,24.54,Driving
+95,24.09,24.09,Driving
+96,23.48,23.48,Driving
+97,22.95,22.95,Driving
+98,23.11,23.11,Driving
+99,23.48,23.48,Driving
+100,22.33,22.33,Driving
+101,20.28,20.28,Driving
+102,19.19,19.19,Driving
+103,0.78,0.00,Not driving
+104,0.79,0.00,Not driving
+105,16.79,16.79,Driving
+106,3.85,3.85,Driving
+107,23.19,23.19,Driving
+108,22.91,22.91,Driving
+109,22.33,22.33,Driving
+110,21.76,21.76,Driving
+111,20.55,20.55,Driving
+112,20.21,20.21,Driving
+113,19.16,19.16,Driving
+114,19.20,19.20,Driving
+115,18.31,18.31,Driving
+116,18.06,18.06,Driving
+117,16.44,16.44,Driving
+118,15.67,15.67,Driving
+119,1.04,1.04,Driving
+120,0.73,0.00,Not driving
+121,0.78,0.00,Not driving
+122,0.79,0.00,Not driving
+123,0.79,0.00,Not driving
+124,0.79,0.00,Not driving
+125,0.81,0.00,Not driving
+126,0.82,0.00,Not driving
+127,0.63,0.00,Not driving
+128,29.30,29.30,Driving
+129,24.46,24.46,Driving
+130,23.00,23.00,Driving
+131,20.12,20.12,Driving
+132,28.34,28.34,Driving
+133,27.58,27.58,Driving
+134,27.92,27.92,Driving
+135,26.69,26.69,Driving
+136,25.89,25.89,Driving
+137,27.46,27.46,Driving
+138,25.00,25.00,Driving
+139,23.03,23.03,Driving
+140,20.49,20.49,Driving
+141,18.63,18.63,Driving
+142,17.64,17.64,Driving
+143,17.44,17.44,Driving
+144,17.27,17.27,Driving
+145,17.58,17.58,Driving
+146,17.60,17.60,Driving
+147,16.79,16.79,Driving
+148,15.94,15.94,Driving
+149,16.13,16.13,Driving
+150,15.83,15.83,Driving
+151,12.14,12.14,Driving
+152,17.24,17.24,Driving
+153,16.44,16.44,Driving
+154,16.18,16.18,Driving
+155,0.76,0.00,Not driving
+156,0.76,0.00,Not driving
+157,0.78,0.00,Not driving
+158,0.29,0.00,Not driving
+159,8.36,8.36,Driving
+160,12.29,12.29,Driving
+161,13.05,13.05,Driving
+162,13.22,13.22,Driving
+163,16.49,16.49,Driving
+164,14.69,14.69,Driving
+165,14.14,14.14,Driving
+166,13.95,13.95,Driving
+167,13.28,13.28,Driving
+168,0.22,0.00,Not driving
+169,0.75,0.00,Not driving
+170,0.76,0.00,Not driving
+171,0.77,0.00,Not driving
+172,0.76,0.00,Not driving
+173,0.78,0.00,Not driving
+174,0.78,0.00,Not driving
+175,0.58,0.00,Not driving
+176,19.81,19.81,Driving
+177,28.02,28.02,Driving
+178,26.61,26.61,Driving
+179,22.02,22.02,Driving
+180,19.31,19.31,Driving
+181,17.74,17.74,Driving
+182,16.48,16.48,Driving
+183,21.68,21.68,Driving
+184,20.92,20.92,Driving
+185,20.27,20.27,Driving
+186,16.90,16.90,Driving
+187,18.82,18.82,Driving
+188,18.66,18.66,Driving
+189,22.81,22.81,Driving
+190,24.20,24.20,Driving
+191,24.12,24.12,Driving
+192,24.01,24.01,Driving
+193,22.45,22.45,Driving
+194,21.68,21.68,Driving
+195,0.34,0.00,Not driving
+196,0.73,0.00,Not driving
+197,0.73,0.00,Not driving
+198,9.29,9.29,Driving
+199,19.28,19.28,Driving
+200,19.82,19.82,Driving
+201,12.57,12.57,Driving
+202,15.58,15.58,Driving
+203,13.95,13.95,Driving
+204,0.69,0.00,Not driving
+205,0.70,0.00,Not driving
+206,0.70,0.00,Not driving
+207,0.70,0.00,Not driving
+208,0.52,0.00,Not driving
+209,12.32,12.32,Driving
+210,0.66,0.00,Not driving
+211,0.66,0.00,Not driving
+212,0.36,0.00,Not driving
+213,17.03,17.03,Driving
+214,15.27,15.27,Driving
+215,22.78,22.78,Driving
+216,22.82,22.82,Driving
+217,17.93,17.93,Driving
+218,18.99,18.99,Driving
+219,19.96,19.96,Driving
+220,14.75,14.75,Driving
+221,14.88,14.88,Driving
+222,14.06,14.06,Driving
+223,15.37,15.37,Driving
+224,0.68,0.00,Not driving
+225,0.63,0.00,Not driving
+226,23.65,23.65,Driving
+227,26.09,26.09,Driving
+228,25.82,25.82,Driving
+229,24.44,24.44,Driving
+230,22.43,22.43,Driving
+231,20.99,20.99,Driving
+232,19.44,19.44,Driving
+233,0.68,0.00,Not driving
+234,0.70,0.00,Not driving
+235,0.70,0.00,Not driving
+236,15.88,15.88,Driving
+237,16.37,16.37,Driving
+238,17.26,17.26,Driving
+239,26.41,26.41,Driving
+240,23.70,23.70,Driving
+241,20.87,20.87,Driving
+242,18.93,18.93,Driving
+243,20.39,20.39,Driving
+244,19.19,19.19,Driving
+245,15.61,15.61,Driving
+246,17.77,17.77,Driving
+247,16.92,16.92,Driving
+248,15.63,15.63,Driving
+249,0.70,0.00,Not driving
+250,0.70,0.00,Not driving
+251,0.70,0.00,Not driving
+252,0.70,0.00,Not driving
+253,0.70,0.00,Not driving
+254,0.70,0.00,Not driving
+255,0.38,0.00,Not driving
+256,3.80,3.80,Driving
+257,5.43,5.43,Driving
+258,7.33,7.33,Driving
+259,7.56,7.56,Driving
+260,10.80,10.80,Driving
+261,3.51,3.51,Driving
+262,0.66,0.00,Not driving
+263,1.49,1.49,Driving
+264,26.98,26.98,Driving
+265,24.02,24.02,Driving
+266,25.55,25.55,Driving
+267,26.33,26.33,Driving
+268,25.61,25.61,Driving
+269,26.85,26.85,Driving
+270,26.20,26.20,Driving
+271,26.58,26.58,Driving
+272,26.84,26.84,Driving
+273,28.01,28.01,Driving
+274,0.68,0.00,Not driving
+275,0.49,0.00,Not driving
+276,0.38,0.00,Not driving
+277,2.24,2.24,Driving
+278,22.29,22.29,Driving
+279,22.40,22.40,Driving
+280,21.00,21.00,Driving
+281,0.73,0.00,Not driving
+282,0.76,0.00,Not driving
+283,0.79,0.00,Not driving
+284,0.82,0.00,Not driving
+285,0.82,0.00,Not driving
+286,0.84,0.00,Not driving
+287,0.76,0.00,Not driving
+288,0.73,0.00,Not driving
+289,0.73,0.00,Not driving
+290,0.73,0.00,Not driving
+291,0.74,0.00,Not driving
+292,0.73,0.00,Not driving
+293,0.74,0.00,Not driving
+294,0.76,0.00,Not driving
+295,0.75,0.00,Not driving
+296,0.75,0.00,Not driving
+297,0.75,0.00,Not driving
+298,0.75,0.00,Not driving
+299,0.76,0.00,Not driving
+300,0.76,0.00,Not driving
+301,27.81,27.81,Driving
+302,26.98,26.98,Driving
+303,25.21,25.21,Driving
+304,23.96,23.96,Driving
+305,25.16,25.16,Driving
+306,27.05,27.05,Driving
+307,19.27,19.27,Driving
+308,6.82,6.82,Driving
+309,1.08,1.08,Driving
+310,22.45,22.45,Driving
+311,20.25,20.25,Driving
+312,29.34,29.34,Driving
+313,16.28,16.28,Driving
+314,16.96,16.96,Driving
+315,17.67,17.67,Driving
+316,17.65,17.65,Driving
+317,9.77,9.77,Driving
+318,0.78,0.00,Not driving
+319,0.79,0.00,Not driving
+320,0.03,0.00,Not driving
+321,10.01,10.01,Driving
+322,11.82,11.82,Driving
+323,0.70,0.00,Not driving
+324,0.76,0.00,Not driving
+325,0.77,0.00,Not driving
+326,0.78,0.00,Not driving
+327,0.77,0.00,Not driving
+328,0.77,0.00,Not driving
+329,2.15,2.15,Driving
+330,0.19,0.00,Not driving
+331,24.21,24.21,Driving
+332,25.80,25.80,Driving
+333,16.69,16.69,Driving
+334,22.41,22.41,Driving
+335,16.93,16.93,Driving
+336,19.67,19.67,Driving
+337,17.37,17.37,Driving
+338,22.47,22.47,Driving
+339,25.65,25.65,Driving
+340,20.90,20.90,Driving
+341,18.44,18.44,Driving
+342,17.13,17.13,Driving
+343,17.98,17.98,Driving
+344,16.56,16.56,Driving
+345,19.11,19.11,Driving
+346,19.44,19.44,Driving
+347,19.62,19.62,Driving
+348,18.79,18.79,Driving
+349,17.38,17.38,Driving
+350,13.92,13.92,Driving
+351,17.41,17.41,Driving
+352,16.02,16.02,Driving
+353,16.05,16.05,Driving
+354,14.30,14.30,Driving
+355,16.11,16.11,Driving
+356,14.77,14.77,Driving
+357,13.99,13.99,Driving
+358,14.66,14.66,Driving
+359,13.52,13.52,Driving
+360,12.80,12.80,Driving
+361,13.83,13.83,Driving
+362,14.07,14.07,Driving
+363,14.41,14.41,Driving
+364,13.01,13.01,Driving
+365,13.98,13.98,Driving
+366,13.56,13.56,Driving
+367,12.68,12.68,Driving
+368,15.49,15.49,Driving
+369,22.95,22.95,Driving
+370,21.20,21.20,Driving
+371,20.80,20.80,Driving
+372,19.61,19.61,Driving
+373,28.88,28.88,Driving
+374,18.99,18.99,Driving
+375,18.80,18.80,Driving
+376,18.68,18.68,Driving
+377,17.24,17.24,Driving
+378,17.47,17.47,Driving
+379,17.54,17.54,Driving
+380,0.13,0.00,Not driving
+381,0.65,0.00,Not driving
+382,0.78,0.00,Not driving
+383,0.70,0.00,Not driving
+384,0.71,0.00,Not driving
+385,0.73,0.00,Not driving
+386,0.72,0.00,Not driving
+387,0.72,0.00,Not driving
+388,0.72,0.00,Not driving
+389,0.73,0.00,Not driving
+390,0.72,0.00,Not driving
+391,0.70,0.00,Not driving
+392,0.06,0.00,Not driving
+393,16.72,16.72,Driving
+394,20.02,20.02,Driving
+395,19.41,19.41,Driving
+396,18.60,18.60,Driving
+397,12.76,12.76,Driving
+398,18.89,18.89,Driving
+399,22.73,22.73,Driving
+400,20.99,20.99,Driving
+401,20.20,20.20,Driving
+402,18.93,18.93,Driving
+403,14.24,14.24,Driving
+404,13.61,13.61,Driving
+405,12.23,12.23,Driving
+406,10.01,10.01,Driving
+407,0.62,0.00,Not driving
+408,0.70,0.00,Not driving
+409,17.36,17.36,Driving
+410,24.64,24.64,Driving
+411,20.29,20.29,Driving
+412,3.64,3.64,Driving
+413,16.50,16.50,Driving
+414,27.85,27.85,Driving
+415,0.80,0.00,Not driving
+416,0.70,0.00,Not driving
+417,0.70,0.00,Not driving
+418,0.70,0.00,Not driving
+419,0.70,0.00,Not driving
+420,0.70,0.00,Not driving
+421,0.69,0.00,Not driving
+422,0.69,0.00,Not driving
+423,19.75,19.75,Driving
+424,13.56,13.56,Driving
+425,19.98,19.98,Driving
+426,11.73,11.73,Driving
+427,0.68,0.00,Not driving
+428,4.85,4.85,Driving
+429,0.01,0.00,Not driving
+430,10.19,10.19,Driving
+431,20.91,20.91,Driving
+432,3.03,3.03,Driving
+433,0.67,0.00,Not driving
+434,0.51,0.00,Not driving
+435,0.33,0.00,Not driving
+436,10.67,10.67,Driving
+437,0.66,0.00,Not driving
+438,23.69,23.69,Driving
+439,27.74,27.74,Driving
+440,27.34,27.34,Driving
+441,29.36,29.36,Driving
+442,28.87,28.87,Driving
+443,28.18,28.18,Driving
+444,27.19,27.19,Driving
+445,25.05,25.05,Driving
+446,19.78,19.78,Driving
+447,23.83,23.83,Driving
+448,21.88,21.88,Driving
+449,18.88,18.88,Driving
+450,28.09,28.09,Driving
+451,21.64,21.64,Driving
+452,16.38,16.38,Driving
+453,0.27,0.00,Not driving
+454,0.66,0.00,Not driving
+455,0.09,0.00,Not driving
+456,1.47,1.47,Driving
+457,16.50,16.50,Driving
+458,27.31,27.31,Driving
+459,26.03,26.03,Driving
+460,22.26,22.26,Driving
+461,22.03,22.03,Driving
+462,0.68,0.00,Not driving
+463,0.69,0.00,Not driving
+464,0.70,0.00,Not driving
+465,0.91,0.91,Driving
+466,19.88,19.88,Driving
+467,17.99,17.99,Driving
+468,17.14,17.14,Driving
+469,19.69,19.69,Driving
+470,25.03,25.03,Driving
+471,21.34,21.34,Driving
+472,19.61,19.61,Driving
+473,18.06,18.06,Driving
+474,17.14,17.14,Driving
+475,0.73,0.00,Not driving
+476,0.70,0.00,Not driving
+477,0.69,0.00,Not driving
+478,0.66,0.00,Not driving
+479,0.68,0.00,Not driving
+480,0.64,0.00,Not driving
+481,0.92,0.92,Driving
+482,11.41,11.41,Driving
+483,27.70,27.70,Driving
+484,0.66,0.00,Not driving
+485,0.68,0.00,Not driving
+486,0.69,0.00,Not driving
+487,0.70,0.00,Not driving
+488,0.70,0.00,Not driving
+489,0.69,0.00,Not driving
+490,22.65,22.65,Driving
+491,19.65,19.65,Driving
+492,20.05,20.05,Driving
+493,27.17,27.17,Driving
+494,17.39,17.39,Driving
+495,13.41,13.41,Driving
+496,29.34,29.34,Driving
+497,28.42,28.42,Driving
+498,20.22,20.22,Driving
+499,0.04,0.00,Not driving
+500,16.85,16.85,Driving
+501,18.51,18.51,Driving
+502,15.39,15.39,Driving
+503,24.48,24.48,Driving
+504,13.38,13.38,Driving
+505,8.06,8.06,Driving
+506,27.13,27.13,Driving
+507,16.98,16.98,Driving
+508,25.24,25.24,Driving
+509,27.83,27.83,Driving
+510,26.90,26.90,Driving
+511,24.13,24.13,Driving
+512,22.91,22.91,Driving
+513,22.07,22.07,Driving
+514,27.20,27.20,Driving
+515,20.44,20.44,Driving
+516,19.31,19.31,Driving
+517,18.60,18.60,Driving
+518,18.28,18.28,Driving
+519,18.23,18.23,Driving
+520,19.44,19.44,Driving
+521,1.10,1.10,Driving
+522,0.49,0.00,Not driving
+523,0.36,0.00,Not driving
+524,0.18,0.00,Not driving
+525,0.68,0.00,Not driving
+526,0.61,0.00,Not driving
+527,8.72,8.72,Driving
+528,18.39,18.39,Driving
+529,13.45,13.45,Driving
+530,14.34,14.34,Driving
+531,23.27,23.27,Driving
+532,21.99,21.99,Driving
+533,21.48,21.48,Driving
+534,20.72,20.72,Driving
+535,19.06,19.06,Driving
+536,17.95,17.95,Driving
+537,18.60,18.60,Driving
+538,18.26,18.26,Driving
+539,0.67,0.00,Not driving
+540,0.69,0.00,Not driving
+541,0.48,0.00,Not driving
+542,4.20,4.20,Driving
+543,16.17,16.17,Driving
+544,19.28,19.28,Driving
+545,0.69,0.00,Not driving
+546,0.69,0.00,Not driving
+547,0.69,0.00,Not driving
+548,0.69,0.00,Not driving
+549,0.68,0.00,Not driving
+550,0.69,0.00,Not driving
+551,0.68,0.00,Not driving
+552,15.08,15.08,Driving
+553,12.08,12.08,Driving
+554,9.39,9.39,Driving
+555,9.03,9.03,Driving
+556,9.35,9.35,Driving
+557,9.76,9.76,Driving
+558,9.36,9.36,Driving
+559,2.51,2.51,Driving
+560,9.78,9.78,Driving
+561,15.72,15.72,Driving
+562,28.89,28.89,Driving
+563,12.34,12.34,Driving
+564,19.73,19.73,Driving
+565,15.53,15.53,Driving
+566,18.38,18.38,Driving
+567,11.41,11.41,Driving
+568,8.64,8.64,Driving
+569,13.62,13.62,Driving
+570,27.58,27.58,Driving
+571,27.45,27.45,Driving
+572,27.70,27.70,Driving
+573,27.58,27.58,Driving
+574,0.70,0.00,Not driving
+575,0.70,0.00,Not driving
+576,0.70,0.00,Not driving
+577,0.69,0.00,Not driving
+578,0.70,0.00,Not driving
+579,0.69,0.00,Not driving
+580,0.41,0.00,Not driving
+581,14.64,14.64,Driving
+582,14.23,14.23,Driving
+583,12.34,12.34,Driving
+584,13.14,13.14,Driving
+585,16.09,16.09,Driving
+586,15.35,15.35,Driving
+587,15.04,15.04,Driving
+588,16.23,16.23,Driving
+589,15.23,15.23,Driving
+590,14.80,14.80,Driving
+591,14.42,14.42,Driving
+592,13.25,13.25,Driving
+593,27.22,27.22,Driving
+594,20.67,20.67,Driving
+595,19.39,19.39,Driving
+596,14.89,14.89,Driving
+597,17.31,17.31,Driving
+598,17.13,17.13,Driving
+599,9.27,9.27,Driving
+600,5.73,5.73,Driving
+601,7.96,7.96,Driving
+602,8.92,8.92,Driving
+603,0.76,0.00,Not driving
+604,0.67,0.00,Not driving
+605,0.67,0.00,Not driving
+606,0.67,0.00,Not driving
+607,0.70,0.00,Not driving
+608,0.51,0.00,Not driving
+609,30.50,30.50,Driving
+610,22.47,22.47,Driving
+611,20.46,20.46,Driving
+612,14.89,14.89,Driving
+613,13.65,13.65,Driving
+614,20.46,20.46,Driving
+615,19.89,19.89,Driving
+616,14.49,14.49,Driving
+617,14.94,14.94,Driving
+618,13.36,13.36,Driving
+619,17.49,17.49,Driving
+620,16.90,16.90,Driving
+621,15.03,15.03,Driving
+622,12.66,12.66,Driving
+623,12.59,12.59,Driving
+624,5.80,5.80,Driving
+625,2.95,2.95,Driving
+626,5.85,5.85,Driving
+627,0.58,0.00,Not driving
+628,3.11,3.11,Driving
+629,0.61,0.00,Not driving
+630,0.69,0.00,Not driving
+631,0.24,0.00,Not driving
+632,0.16,0.00,Not driving
+633,0.90,0.90,Driving
+634,0.67,0.00,Not driving
+635,0.69,0.00,Not driving
+636,0.68,0.00,Not driving
+637,0.70,0.00,Not driving
+638,0.72,0.00,Not driving
+639,13.85,13.85,Driving
+640,9.30,9.30,Driving
+641,11.79,11.79,Driving
+642,12.97,12.97,Driving
+643,11.05,11.05,Driving
+644,11.86,11.86,Driving
+645,12.97,12.97,Driving
+646,14.20,14.20,Driving
+647,11.24,11.24,Driving
+648,15.14,15.14,Driving
+649,15.77,15.77,Driving
+650,12.48,12.48,Driving
+651,0.19,0.00,Not driving
+652,6.79,6.79,Driving
+653,13.66,13.66,Driving
+654,16.13,16.13,Driving
+655,17.54,17.54,Driving
+656,16.87,16.87,Driving
+657,15.25,15.25,Driving
+658,13.43,13.43,Driving
+659,14.21,14.21,Driving
+660,11.39,11.39,Driving
+661,14.31,14.31,Driving
+662,13.62,13.62,Driving
+663,12.94,12.94,Driving
+664,15.97,15.97,Driving
+665,11.54,11.54,Driving
+666,13.36,13.36,Driving
+667,20.52,20.52,Driving
+668,18.73,18.73,Driving
+669,18.14,18.14,Driving
+670,17.71,17.71,Driving
+671,19.95,19.95,Driving
+672,20.91,20.91,Driving
+673,21.43,21.43,Driving
+674,20.15,20.15,Driving
+675,18.43,18.43,Driving
+676,3.77,3.77,Driving
+677,7.97,7.97,Driving
+678,15.49,15.49,Driving
+679,16.41,16.41,Driving
+680,15.69,15.69,Driving
+681,17.00,17.00,Driving
+682,17.13,17.13,Driving
+683,13.95,13.95,Driving
+684,15.41,15.41,Driving
+685,15.47,15.47,Driving
+686,13.89,13.89,Driving
+687,12.36,12.36,Driving
+688,10.64,10.64,Driving
+689,11.58,11.58,Driving
+690,12.26,12.26,Driving
+691,12.57,12.57,Driving
+692,5.11,5.11,Driving
+693,0.87,0.87,Driving
+694,0.88,0.88,Driving
+695,0.69,0.00,Not driving
+696,0.88,0.88,Driving
+697,0.88,0.88,Driving
+698,0.88,0.88,Driving
+699,0.88,0.88,Driving
+700,0.88,0.88,Driving
+701,0.88,0.88,Driving
+702,0.85,0.00,Not driving
+703,0.82,0.00,Not driving
+704,0.80,0.00,Not driving
+705,0.79,0.00,Not driving
+706,0.82,0.00,Not driving
+707,0.88,0.88,Driving
+708,0.67,0.00,Not driving
+709,7.96,7.96,Driving
+710,10.43,10.43,Driving
+711,8.64,8.64,Driving
+712,1.83,1.83,Driving
+713,2.11,2.11,Driving
+714,0.86,0.86,Driving
+715,0.88,0.88,Driving
+716,0.76,0.00,Not driving
+717,0.79,0.00,Not driving
+718,12.32,12.32,Driving
+719,10.29,10.29,Driving
+720,10.84,10.84,Driving
+721,8.90,8.90,Driving
+722,9.28,9.28,Driving
+723,8.20,8.20,Driving
+724,9.54,9.54,Driving
+725,9.57,9.57,Driving
+726,14.80,14.80,Driving
+727,10.63,10.63,Driving
+728,14.78,14.78,Driving
+729,12.54,12.54,Driving
+730,12.54,12.54,Driving
+731,13.45,13.45,Driving
+732,15.81,15.81,Driving
+733,13.15,13.15,Driving
+734,13.19,13.19,Driving
+735,11.02,11.02,Driving
+736,10.44,10.44,Driving
+737,19.36,19.36,Driving
+738,0.23,0.00,Not driving
+739,21.30,21.30,Driving
+740,18.58,18.58,Driving
+741,16.51,16.51,Driving
+742,6.46,6.46,Driving
+743,15.57,15.57,Driving
+744,18.58,18.58,Driving
+745,18.50,18.50,Driving
+746,14.68,14.68,Driving
+747,15.33,15.33,Driving
+748,20.20,20.20,Driving
+749,4.66,4.66,Driving
+750,12.81,12.81,Driving
+751,12.13,12.13,Driving
+752,9.70,9.70,Driving
+753,14.35,14.35,Driving
+754,13.69,13.69,Driving
+755,14.96,14.96,Driving
+756,4.06,4.06,Driving
+757,1.62,1.62,Driving
+758,4.19,4.19,Driving
+759,6.44,6.44,Driving
+760,13.38,13.38,Driving
+761,14.91,14.91,Driving
+762,15.40,15.40,Driving
+763,19.01,19.01,Driving
+764,17.74,17.74,Driving
+765,12.72,12.72,Driving
+766,10.68,10.68,Driving
+767,29.26,29.26,Driving
+768,1.89,1.89,Driving
+769,19.63,19.63,Driving
+770,16.93,16.93,Driving
+771,15.60,15.60,Driving
+772,18.80,18.80,Driving
+773,16.74,16.74,Driving
+774,15.26,15.26,Driving
+775,18.20,18.20,Driving
+776,15.39,15.39,Driving
+777,16.57,16.57,Driving
+778,15.91,15.91,Driving
+779,15.39,15.39,Driving
+780,0.58,0.00,Not driving
+781,0.50,0.00,Not driving
+782,0.90,0.90,Driving
+783,0.91,0.91,Driving
+784,0.94,0.94,Driving
+785,0.50,0.00,Not driving
+786,9.21,9.21,Driving
+787,0.91,0.91,Driving
+788,0.92,0.92,Driving
+789,21.17,21.17,Driving
+790,13.47,13.47,Driving
+791,11.14,11.14,Driving
+792,14.38,14.38,Driving
+793,15.79,15.79,Driving
+794,11.59,11.59,Driving
+795,18.20,18.20,Driving
+796,17.43,17.43,Driving
+797,15.60,15.60,Driving
+798,18.38,18.38,Driving
+799,16.91,16.91,Driving
+800,15.70,15.70,Driving
+801,16.86,16.86,Driving
+802,20.66,20.66,Driving
+803,14.63,14.63,Driving
+804,20.48,20.48,Driving
+805,27.30,27.30,Driving
+806,27.48,27.48,Driving
+807,20.31,20.31,Driving
+808,0.83,0.00,Not driving
+809,0.91,0.91,Driving
+810,0.91,0.91,Driving
+811,0.94,0.94,Driving
+812,0.56,0.00,Not driving
+813,0.49,0.00,Not driving
+814,0.94,0.94,Driving
+815,0.93,0.93,Driving
+816,0.33,0.00,Not driving
+817,0.68,0.00,Not driving
+818,11.49,11.49,Driving
+819,17.46,17.46,Driving
+820,16.19,16.19,Driving
+821,15.33,15.33,Driving
+822,0.70,0.00,Not driving
+823,0.79,0.00,Not driving
+824,0.83,0.00,Not driving
+825,0.62,0.00,Not driving
+826,0.85,0.00,Not driving
+827,0.68,0.00,Not driving
+828,0.66,0.00,Not driving
+829,0.67,0.00,Not driving
+830,0.70,0.00,Not driving
+831,10.69,10.69,Driving
+832,14.17,14.17,Driving
+833,8.49,8.49,Driving
+834,15.81,15.81,Driving
+835,17.20,17.20,Driving
+836,12.36,12.36,Driving
+837,11.75,11.75,Driving
+838,9.51,9.51,Driving
+839,0.54,0.00,Not driving
+840,0.26,0.00,Not driving
+841,0.09,0.00,Not driving
+842,0.13,0.00,Not driving
+843,0.06,0.00,Not driving
+844,5.95,5.95,Driving
+845,8.22,8.22,Driving
+846,6.40,6.40,Driving
+847,9.14,9.14,Driving
+848,8.40,8.40,Driving
+849,7.23,7.23,Driving
+850,11.92,11.92,Driving
+851,5.56,5.56,Driving
+852,9.96,9.96,Driving
+853,0.83,0.00,Not driving
+854,0.83,0.00,Not driving
+855,0.63,0.00,Not driving
+856,0.44,0.00,Not driving
+857,0.66,0.00,Not driving
+858,0.20,0.00,Not driving
+859,14.83,14.83,Driving
+860,0.45,0.00,Not driving
+861,0.15,0.00,Not driving
+862,0.76,0.00,Not driving
+863,0.79,0.00,Not driving
+864,0.86,0.86,Driving
+865,0.31,0.00,Not driving
+866,0.76,0.00,Not driving
+867,0.75,0.00,Not driving
+868,0.85,0.00,Not driving
+869,0.29,0.00,Not driving
+870,13.14,13.14,Driving
+871,9.70,9.70,Driving
+872,11.56,11.56,Driving
+873,15.67,15.67,Driving
+874,18.42,18.42,Driving
+875,12.99,12.99,Driving
+876,14.83,14.83,Driving
+877,15.73,15.73,Driving
+878,12.86,12.86,Driving
+879,20.03,20.03,Driving
+880,18.21,18.21,Driving
+881,15.88,15.88,Driving
+882,12.97,12.97,Driving
+883,15.14,15.14,Driving
+884,16.99,16.99,Driving
+885,15.62,15.62,Driving
+886,13.35,13.35,Driving
+887,14.68,14.68,Driving
+888,14.00,14.00,Driving
+889,14.12,14.12,Driving
+890,14.15,14.15,Driving
+891,8.66,8.66,Driving
+892,14.47,14.47,Driving
+893,14.85,14.85,Driving
+894,19.56,19.56,Driving
+895,10.84,10.84,Driving
+896,0.85,0.00,Not driving
+897,0.86,0.86,Driving
+898,0.85,0.00,Not driving
+899,0.85,0.00,Not driving
+900,0.84,0.00,Not driving
+901,0.69,0.00,Not driving
+902,0.83,0.00,Not driving
+903,0.35,0.00,Not driving
+904,0.09,0.00,Not driving
+905,17.32,17.32,Driving
+906,13.01,13.01,Driving
+907,11.36,11.36,Driving
+908,8.36,8.36,Driving
+909,9.89,9.89,Driving
+910,8.19,8.19,Driving
+911,10.78,10.78,Driving
+912,14.28,14.28,Driving
+913,13.95,13.95,Driving
+914,13.59,13.59,Driving
+915,16.76,16.76,Driving
+916,15.75,15.75,Driving
+917,14.00,14.00,Driving
+918,11.95,11.95,Driving
+919,10.91,10.91,Driving
+920,13.01,13.01,Driving
+921,17.75,17.75,Driving
+922,19.84,19.84,Driving
+923,0.62,0.00,Not driving
+924,0.87,0.87,Driving
+925,0.87,0.87,Driving
+926,0.87,0.87,Driving
+927,0.70,0.00,Not driving
+928,0.23,0.00,Not driving
+929,9.95,9.95,Driving
+930,12.01,12.01,Driving
+931,11.83,11.83,Driving
+932,7.62,7.62,Driving
+933,0.85,0.00,Not driving
+934,0.84,0.00,Not driving
+935,0.84,0.00,Not driving
+936,0.87,0.87,Driving
+937,0.87,0.87,Driving
+938,0.89,0.89,Driving
+939,0.89,0.89,Driving
+940,0.78,0.00,Not driving
+941,0.58,0.00,Not driving
+942,0.59,0.00,Not driving
+943,0.84,0.00,Not driving
+944,0.92,0.92,Driving
+945,0.89,0.89,Driving
+946,14.70,14.70,Driving
+947,12.76,12.76,Driving
+948,14.80,14.80,Driving
+949,14.80,14.80,Driving
+950,12.97,12.97,Driving
+951,13.59,13.59,Driving
+952,16.32,16.32,Driving
+953,9.51,9.51,Driving
+954,12.46,12.46,Driving
+955,10.96,10.96,Driving
+956,10.78,10.78,Driving
+957,15.56,15.56,Driving
+958,14.58,14.58,Driving
+959,14.07,14.07,Driving
+960,15.03,15.03,Driving
+961,19.26,19.26,Driving
+962,14.16,14.16,Driving
+963,28.07,28.07,Driving
+964,18.23,18.23,Driving
+965,17.35,17.35,Driving
+966,16.71,16.71,Driving
+967,15.62,15.62,Driving
+968,13.89,13.89,Driving
+969,13.04,13.04,Driving
+970,13.14,13.14,Driving
+971,16.10,16.10,Driving
+972,14.46,14.46,Driving
+973,0.15,0.00,Not driving
+974,0.85,0.00,Not driving
+975,0.87,0.87,Driving
+976,0.89,0.89,Driving
+977,0.62,0.00,Not driving
+978,29.12,29.12,Driving
+979,27.29,27.29,Driving
+980,19.57,19.57,Driving
+981,12.63,12.63,Driving
+982,11.98,11.98,Driving
+983,11.16,11.16,Driving
+984,13.91,13.91,Driving
+985,12.92,12.92,Driving
+986,5.34,5.34,Driving
+987,3.39,3.39,Driving
+988,7.91,7.91,Driving
+989,8.65,8.65,Driving
+990,13.03,13.03,Driving
+991,17.30,17.30,Driving
+992,15.82,15.82,Driving
+993,14.65,14.65,Driving
+994,16.73,16.73,Driving
+995,14.54,14.54,Driving
+996,16.43,16.43,Driving
+997,9.95,9.95,Driving
+998,5.70,5.70,Driving
+999,16.15,16.15,Driving
+1000,12.25,12.25,Driving
+1001,15.41,15.41,Driving
+1002,12.67,12.67,Driving
+1003,15.67,15.67,Driving
+1004,0.14,0.00,Not driving
+1005,0.85,0.00,Not driving
+1006,0.68,0.00,Not driving
+1007,0.86,0.86,Driving
+1008,0.86,0.86,Driving
+1009,0.87,0.87,Driving
+1010,0.87,0.87,Driving
+1011,0.89,0.89,Driving
+1012,0.88,0.88,Driving
+1013,0.88,0.88,Driving
+1014,0.87,0.87,Driving
+1015,0.90,0.90,Driving
+1016,0.92,0.92,Driving
+1017,0.92,0.92,Driving
+1018,0.94,0.94,Driving
+1019,0.98,0.98,Driving
+1020,1.02,1.02,Driving
+1021,12.19,12.19,Driving
+1022,24.24,24.24,Driving
+1023,14.61,14.61,Driving
+1024,17.53,17.53,Driving
+1025,14.58,14.58,Driving
+1026,17.64,17.64,Driving
+1027,20.75,20.75,Driving
+1028,22.54,22.54,Driving
+1029,8.78,8.78,Driving
+1030,7.33,7.33,Driving
+1031,0.60,0.00,Not driving
+1032,1.07,1.07,Driving
+1033,1.08,1.08,Driving
+1034,0.71,0.00,Not driving
+1035,21.44,21.44,Driving
+1036,22.39,22.39,Driving
+1037,18.26,18.26,Driving
+1038,17.23,17.23,Driving
+1039,15.79,15.79,Driving
+1040,24.03,24.03,Driving
+1041,28.74,28.74,Driving
+1042,22.25,22.25,Driving
+1043,23.06,23.06,Driving
+1044,30.45,30.45,Driving
+1045,8.10,8.10,Driving
+1046,2.71,2.71,Driving
+1047,13.62,13.62,Driving
+1048,11.32,11.32,Driving
+1049,1.08,1.08,Driving
+1050,1.09,1.09,Driving
+1051,1.08,1.08,Driving
+1052,0.03,0.00,Not driving
+1053,14.80,14.80,Driving
+1054,23.55,23.55,Driving
+1055,18.03,18.03,Driving
+1056,13.99,13.99,Driving
+1057,2.92,2.92,Driving
+1058,6.53,6.53,Driving
+1059,8.44,8.44,Driving
+1060,0.57,0.00,Not driving
+1061,9.39,9.39,Driving
+1062,17.60,17.60,Driving
+1063,1.15,1.15,Driving
+1064,8.03,8.03,Driving
+1065,16.22,16.22,Driving
+1066,17.79,17.79,Driving
+1067,22.49,22.49,Driving
+1068,21.54,21.54,Driving
+1069,21.77,21.77,Driving
+1070,27.72,27.72,Driving
+1071,26.40,26.40,Driving
+1072,15.73,15.73,Driving
+1073,0.22,0.00,Not driving
+1074,8.08,8.08,Driving
+1075,7.59,7.59,Driving
+1076,12.37,12.37,Driving
+1077,19.70,19.70,Driving
+1078,20.49,20.49,Driving
+1079,17.31,17.31,Driving
+1080,0.69,0.00,Not driving
+1081,1.50,1.50,Driving
+1082,1.10,1.10,Driving
+1083,1.10,1.10,Driving
+1084,1.10,1.10,Driving
+1085,1.10,1.10,Driving
+1086,1.10,1.10,Driving
+1087,0.84,0.00,Not driving
+1088,29.69,29.69,Driving
+1089,28.53,28.53,Driving
+1090,18.21,18.21,Driving
+1091,1.06,1.06,Driving
+1092,1.10,1.10,Driving
+1093,1.10,1.10,Driving
+1094,20.52,20.52,Driving
+1095,22.63,22.63,Driving
+1096,17.17,17.17,Driving
+1097,16.62,16.62,Driving
+1098,17.88,17.88,Driving
+1099,14.03,14.03,Driving
+1100,1.09,1.09,Driving
+1101,1.08,1.08,Driving
+1102,7.78,7.78,Driving
+1103,16.02,16.02,Driving
+1104,12.48,12.48,Driving
+1105,15.39,15.39,Driving
+1106,16.15,16.15,Driving
+1107,12.23,12.23,Driving
+1108,20.80,20.80,Driving
+1109,15.25,15.25,Driving
+1110,15.05,15.05,Driving
+1111,17.12,17.12,Driving
+1112,13.00,13.00,Driving
+1113,11.30,11.30,Driving
+1114,9.78,9.78,Driving
+1115,12.78,12.78,Driving
+1116,12.95,12.95,Driving
+1117,14.59,14.59,Driving
+1118,19.88,19.88,Driving
+1119,16.70,16.70,Driving
+1120,9.79,9.79,Driving
+1121,9.08,9.08,Driving
+1122,11.23,11.23,Driving
+1123,12.37,12.37,Driving
+1124,10.84,10.84,Driving
+1125,11.85,11.85,Driving
+1126,12.94,12.94,Driving
+1127,11.38,11.38,Driving
+1128,10.81,10.81,Driving
+1129,0.14,0.00,Not driving
+1130,4.62,4.62,Driving
+1131,6.15,6.15,Driving
+1132,7.42,7.42,Driving
+1133,1.06,1.06,Driving
+1134,1.07,1.07,Driving
+1135,1.07,1.07,Driving
+1136,1.07,1.07,Driving
+1137,1.07,1.07,Driving
+1138,1.07,1.07,Driving
+1139,1.07,1.07,Driving
+1140,1.06,1.06,Driving
+1141,0.70,0.00,Not driving
+1142,27.38,27.38,Driving
+1143,17.70,17.70,Driving
+1144,17.64,17.64,Driving
+1145,15.89,15.89,Driving
+1146,16.95,16.95,Driving
+1147,15.05,15.05,Driving
+1148,16.61,16.61,Driving
+1149,13.54,13.54,Driving
+1150,11.81,11.81,Driving
+1151,12.32,12.32,Driving
+1152,12.14,12.14,Driving
+1153,10.53,10.53,Driving
+1154,12.29,12.29,Driving
+1155,12.37,12.37,Driving
+1156,8.25,8.25,Driving
+1157,1.04,1.04,Driving
+1158,1.04,1.04,Driving
+1159,1.04,1.04,Driving
+1160,1.04,1.04,Driving
+1161,1.04,1.04,Driving
+1162,1.04,1.04,Driving
+1163,1.04,1.04,Driving
+1164,1.04,1.04,Driving
+1165,0.99,0.99,Driving
+1166,27.68,27.68,Driving
+1167,19.11,19.11,Driving
+1168,13.60,13.60,Driving
+1169,9.95,9.95,Driving
+1170,8.35,8.35,Driving
+1171,0.06,0.00,Not driving
+1172,1.04,1.04,Driving
+1173,1.04,1.04,Driving
+1174,1.05,1.05,Driving
+1175,1.02,1.02,Driving
+1176,0.83,0.00,Not driving
+1177,0.82,0.00,Not driving
+1178,0.16,0.00,Not driving
+1179,16.36,16.36,Driving
+1180,8.40,8.40,Driving
+1181,20.10,20.10,Driving
+1182,14.32,14.32,Driving
+1183,25.98,25.98,Driving
+1184,15.41,15.41,Driving
+1185,6.98,6.98,Driving
+1186,10.31,10.31,Driving
+1187,1.02,1.02,Driving
+1188,1.04,1.04,Driving
+1189,1.04,1.04,Driving
+1190,1.04,1.04,Driving
+1191,1.04,1.04,Driving
+1192,1.04,1.04,Driving
+1193,1.02,1.02,Driving
+1194,1.02,1.02,Driving
+1195,1.03,1.03,Driving
+1196,1.02,1.02,Driving
+1197,1.02,1.02,Driving
+1198,1.02,1.02,Driving
+1199,1.02,1.02,Driving
+1200,11.85,11.85,Driving
+1201,4.05,4.05,Driving
+1202,19.84,19.84,Driving
+1203,13.08,13.08,Driving
+1204,13.64,13.64,Driving
+1205,15.52,15.52,Driving
+1206,19.08,19.08,Driving
+1207,15.33,15.33,Driving
+1208,13.72,13.72,Driving
+1209,11.95,11.95,Driving
+1210,15.93,15.93,Driving
+1211,11.75,11.75,Driving
+1212,0.97,0.97,Driving
+1213,0.99,0.99,Driving
+1214,1.08,1.08,Driving
+1215,1.00,1.00,Driving
+1216,0.99,0.99,Driving
+1217,14.00,14.00,Driving
+1218,0.99,0.99,Driving
+1219,1.00,1.00,Driving
+1220,0.99,0.99,Driving
+1221,1.00,1.00,Driving
+1222,10.66,10.66,Driving
+1223,4.31,4.31,Driving
+1224,6.76,6.76,Driving
+1225,13.32,13.32,Driving
+1226,6.91,6.91,Driving
+1227,12.17,12.17,Driving
+1228,7.61,7.61,Driving
+1229,7.75,7.75,Driving
+1230,10.94,10.94,Driving
+1231,19.98,19.98,Driving
+1232,13.57,13.57,Driving
+1233,9.82,9.82,Driving
+1234,11.66,11.66,Driving
+1235,21.11,21.11,Driving
+1236,22.46,22.46,Driving
+1237,16.56,16.56,Driving
+1238,14.69,14.69,Driving
+1239,14.43,14.43,Driving
+1240,11.15,11.15,Driving
+1241,12.84,12.84,Driving
+1242,14.58,14.58,Driving
+1243,15.11,15.11,Driving
+1244,13.56,13.56,Driving
+1245,13.29,13.29,Driving
+1246,13.16,13.16,Driving
+1247,11.34,11.34,Driving
+1248,11.55,11.55,Driving
+1249,11.49,11.49,Driving
+1250,10.72,10.72,Driving
+1251,12.34,12.34,Driving
+1252,10.07,10.07,Driving
+1253,11.80,11.80,Driving
+1254,11.52,11.52,Driving
+1255,2.78,2.78,Driving
+1256,14.49,14.49,Driving
+1257,25.81,25.81,Driving
+1258,24.37,24.37,Driving
+1259,19.47,19.47,Driving
+1260,17.32,17.32,Driving
+1261,16.68,16.68,Driving
+1262,16.16,16.16,Driving
+1263,14.56,14.56,Driving
+1264,14.27,14.27,Driving
+1265,7.83,7.83,Driving
+1266,1.04,1.04,Driving
+1267,1.10,1.10,Driving
+1268,1.09,1.09,Driving
+1269,1.09,1.09,Driving
+1270,1.08,1.08,Driving
+1271,0.73,0.00,Not driving
+1272,17.64,17.64,Driving
+1273,18.08,18.08,Driving
+1274,17.41,17.41,Driving
+1275,12.45,12.45,Driving
+1276,6.34,6.34,Driving
+1277,1.08,1.08,Driving
+1278,1.08,1.08,Driving
+1279,1.08,1.08,Driving
+1280,1.09,1.09,Driving
+1281,1.09,1.09,Driving
+1282,1.09,1.09,Driving
+1283,0.82,0.00,Not driving
+1284,0.40,0.00,Not driving
+1285,0.93,0.93,Driving
+1286,1.11,1.11,Driving
+1287,0.71,0.00,Not driving
+1288,1.13,1.13,Driving
+1289,0.51,0.00,Not driving
+1290,0.61,0.00,Not driving
+1291,1.17,1.17,Driving
+1292,1.10,1.10,Driving
+1293,0.78,0.00,Not driving
+1294,1.04,1.04,Driving
+1295,1.09,1.09,Driving
+1296,25.88,25.88,Driving
+1297,23.32,23.32,Driving
+1298,23.37,23.37,Driving
+1299,17.02,17.02,Driving
+1300,17.87,17.87,Driving
+1301,19.32,19.32,Driving
+1302,3.40,3.40,Driving
+1303,5.78,5.78,Driving
+1304,19.25,19.25,Driving
+1305,17.74,17.74,Driving
+1306,17.46,17.46,Driving
+1307,6.25,6.25,Driving
+1308,15.48,15.48,Driving
+1309,16.88,16.88,Driving
+1310,17.70,17.70,Driving
+1311,17.66,17.66,Driving
+1312,8.47,8.47,Driving
+1313,16.85,16.85,Driving
+1314,15.31,15.31,Driving
+1315,15.26,15.26,Driving
+1316,14.15,14.15,Driving
+1317,14.14,14.14,Driving
+1318,14.30,14.30,Driving
+1319,12.81,12.81,Driving
+1320,13.29,13.29,Driving
+1321,11.57,11.57,Driving
+1322,10.79,10.79,Driving
+1323,9.76,9.76,Driving
+1324,3.37,3.37,Driving
+1325,3.21,3.21,Driving
+1326,11.86,11.86,Driving
+1327,10.25,10.25,Driving
+1328,11.20,11.20,Driving
+1329,0.85,0.00,Not driving
+1330,0.98,0.98,Driving
+1331,1.05,1.05,Driving
+1332,0.81,0.00,Not driving
+1333,1.17,1.17,Driving
+1334,24.56,24.56,Driving
+1335,14.95,14.95,Driving
+1336,17.97,17.97,Driving
+1337,16.62,16.62,Driving
+1338,3.45,3.45,Driving
+1339,17.19,17.19,Driving
+1340,15.90,15.90,Driving
+1341,14.23,14.23,Driving
+1342,14.45,14.45,Driving
+1343,12.44,12.44,Driving
+1344,10.61,10.61,Driving
+1345,12.32,12.32,Driving
+1346,12.75,12.75,Driving
+1347,13.64,13.64,Driving
+1348,8.40,8.40,Driving
+1349,14.01,14.01,Driving
+1350,13.61,13.61,Driving
+1351,11.54,11.54,Driving
+1352,13.53,13.53,Driving
+1353,11.38,11.38,Driving
+1354,10.80,10.80,Driving
+1355,10.12,10.12,Driving
+1356,6.29,6.29,Driving
+1357,7.74,7.74,Driving
+1358,9.68,9.68,Driving
+1359,10.65,10.65,Driving
+1360,12.61,12.61,Driving
+1361,12.19,12.19,Driving
+1362,0.97,0.97,Driving
+1363,1.05,1.05,Driving
+1364,0.91,0.91,Driving
+1365,0.27,0.00,Not driving
+1366,0.71,0.00,Not driving
+1367,20.27,20.27,Driving
+1368,18.51,18.51,Driving
+1369,28.57,28.57,Driving
+1370,14.87,14.87,Driving
+1371,14.66,14.66,Driving
+1372,15.76,15.76,Driving
+1373,16.75,16.75,Driving
+1374,15.54,15.54,Driving
+1375,16.03,16.03,Driving
+1376,16.44,16.44,Driving
+1377,16.55,16.55,Driving
+1378,17.86,17.86,Driving
+1379,18.30,18.30,Driving
+1380,16.08,16.08,Driving
+1381,19.21,19.21,Driving
+1382,17.56,17.56,Driving
+1383,18.09,18.09,Driving
+1384,15.74,15.74,Driving
+1385,15.20,15.20,Driving
+1386,14.87,14.87,Driving
+1387,14.32,14.32,Driving
+1388,14.35,14.35,Driving
+1389,7.48,7.48,Driving
+1390,12.25,12.25,Driving
+1391,13.75,13.75,Driving
+1392,12.38,12.38,Driving
+1393,11.70,11.70,Driving
+1394,12.17,12.17,Driving
+1395,13.06,13.06,Driving
+1396,11.25,11.25,Driving
+1397,13.24,13.24,Driving
+1398,14.52,14.52,Driving
+1399,16.06,16.06,Driving
+1400,14.02,14.02,Driving
+1401,14.52,14.52,Driving
+1402,14.58,14.58,Driving
+1403,12.90,12.90,Driving
+1404,11.46,11.46,Driving
+1405,10.71,10.71,Driving
+1406,11.96,11.96,Driving
+1407,1.01,1.01,Driving
+1408,0.87,0.87,Driving
+1409,0.35,0.00,Not driving
+1410,0.92,0.92,Driving
+1411,0.91,0.91,Driving
+1412,0.99,0.99,Driving
+1413,1.00,1.00,Driving
+1414,1.17,1.17,Driving
+1415,1.01,1.01,Driving
+1416,1.00,1.00,Driving
+1417,0.30,0.00,Not driving
+1418,28.56,28.56,Driving
+1419,21.78,21.78,Driving
+1420,21.92,21.92,Driving
+1421,21.75,21.75,Driving
+1422,16.75,16.75,Driving
+1423,15.35,15.35,Driving
+1424,4.29,4.29,Driving
+1425,17.31,17.31,Driving
+1426,17.88,17.88,Driving
+1427,18.99,18.99,Driving
+1428,19.59,19.59,Driving
+1429,20.53,20.53,Driving
+1430,19.43,19.43,Driving
+1431,17.40,17.40,Driving
+1432,16.24,16.24,Driving
+1433,15.02,15.02,Driving
+1434,14.04,14.04,Driving
+1435,4.42,4.42,Driving
+1436,13.74,13.74,Driving
+1437,15.71,15.71,Driving
+1438,15.56,15.56,Driving
+1439,14.89,14.89,Driving
+1440,14.87,14.87,Driving
+1441,15.65,15.65,Driving
+1442,13.28,13.28,Driving
+1443,13.28,13.28,Driving
+1444,13.10,13.10,Driving
+1445,13.63,13.63,Driving
+1446,15.20,15.20,Driving
+1447,0.84,0.00,Not driving
+1448,1.25,1.25,Driving
+1449,1.22,1.22,Driving
+1450,0.76,0.00,Not driving
+1451,1.03,1.03,Driving
+1452,1.01,1.01,Driving
+1453,0.94,0.94,Driving
+1454,0.91,0.91,Driving
+1455,0.95,0.95,Driving
+1456,24.90,24.90,Driving
+1457,20.76,20.76,Driving
+1458,26.47,26.47,Driving
+1459,16.50,16.50,Driving
+1460,17.97,17.97,Driving
+1461,17.58,17.58,Driving
+1462,15.20,15.20,Driving
+1463,14.97,14.97,Driving
+1464,14.97,14.97,Driving
+1465,15.12,15.12,Driving
+1466,13.23,13.23,Driving
+1467,3.04,3.04,Driving
+1468,12.59,12.59,Driving
+1469,13.45,13.45,Driving
+1470,13.43,13.43,Driving
+1471,13.68,13.68,Driving
+1472,12.22,12.22,Driving
+1473,12.36,12.36,Driving
+1474,13.51,13.51,Driving
+1475,12.60,12.60,Driving
+1476,13.85,13.85,Driving
+1477,15.44,15.44,Driving
+1478,16.53,16.53,Driving
+1479,16.88,16.88,Driving
+1480,18.71,18.71,Driving
+1481,18.17,18.17,Driving
+1482,18.39,18.39,Driving
+1483,17.51,17.51,Driving
+1484,1.03,1.03,Driving
+1485,1.30,1.30,Driving
+1486,0.75,0.00,Not driving
+1487,0.78,0.00,Not driving
+1488,0.94,0.94,Driving
+1489,0.91,0.91,Driving
+1490,0.96,0.96,Driving
+1491,0.92,0.92,Driving
+1492,0.99,0.99,Driving
+1493,1.04,1.04,Driving
+1494,1.08,1.08,Driving
+1495,1.08,1.08,Driving
+1496,0.99,0.99,Driving
+1497,0.67,0.00,Not driving
+1498,0.55,0.00,Not driving
+1499,16.11,16.11,Driving
+1500,20.27,20.27,Driving
+1501,17.30,17.30,Driving
+1502,17.25,17.25,Driving
+1503,16.99,16.99,Driving
+1504,16.01,16.01,Driving
+1505,17.05,17.05,Driving
+1506,5.98,5.98,Driving
+1507,15.16,15.16,Driving
+1508,12.41,12.41,Driving
+1509,11.10,11.10,Driving
+1510,8.76,8.76,Driving
+1511,8.60,8.60,Driving
+1512,9.85,9.85,Driving
+1513,9.93,9.93,Driving
+1514,10.03,10.03,Driving
+1515,8.10,8.10,Driving
+1516,6.12,6.12,Driving
+1517,7.30,7.30,Driving
+1518,7.95,7.95,Driving
+1519,5.00,5.00,Driving
+1520,5.43,5.43,Driving
+1521,6.23,6.23,Driving
+1522,4.26,4.26,Driving
+1523,5.00,5.00,Driving
+1524,5.23,5.23,Driving
+1525,5.00,5.00,Driving
+1526,6.32,6.32,Driving
+1527,7.00,7.00,Driving
+1528,7.94,7.94,Driving
+1529,7.79,7.79,Driving
+1530,6.43,6.43,Driving
+1531,3.59,3.59,Driving
+1532,6.44,6.44,Driving
+1533,6.71,6.71,Driving
+1534,5.00,5.00,Driving
+1535,5.92,5.92,Driving
+1536,7.59,7.59,Driving
+1537,0.65,0.00,Not driving
+1538,0.96,0.96,Driving
+1539,1.13,1.13,Driving
+1540,0.82,0.00,Not driving
+1541,0.79,0.00,Not driving
+1542,0.96,0.96,Driving
+1543,1.04,1.04,Driving
+1544,1.18,1.18,Driving
+1545,16.43,16.43,Driving
+1546,24.30,24.30,Driving
+1547,15.75,15.75,Driving
+1548,26.15,26.15,Driving
+1549,14.39,14.39,Driving
+1550,14.05,14.05,Driving
+1551,13.16,13.16,Driving
+1552,14.93,14.93,Driving
+1553,14.61,14.61,Driving
+1554,13.53,13.53,Driving
+1555,12.60,12.60,Driving
+1556,10.59,10.59,Driving
+1557,10.51,10.51,Driving
+1558,9.13,9.13,Driving
+1559,5.48,5.48,Driving
+1560,6.32,6.32,Driving
+1561,6.28,6.28,Driving
+1562,7.53,7.53,Driving
+1563,7.90,7.90,Driving
+1564,8.04,8.04,Driving
+1565,7.67,7.67,Driving
+1566,0.92,0.92,Driving
+1567,0.45,0.00,Not driving
+1568,0.67,0.00,Not driving
+1569,0.73,0.00,Not driving
+1570,0.85,0.00,Not driving
+1571,0.30,0.00,Not driving
+1572,0.91,0.91,Driving
+1573,24.01,24.01,Driving
+1574,14.27,14.27,Driving
+1575,18.13,18.13,Driving
+1576,13.74,13.74,Driving
+1577,18.59,18.59,Driving
+1578,14.41,14.41,Driving
+1579,13.74,13.74,Driving
+1580,14.53,14.53,Driving
+1581,6.06,6.06,Driving
+1582,7.12,7.12,Driving
+1583,14.30,14.30,Driving
+1584,14.37,14.37,Driving
+1585,14.32,14.32,Driving
+1586,13.89,13.89,Driving
+1587,3.05,3.05,Driving
+1588,10.70,10.70,Driving
+1589,10.01,10.01,Driving
+1590,10.39,10.39,Driving
+1591,11.48,11.48,Driving
+1592,12.75,12.75,Driving
+1593,13.69,13.69,Driving
+1594,14.11,14.11,Driving
+1595,15.26,15.26,Driving
+1596,16.20,16.20,Driving
+1597,1.05,1.05,Driving
+1598,1.06,1.06,Driving
+1599,1.42,1.42,Driving
+1600,0.82,0.00,Not driving
+1601,1.10,1.10,Driving
+1602,0.73,0.00,Not driving
+1603,0.39,0.00,Not driving
+1604,0.96,0.96,Driving
+1605,16.30,16.30,Driving
+1606,29.26,29.26,Driving
+1607,28.92,28.92,Driving
+1608,21.14,21.14,Driving
+1609,16.55,16.55,Driving
+1610,15.13,15.13,Driving
+1611,16.67,16.67,Driving
+1612,3.13,3.13,Driving
+1613,8.27,8.27,Driving
+1614,16.61,16.61,Driving
+1615,16.53,16.53,Driving
+1616,15.49,15.49,Driving
+1617,15.28,15.28,Driving
+1618,14.91,14.91,Driving
+1619,17.80,17.80,Driving
+1620,17.94,17.94,Driving
+1621,16.05,16.05,Driving
+1622,14.96,14.96,Driving
+1623,16.36,16.36,Driving
+1624,6.91,6.91,Driving
+1625,16.95,16.95,Driving
+1626,0.99,0.99,Driving
+1627,1.08,1.08,Driving
+1628,0.76,0.00,Not driving
+1629,0.96,0.96,Driving
+1630,0.90,0.90,Driving
+1631,1.18,1.18,Driving
+1632,0.82,0.00,Not driving
+1633,0.46,0.00,Not driving
+1634,1.03,1.03,Driving
+1635,0.96,0.96,Driving
+1636,1.24,1.24,Driving
+1637,0.85,0.00,Not driving
+1638,0.98,0.98,Driving
+1639,15.42,15.42,Driving
+1640,25.39,25.39,Driving
+1641,14.97,14.97,Driving
+1642,13.56,13.56,Driving
+1643,11.34,11.34,Driving
+1644,9.11,9.11,Driving
+1645,9.28,9.28,Driving
+1646,5.85,5.85,Driving
+1647,6.90,6.90,Driving
+1648,6.05,6.05,Driving
+1649,7.16,7.16,Driving
+1650,5.30,5.30,Driving
+1651,5.95,5.95,Driving
+1652,7.85,7.85,Driving
+1653,5.17,5.17,Driving
+1654,5.00,5.00,Driving
+1655,5.00,5.00,Driving
+1656,6.78,6.78,Driving
+1657,6.00,6.00,Driving
+1658,6.82,6.82,Driving
+1659,8.25,8.25,Driving
+1660,9.20,9.20,Driving
+1661,11.24,11.24,Driving
+1662,10.89,10.89,Driving
+1663,9.12,9.12,Driving
+1664,8.77,8.77,Driving
+1665,5.75,5.75,Driving
+1666,8.59,8.59,Driving
+1667,9.14,9.14,Driving
+1668,7.36,7.36,Driving
+1669,6.69,6.69,Driving
+1670,0.82,0.00,Not driving
+1671,1.08,1.08,Driving
+1672,1.08,1.08,Driving
+1673,0.82,0.00,Not driving
+1674,0.26,0.00,Not driving
+1675,1.45,1.45,Driving
+1676,0.83,0.00,Not driving
+1677,1.22,1.22,Driving
+1678,1.02,1.02,Driving
+1679,1.25,1.25,Driving
+1680,1.06,1.06,Driving
+1681,1.18,1.18,Driving
+1682,0.75,0.00,Not driving
+1683,0.91,0.91,Driving
+1684,0.79,0.00,Not driving
+1685,1.10,1.10,Driving
+1686,23.12,23.12,Driving
+1687,13.56,13.56,Driving
+1688,22.00,22.00,Driving
+1689,13.71,13.71,Driving
+1690,12.86,12.86,Driving
+1691,13.43,13.43,Driving
+1692,12.90,12.90,Driving
+1693,7.03,7.03,Driving
+1694,12.40,12.40,Driving
+1695,10.88,10.88,Driving
+1696,9.00,9.00,Driving
+1697,8.09,8.09,Driving
+1698,8.53,8.53,Driving
+1699,6.39,6.39,Driving
+1700,7.65,7.65,Driving
+1701,7.81,7.81,Driving
+1702,7.80,7.80,Driving
+1703,6.65,6.65,Driving
+1704,6.11,6.11,Driving
+1705,5.00,5.00,Driving
+1706,5.00,5.00,Driving
+1707,8.57,8.57,Driving
+1708,9.36,9.36,Driving
+1709,8.61,8.61,Driving
+1710,7.93,7.93,Driving
+1711,1.12,1.12,Driving
+1712,1.34,1.34,Driving
+1713,0.75,0.00,Not driving
+1714,0.99,0.99,Driving
+1715,1.12,1.12,Driving
+1716,1.17,1.17,Driving
+1717,1.30,1.30,Driving
+1718,0.76,0.00,Not driving
+1719,0.78,0.00,Not driving
+1720,0.89,0.89,Driving
+1721,1.09,1.09,Driving
+1722,1.07,1.07,Driving
+1723,1.03,1.03,Driving
+1724,0.61,0.00,Not driving
+1725,11.39,11.39,Driving
+1726,18.32,18.32,Driving
+1727,27.19,27.19,Driving
+1728,10.51,10.51,Driving
+1729,18.13,18.13,Driving
+1730,8.18,8.18,Driving
+1731,7.31,7.31,Driving
+1732,7.62,7.62,Driving
+1733,7.26,7.26,Driving
+1734,5.86,5.86,Driving
+1735,5.00,5.00,Driving
+1736,5.54,5.54,Driving
+1737,5.00,5.00,Driving
+1738,6.57,6.57,Driving
+1739,5.94,5.94,Driving
+1740,5.72,5.72,Driving
+1741,5.00,5.00,Driving
+1742,6.16,6.16,Driving
+1743,6.76,6.76,Driving
+1744,5.00,5.00,Driving
+1745,5.13,5.13,Driving
+1746,7.59,7.59,Driving
+1747,7.18,7.18,Driving
+1748,7.53,7.53,Driving
+1749,7.62,7.62,Driving
+1750,5.82,5.82,Driving
+1751,7.94,7.94,Driving
+1752,6.61,6.61,Driving
+1753,6.28,6.28,Driving
+1754,6.82,6.82,Driving
+1755,8.46,8.46,Driving
+1756,7.46,7.46,Driving
+1757,8.50,8.50,Driving
+1758,7.22,7.22,Driving
+1759,7.56,7.56,Driving
+1760,10.03,10.03,Driving
+1761,9.00,9.00,Driving
+1762,9.50,9.50,Driving
+1763,9.70,9.70,Driving
+1764,10.83,10.83,Driving
+1765,11.65,11.65,Driving
+1766,11.56,11.56,Driving
+1767,13.26,13.26,Driving
+1768,1.12,1.12,Driving
+1769,1.09,1.09,Driving
+1770,0.83,0.00,Not driving
+1771,0.89,0.89,Driving
+1772,1.19,1.19,Driving
+1773,0.80,0.00,Not driving
+1774,1.03,1.03,Driving
+1775,1.19,1.19,Driving
+1776,0.94,0.94,Driving
+1777,1.08,1.08,Driving
+1778,1.20,1.20,Driving
+1779,1.26,1.26,Driving
+1780,0.72,0.00,Not driving
+1781,22.73,22.73,Driving
+1782,15.56,15.56,Driving
+1783,18.93,18.93,Driving
+1784,18.08,18.08,Driving
+1785,21.95,21.95,Driving
+1786,17.65,17.65,Driving
+1787,3.39,3.39,Driving
+1788,19.60,19.60,Driving
+1789,6.90,6.90,Driving
+1790,17.47,17.47,Driving
+1791,19.50,19.50,Driving
+1792,17.78,17.78,Driving
+1793,17.36,17.36,Driving
+1794,5.57,5.57,Driving
+1795,6.12,6.12,Driving
+1796,19.74,19.74,Driving
+1797,18.53,18.53,Driving
+1798,21.91,21.91,Driving
+1799,21.46,21.46,Driving
+1800,22.22,22.22,Driving
+1801,21.82,21.82,Driving
+1802,20.85,20.85,Driving
+1803,8.47,8.47,Driving
+1804,20.27,20.27,Driving
+1805,18.20,18.20,Driving
+1806,20.63,20.63,Driving
+1807,18.88,18.88,Driving
+1808,17.95,17.95,Driving
+1809,16.31,16.31,Driving
+1810,16.15,16.15,Driving
+1811,17.00,17.00,Driving
+1812,15.27,15.27,Driving
+1813,0.95,0.95,Driving
+1814,1.12,1.12,Driving
+1815,0.85,0.00,Not driving
+1816,0.79,0.00,Not driving
+1817,0.90,0.90,Driving
+1818,1.18,1.18,Driving
+1819,1.13,1.13,Driving
+1820,1.14,1.14,Driving
+1821,1.15,1.15,Driving
+1822,0.28,0.00,Not driving
+1823,0.79,0.00,Not driving
+1824,1.22,1.22,Driving
+1825,1.12,1.12,Driving
+1826,0.94,0.94,Driving
+1827,0.94,0.94,Driving
+1828,1.27,1.27,Driving
+1829,26.01,26.01,Driving
+1830,15.18,15.18,Driving
+1831,21.26,21.26,Driving
+1832,20.86,20.86,Driving
+1833,14.54,14.54,Driving
+1834,14.60,14.60,Driving
+1835,15.86,15.86,Driving
+1836,5.90,5.90,Driving
+1837,17.28,17.28,Driving
+1838,16.45,16.45,Driving
+1839,17.12,17.12,Driving
+1840,17.34,17.34,Driving
+1841,17.10,17.10,Driving
+1842,18.12,18.12,Driving
+1843,20.44,20.44,Driving
+1844,18.32,18.32,Driving
+1845,18.11,18.11,Driving
+1846,14.32,14.32,Driving
+1847,11.92,11.92,Driving
+1848,11.26,11.26,Driving
+1849,11.76,11.76,Driving
+1850,13.40,13.40,Driving
+1851,14.88,14.88,Driving
+1852,13.56,13.56,Driving
+1853,17.63,17.63,Driving
+1854,1.10,1.10,Driving
+1855,1.18,1.18,Driving
+1856,1.15,1.15,Driving
+1857,1.13,1.13,Driving
+1858,0.70,0.00,Not driving
+1859,0.64,0.00,Not driving
+1860,1.14,1.14,Driving
+1861,0.42,0.00,Not driving
+1862,0.91,0.91,Driving
+1863,1.16,1.16,Driving
+1864,12.59,12.59,Driving
+1865,13.51,13.51,Driving
+1866,11.86,11.86,Driving
+1867,12.26,12.26,Driving
+1868,11.22,11.22,Driving
+1869,9.77,9.77,Driving
+1870,7.98,7.98,Driving
+1871,6.34,6.34,Driving
+1872,7.82,7.82,Driving
+1873,10.23,10.23,Driving
+1874,11.62,11.62,Driving
+1875,12.26,12.26,Driving
+1876,11.16,11.16,Driving
+1877,10.90,10.90,Driving
+1878,10.05,10.05,Driving
+1879,9.59,9.59,Driving
+1880,7.70,7.70,Driving
+1881,5.65,5.65,Driving
+1882,6.11,6.11,Driving
+1883,7.33,7.33,Driving
+1884,6.94,6.94,Driving
+1885,7.55,7.55,Driving
+1886,5.00,5.00,Driving
+1887,6.38,6.38,Driving
+1888,5.46,5.46,Driving
+1889,2.73,2.73,Driving
+1890,9.41,9.41,Driving
+1891,7.27,7.27,Driving
+1892,8.32,8.32,Driving
+1893,8.33,8.33,Driving
+1894,7.08,7.08,Driving
+1895,5.77,5.77,Driving
+1896,1.06,1.06,Driving
+1897,1.04,1.04,Driving
+1898,7.35,7.35,Driving
+1899,7.53,7.53,Driving
+1900,5.36,5.36,Driving
+1901,8.62,8.62,Driving
+1902,1.18,1.18,Driving
+1903,5.77,5.77,Driving
+1904,10.10,10.10,Driving
+1905,14.42,14.42,Driving
+1906,8.03,8.03,Driving
+1907,4.51,4.51,Driving
+1908,1.02,1.02,Driving
+1909,1.05,1.05,Driving
+1910,1.06,1.06,Driving
+1911,1.06,1.06,Driving
+1912,1.07,1.07,Driving
+1913,12.46,12.46,Driving
+1914,7.25,7.25,Driving
+1915,11.77,11.77,Driving
+1916,12.12,12.12,Driving
+1917,12.76,12.76,Driving
+1918,22.84,22.84,Driving
+1919,20.86,20.86,Driving
+1920,26.47,26.47,Driving
+1921,22.25,22.25,Driving
+1922,13.10,13.10,Driving
+1923,12.98,12.98,Driving
+1924,13.19,13.19,Driving
+1925,9.12,9.12,Driving
+1926,12.59,12.59,Driving
+1927,12.20,12.20,Driving
+1928,10.62,10.62,Driving
+1929,7.62,7.62,Driving
+1930,10.31,10.31,Driving
+1931,10.68,10.68,Driving
+1932,11.40,11.40,Driving
+1933,8.73,8.73,Driving
+1934,8.55,8.55,Driving
+1935,9.22,9.22,Driving
+1936,11.37,11.37,Driving
+1937,8.47,8.47,Driving
+1938,10.17,10.17,Driving
+1939,8.50,8.50,Driving
+1940,9.73,9.73,Driving
+1941,10.49,10.49,Driving
+1942,9.70,9.70,Driving
+1943,9.08,9.08,Driving
+1944,8.60,8.60,Driving
+1945,9.01,9.01,Driving
+1946,8.23,8.23,Driving
+1947,7.89,7.89,Driving
+1948,8.10,8.10,Driving
+1949,8.52,8.52,Driving
+1950,9.26,9.26,Driving
+1951,11.11,11.11,Driving
+1952,8.91,8.91,Driving
+1953,9.47,9.47,Driving
+1954,9.06,9.06,Driving
+1955,11.18,11.18,Driving
+1956,11.23,11.23,Driving
+1957,10.60,10.60,Driving
+1958,10.75,10.75,Driving
+1959,1.13,1.13,Driving
+1960,6.85,6.85,Driving
+1961,6.98,6.98,Driving
+1962,5.19,5.19,Driving
+1963,7.18,7.18,Driving
+1964,6.88,6.88,Driving
+1965,6.60,6.60,Driving
+1966,5.90,5.90,Driving
+1967,8.81,8.81,Driving
+1968,7.04,7.04,Driving
+1969,2.37,2.37,Driving
+1970,7.31,7.31,Driving
+1971,15.52,15.52,Driving
+1972,13.96,13.96,Driving
+1973,11.29,11.29,Driving
+1974,8.59,8.59,Driving
+1975,0.97,0.97,Driving
+1976,1.02,1.02,Driving
+1977,1.04,1.04,Driving
+1978,1.03,1.03,Driving
+1979,1.04,1.04,Driving
+1980,0.85,0.00,Not driving
+1981,5.79,5.79,Driving
+1982,2.99,2.99,Driving
+1983,1.52,1.52,Driving
+1984,1.60,1.60,Driving
+1985,8.02,8.02,Driving
+1986,6.46,6.46,Driving
+1987,6.15,6.15,Driving
+1988,7.52,7.52,Driving
+1989,6.95,6.95,Driving
+1990,8.95,8.95,Driving
+1991,1.83,1.83,Driving
+1992,9.85,9.85,Driving
+1993,9.63,9.63,Driving
+1994,8.20,8.20,Driving
+1995,26.70,26.70,Driving
+1996,26.82,26.82,Driving
+1997,26.83,26.83,Driving
+1998,26.32,26.32,Driving
+1999,26.61,26.61,Driving
+2000,26.64,26.64,Driving
+2001,26.90,26.90,Driving
+2002,27.53,27.53,Driving
+2003,27.63,27.63,Driving
+2004,27.11,27.11,Driving
+2005,27.27,27.27,Driving
+2006,7.30,7.30,Driving
+2007,0.10,0.00,Not driving
+2008,15.63,15.63,Driving
+2009,16.98,16.98,Driving
+2010,12.08,12.08,Driving
+2011,3.15,3.15,Driving
+2012,0.95,0.95,Driving
+2013,1.00,1.00,Driving
+2014,1.01,1.01,Driving
+2015,1.02,1.02,Driving
+2016,1.02,1.02,Driving
+2017,1.04,1.04,Driving
+2018,1.02,1.02,Driving
+2019,1.04,1.04,Driving
+2020,1.04,1.04,Driving
+2021,1.04,1.04,Driving
+2022,1.02,1.02,Driving
+2023,1.01,1.01,Driving
+2024,1.01,1.01,Driving
+2025,1.01,1.01,Driving
+2026,1.00,1.00,Driving
+2027,1.01,1.01,Driving
+2028,1.01,1.01,Driving
+2029,0.78,0.00,Not driving
+2030,1.01,1.01,Driving
+2031,1.02,1.02,Driving
+2032,1.02,1.02,Driving
+2033,1.01,1.01,Driving
+2034,1.01,1.01,Driving
+2035,1.01,1.01,Driving
+2036,0.60,0.00,Not driving
+2037,22.31,22.31,Driving
+2038,22.62,22.62,Driving
+2039,21.92,21.92,Driving
+2040,20.83,20.83,Driving
+2041,17.88,17.88,Driving
+2042,17.26,17.26,Driving
+2043,17.61,17.61,Driving
+2044,15.42,15.42,Driving
+2045,16.47,16.47,Driving
+2046,15.88,15.88,Driving
+2047,26.84,26.84,Driving
+2048,7.65,7.65,Driving
+2049,10.00,10.00,Driving
+2050,10.63,10.63,Driving
+2051,12.65,12.65,Driving
+2052,16.66,16.66,Driving
+2053,14.23,14.23,Driving
+2054,14.03,14.03,Driving
+2055,14.05,14.05,Driving
+2056,12.99,12.99,Driving
+2057,12.42,12.42,Driving
+2058,10.05,10.05,Driving
+2059,13.45,13.45,Driving
+2060,13.19,13.19,Driving
+2061,12.66,12.66,Driving
+2062,12.72,12.72,Driving
+2063,12.34,12.34,Driving
+2064,10.09,10.09,Driving
+2065,11.48,11.48,Driving
+2066,9.26,9.26,Driving
+2067,5.82,5.82,Driving
+2068,0.32,0.00,Not driving
+2069,1.00,1.00,Driving
+2070,1.01,1.01,Driving
+2071,0.01,0.00,Not driving
+2072,14.06,14.06,Driving
+2073,13.07,13.07,Driving
+2074,13.38,13.38,Driving
+2075,12.78,12.78,Driving
+2076,12.20,12.20,Driving
+2077,11.87,11.87,Driving
+2078,10.86,10.86,Driving
+2079,10.88,10.88,Driving
+2080,10.85,10.85,Driving
+2081,11.03,11.03,Driving
+2082,10.13,10.13,Driving
+2083,10.07,10.07,Driving
+2084,5.40,5.40,Driving
+2085,1.01,1.01,Driving
+2086,1.01,1.01,Driving
+2087,0.88,0.88,Driving
+2088,0.60,0.00,Not driving
+2089,0.36,0.00,Not driving
+2090,14.70,14.70,Driving
+2091,14.23,14.23,Driving
+2092,12.37,12.37,Driving
+2093,11.99,11.99,Driving
+2094,12.09,12.09,Driving
+2095,11.37,11.37,Driving
+2096,10.23,10.23,Driving
+2097,6.45,6.45,Driving
+2098,6.11,6.11,Driving
+2099,1.04,1.04,Driving
+2100,0.36,0.00,Not driving
+2101,19.31,19.31,Driving
+2102,12.88,12.88,Driving
+2103,16.13,16.13,Driving
+2104,16.60,16.60,Driving
+2105,14.09,14.09,Driving
+2106,12.24,12.24,Driving
+2107,11.41,11.41,Driving
+2108,10.85,10.85,Driving
+2109,9.41,9.41,Driving
+2110,1.05,1.05,Driving
+2111,1.05,1.05,Driving
+2112,1.04,1.04,Driving
+2113,1.04,1.04,Driving
+2114,5.89,5.89,Driving
+2115,1.01,1.01,Driving
+2116,1.03,1.03,Driving
+2117,1.04,1.04,Driving
+2118,12.70,12.70,Driving
+2119,31.01,31.01,Driving
+2120,22.03,22.03,Driving
+2121,29.30,29.30,Driving
+2122,27.40,27.40,Driving
+2123,21.45,21.45,Driving
+2124,18.38,18.38,Driving
+2125,18.33,18.33,Driving
+2126,14.48,14.48,Driving
+2127,13.52,13.52,Driving
+2128,13.13,13.13,Driving
+2129,13.68,13.68,Driving
+2130,11.86,11.86,Driving
+2131,13.26,13.26,Driving
+2132,11.21,11.21,Driving
+2133,15.50,15.50,Driving
+2134,13.62,13.62,Driving
+2135,12.85,12.85,Driving
+2136,13.32,13.32,Driving
+2137,12.85,12.85,Driving
+2138,14.50,14.50,Driving
+2139,14.30,14.30,Driving
+2140,13.29,13.29,Driving
+2141,13.12,13.12,Driving
+2142,12.80,12.80,Driving
+2143,12.87,12.87,Driving
+2144,13.04,13.04,Driving
+2145,12.81,12.81,Driving
+2146,11.59,11.59,Driving
+2147,1.04,1.04,Driving
+2148,1.05,1.05,Driving
+2149,1.06,1.06,Driving
+2150,1.06,1.06,Driving
+2151,1.06,1.06,Driving
+2152,1.07,1.07,Driving
+2153,0.37,0.00,Not driving
+2154,7.17,7.17,Driving
+2155,8.94,8.94,Driving
+2156,13.36,13.36,Driving
+2157,11.49,11.49,Driving
+2158,9.65,9.65,Driving
+2159,11.37,11.37,Driving
+2160,16.33,16.33,Driving
+2161,12.94,12.94,Driving
+2162,16.10,16.10,Driving
+2163,15.15,15.15,Driving
+2164,14.66,14.66,Driving
+2165,15.32,15.32,Driving
+2166,12.92,12.92,Driving
+2167,13.40,13.40,Driving
+2168,11.73,11.73,Driving
+2169,21.91,21.91,Driving
+2170,19.40,19.40,Driving
+2171,14.61,14.61,Driving
+2172,6.43,6.43,Driving
+2173,1.01,1.01,Driving
+2174,1.01,1.01,Driving
+2175,1.01,1.01,Driving
+2176,1.03,1.03,Driving
+2177,1.01,1.01,Driving
+2178,22.59,22.59,Driving
+2179,24.20,24.20,Driving
+2180,17.79,17.79,Driving
+2181,6.30,6.30,Driving
+2182,0.12,0.00,Not driving
+2183,1.05,1.05,Driving
+2184,1.06,1.06,Driving
+2185,1.07,1.07,Driving
+2186,1.08,1.08,Driving
+2187,1.07,1.07,Driving
+2188,1.06,1.06,Driving
+2189,16.79,16.79,Driving
+2190,18.85,18.85,Driving
+2191,21.23,21.23,Driving
+2192,17.53,17.53,Driving
+2193,15.83,15.83,Driving
+2194,15.65,15.65,Driving
+2195,16.96,16.96,Driving
+2196,18.25,18.25,Driving
+2197,17.47,17.47,Driving
+2198,24.70,24.70,Driving
+2199,28.05,28.05,Driving
+2200,20.61,20.61,Driving
+2201,16.13,16.13,Driving
+2202,12.66,12.66,Driving
+2203,12.86,12.86,Driving
+2204,9.97,9.97,Driving
+2205,17.34,17.34,Driving
+2206,19.17,19.17,Driving
+2207,17.89,17.89,Driving
+2208,14.61,14.61,Driving
+2209,16.69,16.69,Driving
+2210,15.37,15.37,Driving
+2211,13.05,13.05,Driving
+2212,9.79,9.79,Driving
+2213,9.33,9.33,Driving
+2214,11.21,11.21,Driving
+2215,1.02,1.02,Driving
+2216,1.04,1.04,Driving
+2217,1.04,1.04,Driving
+2218,1.05,1.05,Driving
+2219,1.06,1.06,Driving
+2220,1.06,1.06,Driving
+2221,17.81,17.81,Driving
+2222,20.42,20.42,Driving
+2223,20.37,20.37,Driving
+2224,17.85,17.85,Driving
+2225,21.33,21.33,Driving
+2226,17.13,17.13,Driving
+2227,15.08,15.08,Driving
+2228,14.90,14.90,Driving
+2229,11.89,11.89,Driving
+2230,11.74,11.74,Driving
+2231,1.02,1.02,Driving
+2232,1.07,1.07,Driving
+2233,1.09,1.09,Driving
+2234,21.71,21.71,Driving
+2235,20.55,20.55,Driving
+2236,16.86,16.86,Driving
+2237,18.00,18.00,Driving
+2238,17.06,17.06,Driving
+2239,1.03,1.03,Driving
+2240,1.05,1.05,Driving
+2241,0.05,0.00,Not driving
+2242,14.89,14.89,Driving
+2243,0.33,0.00,Not driving
+2244,1.03,1.03,Driving
+2245,1.04,1.04,Driving
+2246,1.06,1.06,Driving
+2247,1.06,1.06,Driving
+2248,1.05,1.05,Driving
+2249,24.99,24.99,Driving
+2250,15.08,15.08,Driving
+2251,12.32,12.32,Driving
+2252,10.64,10.64,Driving
+2253,8.31,8.31,Driving
+2254,8.23,8.23,Driving
+2255,0.74,0.00,Not driving
+2256,0.73,0.00,Not driving
+2257,0.73,0.00,Not driving
+2258,0.71,0.00,Not driving
+2259,0.70,0.00,Not driving
+2260,11.65,11.65,Driving
+2261,31.13,31.13,Driving
+2262,22.04,22.04,Driving
+2263,21.70,21.70,Driving
+2264,17.17,17.17,Driving
+2265,16.81,16.81,Driving
+2266,13.65,13.65,Driving
+2267,19.51,19.51,Driving
+2268,28.87,28.87,Driving
+2269,21.75,21.75,Driving
+2270,16.45,16.45,Driving
+2271,12.48,12.48,Driving
+2272,10.93,10.93,Driving
+2273,16.70,16.70,Driving
+2274,16.40,16.40,Driving
+2275,13.22,13.22,Driving
+2276,10.04,10.04,Driving
+2277,10.83,10.83,Driving
+2278,11.44,11.44,Driving
+2279,9.67,9.67,Driving
+2280,11.06,11.06,Driving
+2281,9.45,9.45,Driving
+2282,9.39,9.39,Driving
+2283,10.45,10.45,Driving
+2284,12.12,12.12,Driving
+2285,22.84,22.84,Driving
+2286,21.79,21.79,Driving
+2287,21.66,21.66,Driving
+2288,20.36,20.36,Driving
+2289,14.46,14.46,Driving
+2290,13.54,13.54,Driving
+2291,13.18,13.18,Driving
+2292,13.99,13.99,Driving
+2293,12.74,12.74,Driving
+2294,13.84,13.84,Driving
+2295,12.98,12.98,Driving
+2296,12.12,12.12,Driving
+2297,12.16,12.16,Driving
+2298,18.87,18.87,Driving
+2299,21.39,21.39,Driving
+2300,21.08,21.08,Driving
+2301,20.46,20.46,Driving
+2302,18.67,18.67,Driving
+2303,18.59,18.59,Driving
+2304,17.39,17.39,Driving
+2305,0.64,0.00,Not driving
+2306,0.65,0.00,Not driving
+2307,0.65,0.00,Not driving
+2308,0.66,0.00,Not driving
+2309,0.66,0.00,Not driving
+2310,0.64,0.00,Not driving
+2311,0.63,0.00,Not driving
+2312,0.63,0.00,Not driving
+2313,0.65,0.00,Not driving
+2314,0.65,0.00,Not driving
+2315,0.66,0.00,Not driving
+2316,0.66,0.00,Not driving
+2317,0.66,0.00,Not driving
+2318,0.66,0.00,Not driving
+2319,3.20,3.20,Driving
+2320,25.47,25.47,Driving
+2321,22.13,22.13,Driving
+2322,14.93,14.93,Driving
+2323,26.87,26.87,Driving
+2324,22.99,22.99,Driving
+2325,11.74,11.74,Driving
+2326,13.41,13.41,Driving
+2327,19.94,19.94,Driving
+2328,19.93,19.93,Driving
+2329,18.12,18.12,Driving
+2330,17.87,17.87,Driving
+2331,16.56,16.56,Driving
+2332,16.65,16.65,Driving
+2333,19.75,19.75,Driving
+2334,17.69,17.69,Driving
+2335,14.83,14.83,Driving
+2336,15.39,15.39,Driving
+2337,14.29,14.29,Driving
+2338,15.08,15.08,Driving
+2339,15.79,15.79,Driving
+2340,19.04,19.04,Driving
+2341,18.92,18.92,Driving
+2342,16.67,16.67,Driving
+2343,12.02,12.02,Driving
+2344,0.61,0.00,Not driving
+2345,0.65,0.00,Not driving
+2346,0.66,0.00,Not driving
+2347,0.66,0.00,Not driving
+2348,0.66,0.00,Not driving
+2349,9.01,9.01,Driving
+2350,28.78,28.78,Driving
+2351,27.38,27.38,Driving
+2352,24.23,24.23,Driving
+2353,20.87,20.87,Driving
+2354,17.56,17.56,Driving
+2355,17.88,17.88,Driving
+2356,15.23,15.23,Driving
+2357,0.37,0.00,Not driving
+2358,0.66,0.00,Not driving
+2359,0.66,0.00,Not driving
+2360,0.11,0.00,Not driving
+2361,7.04,7.04,Driving
+2362,11.19,11.19,Driving
+2363,11.95,11.95,Driving
+2364,10.98,10.98,Driving
+2365,12.08,12.08,Driving
+2366,14.12,14.12,Driving
+2367,14.75,14.75,Driving
+2368,0.63,0.00,Not driving
+2369,8.63,8.63,Driving
+2370,0.63,0.00,Not driving
+2371,0.64,0.00,Not driving
+2372,0.66,0.00,Not driving
+2373,0.66,0.00,Not driving
+2374,0.66,0.00,Not driving
+2375,0.66,0.00,Not driving
+2376,0.29,0.00,Not driving
+2377,23.00,23.00,Driving
+2378,19.41,19.41,Driving
+2379,18.82,18.82,Driving
+2380,21.75,21.75,Driving
+2381,19.72,19.72,Driving
+2382,17.03,17.03,Driving
+2383,16.37,16.37,Driving
+2384,12.60,12.60,Driving
+2385,13.00,13.00,Driving
+2386,22.50,22.50,Driving
+2387,19.05,19.05,Driving
+2388,22.35,22.35,Driving
+2389,18.48,18.48,Driving
+2390,18.20,18.20,Driving
+2391,17.66,17.66,Driving
+2392,18.66,18.66,Driving
+2393,16.72,16.72,Driving
+2394,16.09,16.09,Driving
+2395,14.21,14.21,Driving
+2396,13.59,13.59,Driving
+2397,12.77,12.77,Driving
+2398,12.57,12.57,Driving
+2399,13.30,13.30,Driving
+2400,11.12,11.12,Driving
+2401,12.38,12.38,Driving
+2402,11.79,11.79,Driving
+2403,12.10,12.10,Driving
+2404,13.14,13.14,Driving
+2405,12.58,12.58,Driving
+2406,10.45,10.45,Driving
+2407,0.68,0.00,Not driving
+2408,0.68,0.00,Not driving
+2409,0.68,0.00,Not driving
+2410,0.27,0.00,Not driving
+2411,0.76,0.00,Not driving
+2412,13.82,13.82,Driving
+2413,17.81,17.81,Driving
+2414,16.53,16.53,Driving
+2415,15.33,15.33,Driving
+2416,13.26,13.26,Driving
+2417,13.86,13.86,Driving
+2418,13.23,13.23,Driving
+2419,13.30,13.30,Driving
+2420,12.49,12.49,Driving
+2421,13.04,13.04,Driving
+2422,12.85,12.85,Driving
+2423,10.31,10.31,Driving
+2424,11.07,11.07,Driving
+2425,9.73,9.73,Driving
+2426,4.74,4.74,Driving
+2427,9.44,9.44,Driving
+2428,22.11,22.11,Driving
+2429,18.18,18.18,Driving
+2430,13.99,13.99,Driving
+2431,5.37,5.37,Driving
+2432,8.49,8.49,Driving
+2433,10.60,10.60,Driving
+2434,12.32,12.32,Driving
+2435,0.69,0.00,Not driving
+2436,0.72,0.00,Not driving
+2437,0.70,0.00,Not driving
+2438,0.70,0.00,Not driving
+2439,0.70,0.00,Not driving
+2440,26.53,26.53,Driving
+2441,27.69,27.69,Driving
+2442,27.57,27.57,Driving
+2443,27.92,27.92,Driving
+2444,16.62,16.62,Driving
+2445,6.69,6.69,Driving
+2446,18.65,18.65,Driving
+2447,17.48,17.48,Driving
+2448,16.75,16.75,Driving
+2449,15.98,15.98,Driving
+2450,15.48,15.48,Driving
+2451,14.03,14.03,Driving
+2452,12.07,12.07,Driving
+2453,12.15,12.15,Driving
+2454,4.67,4.67,Driving
+2455,0.66,0.00,Not driving
+2456,0.70,0.00,Not driving
+2457,0.70,0.00,Not driving
+2458,0.70,0.00,Not driving
+2459,0.52,0.00,Not driving
+2460,26.58,26.58,Driving
+2461,6.46,6.46,Driving
+2462,16.70,16.70,Driving
+2463,22.70,22.70,Driving
+2464,24.37,24.37,Driving
+2465,27.23,27.23,Driving
+2466,27.94,27.94,Driving
+2467,28.88,28.88,Driving
+2468,28.98,28.98,Driving
+2469,28.93,28.93,Driving
+2470,29.22,29.22,Driving
+2471,29.41,29.41,Driving
+2472,29.48,29.48,Driving
+2473,0.02,0.00,Not driving
+2474,0.34,0.00,Not driving
+2475,27.61,27.61,Driving
+2476,21.77,21.77,Driving
+2477,17.24,17.24,Driving
+2478,12.37,12.37,Driving
+2479,0.74,0.00,Not driving
+2480,0.72,0.00,Not driving
+2481,0.71,0.00,Not driving
+2482,0.71,0.00,Not driving
+2483,0.71,0.00,Not driving
+2484,0.70,0.00,Not driving
+2485,0.67,0.00,Not driving
+2486,0.66,0.00,Not driving
+2487,0.68,0.00,Not driving
+2488,0.64,0.00,Not driving
+2489,0.63,0.00,Not driving
+2490,0.63,0.00,Not driving
+2491,0.64,0.00,Not driving
+2492,0.64,0.00,Not driving
+2493,0.64,0.00,Not driving
+2494,0.63,0.00,Not driving
+2495,0.64,0.00,Not driving
+2496,0.64,0.00,Not driving
+2497,0.64,0.00,Not driving
+2498,0.65,0.00,Not driving
+2499,0.33,0.00,Not driving
+2500,10.96,10.96,Driving
+2501,0.65,0.00,Not driving
+2502,0.65,0.00,Not driving
+2503,0.66,0.00,Not driving
+2504,0.66,0.00,Not driving
+2505,0.66,0.00,Not driving
+2506,15.84,15.84,Driving
+2507,16.56,16.56,Driving
+2508,21.30,21.30,Driving
+2509,17.56,17.56,Driving
+2510,16.80,16.80,Driving
+2511,19.89,19.89,Driving
+2512,15.58,15.58,Driving
+2513,13.07,13.07,Driving
+2514,12.51,12.51,Driving
+2515,13.02,13.02,Driving
+2516,14.94,14.94,Driving
+2517,19.28,19.28,Driving
+2518,19.99,19.99,Driving
+2519,16.84,16.84,Driving
+2520,23.24,23.24,Driving
+2521,22.49,22.49,Driving
+2522,20.85,20.85,Driving
+2523,20.74,20.74,Driving
+2524,0.87,0.87,Driving
+2525,0.67,0.00,Not driving
+2526,0.67,0.00,Not driving
+2527,0.86,0.86,Driving
+2528,0.67,0.00,Not driving
+2529,0.67,0.00,Not driving
+2530,0.68,0.00,Not driving
+2531,0.66,0.00,Not driving
+2532,0.66,0.00,Not driving
+2533,0.73,0.00,Not driving
+2534,18.24,18.24,Driving
+2535,16.97,16.97,Driving
+2536,12.70,12.70,Driving
+2537,8.21,8.21,Driving
+2538,0.68,0.00,Not driving
+2539,0.29,0.00,Not driving
+2540,27.02,27.02,Driving
+2541,21.96,21.96,Driving
+2542,19.31,19.31,Driving
+2543,21.29,21.29,Driving
+2544,4.43,4.43,Driving
+2545,11.37,11.37,Driving
+2546,8.09,8.09,Driving
+2547,29.40,29.40,Driving
+2548,29.04,29.04,Driving
+2549,27.67,27.67,Driving
+2550,29.11,29.11,Driving
+2551,21.39,21.39,Driving
+2552,17.86,17.86,Driving
+2553,22.04,22.04,Driving
+2554,21.38,21.38,Driving
+2555,21.77,21.77,Driving
+2556,25.31,25.31,Driving
+2557,27.79,27.79,Driving
+2558,28.12,28.12,Driving
+2559,26.30,26.30,Driving
+2560,21.27,21.27,Driving
+2561,19.51,19.51,Driving
+2562,21.25,21.25,Driving
+2563,21.28,21.28,Driving
+2564,20.46,20.46,Driving
+2565,18.80,18.80,Driving
+2566,17.59,17.59,Driving
+2567,18.28,18.28,Driving
+2568,16.93,16.93,Driving
+2569,16.65,16.65,Driving
+2570,16.33,16.33,Driving
+2571,15.46,15.46,Driving
+2572,15.41,15.41,Driving
+2573,15.52,15.52,Driving
+2574,15.00,15.00,Driving
+2575,14.76,14.76,Driving
+2576,14.13,14.13,Driving
+2577,0.64,0.00,Not driving
+2578,0.64,0.00,Not driving
+2579,0.11,0.00,Not driving
+2580,1.15,1.15,Driving
+2581,22.13,22.13,Driving
+2582,23.88,23.88,Driving
+2583,22.46,22.46,Driving
+2584,0.63,0.00,Not driving
+2585,0.68,0.00,Not driving
+2586,0.69,0.00,Not driving
+2587,0.13,0.00,Not driving
+2588,5.68,5.68,Driving
+2589,26.13,26.13,Driving
+2590,11.52,11.52,Driving
+2591,0.63,0.00,Not driving
+2592,0.67,0.00,Not driving
+2593,0.67,0.00,Not driving
+2594,0.68,0.00,Not driving
+2595,0.68,0.00,Not driving
+2596,0.67,0.00,Not driving
+2597,0.66,0.00,Not driving
+2598,0.53,0.00,Not driving
+2599,1.87,1.87,Driving
+2600,18.14,18.14,Driving
+2601,31.13,31.13,Driving
+2602,26.67,26.67,Driving
+2603,3.31,3.31,Driving
+2604,0.40,0.00,Not driving
+2605,21.69,21.69,Driving
+2606,29.93,29.93,Driving
+2607,26.93,26.93,Driving
+2608,28.13,28.13,Driving
+2609,21.37,21.37,Driving
+2610,25.93,25.93,Driving
+2611,27.11,27.11,Driving
+2612,22.93,22.93,Driving
+2613,21.59,21.59,Driving
+2614,18.94,18.94,Driving
+2615,0.67,0.00,Not driving
+2616,0.67,0.00,Not driving
+2617,0.67,0.00,Not driving
+2618,7.38,7.38,Driving
+2619,12.70,12.70,Driving
+2620,18.79,18.79,Driving
+2621,15.71,15.71,Driving
+2622,0.15,0.00,Not driving
+2623,0.61,0.00,Not driving
+2624,0.65,0.00,Not driving
+2625,0.64,0.00,Not driving
+2626,0.65,0.00,Not driving
+2627,0.66,0.00,Not driving
+2628,0.66,0.00,Not driving
+2629,10.23,10.23,Driving
+2630,30.03,30.03,Driving
+2631,0.53,0.00,Not driving
+2632,26.97,26.97,Driving
+2633,4.49,4.49,Driving
+2634,6.23,6.23,Driving
+2635,8.95,8.95,Driving
+2636,21.53,21.53,Driving
+2637,27.29,27.29,Driving
+2638,28.14,28.14,Driving
+2639,24.06,24.06,Driving
+2640,20.55,20.55,Driving
+2641,19.26,19.26,Driving
+2642,19.41,19.41,Driving
+2643,21.75,21.75,Driving
+2644,20.75,20.75,Driving
+2645,19.67,19.67,Driving
+2646,19.99,19.99,Driving
+2647,25.31,25.31,Driving
+2648,27.51,27.51,Driving
+2649,27.29,27.29,Driving
+2650,25.84,25.84,Driving
+2651,24.33,24.33,Driving
+2652,22.41,22.41,Driving
+2653,20.71,20.71,Driving
+2654,20.13,20.13,Driving
+2655,18.47,18.47,Driving
+2656,18.36,18.36,Driving
+2657,17.88,17.88,Driving
+2658,17.21,17.21,Driving
+2659,16.92,16.92,Driving
+2660,16.86,16.86,Driving
+2661,16.87,16.87,Driving
+2662,16.64,16.64,Driving
+2663,16.03,16.03,Driving
+2664,15.73,15.73,Driving
+2665,15.26,15.26,Driving
+2666,15.88,15.88,Driving
+2667,15.56,15.56,Driving
+2668,15.48,15.48,Driving
+2669,15.85,15.85,Driving
+2670,15.42,15.42,Driving
+2671,15.80,15.80,Driving
+2672,15.33,15.33,Driving
+2673,9.45,9.45,Driving
+2674,6.87,6.87,Driving
+2675,3.21,3.21,Driving
+2676,3.18,3.18,Driving
+2677,1.02,1.02,Driving
+2678,1.76,1.76,Driving
+2679,24.46,24.46,Driving
+2680,22.33,22.33,Driving
+2681,21.08,21.08,Driving
+2682,0.57,0.00,Not driving
+2683,0.64,0.00,Not driving
+2684,0.64,0.00,Not driving
+2685,0.66,0.00,Not driving
+2686,0.66,0.00,Not driving
+2687,0.66,0.00,Not driving
+2688,0.65,0.00,Not driving
+2689,0.65,0.00,Not driving
+2690,0.66,0.00,Not driving
+2691,0.66,0.00,Not driving
+2692,18.56,18.56,Driving
+2693,18.57,18.57,Driving
+2694,19.89,19.89,Driving
+2695,12.54,12.54,Driving
+2696,21.02,21.02,Driving
+2697,25.52,25.52,Driving
+2698,20.88,20.88,Driving
+2699,17.95,17.95,Driving
+2700,26.34,26.34,Driving
+2701,23.61,23.61,Driving
+2702,18.97,18.97,Driving
+2703,11.86,11.86,Driving
+2704,0.25,0.00,Not driving
+2705,0.50,0.00,Not driving
+2706,20.85,20.85,Driving
+2707,20.84,20.84,Driving
+2708,20.49,20.49,Driving
+2709,20.65,20.65,Driving
+2710,0.91,0.91,Driving
+2711,25.35,25.35,Driving
+2712,25.96,25.96,Driving
+2713,27.70,27.70,Driving
+2714,27.83,27.83,Driving
+2715,28.18,28.18,Driving
+2716,27.98,27.98,Driving
+2717,21.95,21.95,Driving
+2718,21.98,21.98,Driving
+2719,20.86,20.86,Driving
+2720,20.76,20.76,Driving
+2721,19.46,19.46,Driving
+2722,17.90,17.90,Driving
+2723,17.43,17.43,Driving
+2724,17.49,17.49,Driving
+2725,17.42,17.42,Driving
+2726,17.43,17.43,Driving
+2727,17.06,17.06,Driving
+2728,16.44,16.44,Driving
+2729,16.62,16.62,Driving
+2730,16.53,16.53,Driving
+2731,8.75,8.75,Driving
+2732,0.21,0.00,Not driving
+2733,15.17,15.17,Driving
+2734,0.63,0.00,Not driving
+2735,0.40,0.00,Not driving
+2736,21.85,21.85,Driving
+2737,24.23,24.23,Driving
+2738,23.21,23.21,Driving
+2739,22.06,22.06,Driving
+2740,21.05,21.05,Driving
+2741,20.12,20.12,Driving
+2742,0.66,0.00,Not driving
+2743,0.66,0.00,Not driving
+2744,0.66,0.00,Not driving
+2745,0.66,0.00,Not driving
+2746,0.66,0.00,Not driving
+2747,0.66,0.00,Not driving
+2748,0.66,0.00,Not driving
+2749,0.22,0.00,Not driving
+2750,27.80,27.80,Driving
+2751,17.21,17.21,Driving
+2752,14.80,14.80,Driving
+2753,15.75,15.75,Driving
+2754,14.97,14.97,Driving
+2755,16.26,16.26,Driving
+2756,18.04,18.04,Driving
+2757,9.85,9.85,Driving
+2758,10.99,10.99,Driving
+2759,23.12,23.12,Driving
+2760,20.89,20.89,Driving
+2761,18.48,18.48,Driving
+2762,25.92,25.92,Driving
+2763,26.86,26.86,Driving
+2764,5.88,5.88,Driving
+2765,5.03,5.03,Driving
+2766,13.16,13.16,Driving
+2767,17.62,17.62,Driving
+2768,17.01,17.01,Driving
+2769,18.73,18.73,Driving
+2770,17.23,17.23,Driving
+2771,16.51,16.51,Driving
+2772,1.56,1.56,Driving
+2773,0.62,0.00,Not driving
+2774,0.66,0.00,Not driving
+2775,0.66,0.00,Not driving
+2776,0.66,0.00,Not driving
+2777,17.79,17.79,Driving
+2778,19.48,19.48,Driving
+2779,21.94,21.94,Driving
+2780,23.02,23.02,Driving
+2781,20.84,20.84,Driving
+2782,20.38,20.38,Driving
+2783,8.73,8.73,Driving
+2784,11.29,11.29,Driving
+2785,9.55,9.55,Driving
+2786,17.20,17.20,Driving
+2787,17.75,17.75,Driving
+2788,17.84,17.84,Driving
+2789,18.54,18.54,Driving
+2790,20.73,20.73,Driving
+2791,21.28,21.28,Driving
+2792,22.01,22.01,Driving
+2793,23.83,23.83,Driving
+2794,21.15,21.15,Driving
+2795,13.50,13.50,Driving
+2796,0.45,0.00,Not driving
+2797,0.37,0.00,Not driving
+2798,0.65,0.00,Not driving
+2799,0.65,0.00,Not driving
+2800,0.66,0.00,Not driving
+2801,0.66,0.00,Not driving
+2802,0.66,0.00,Not driving
+2803,0.66,0.00,Not driving
+2804,0.51,0.00,Not driving
+2805,26.21,26.21,Driving
+2806,27.34,27.34,Driving
+2807,27.22,27.22,Driving
+2808,24.26,24.26,Driving
+2809,26.82,26.82,Driving
+2810,26.64,26.64,Driving
+2811,25.53,25.53,Driving
+2812,21.26,21.26,Driving
+2813,20.62,20.62,Driving
+2814,22.88,22.88,Driving
+2815,24.76,24.76,Driving
+2816,22.85,22.85,Driving
+2817,29.83,29.83,Driving
+2818,22.45,22.45,Driving
+2819,17.46,17.46,Driving
+2820,13.05,13.05,Driving
+2821,11.86,11.86,Driving
+2822,13.17,13.17,Driving
+2823,11.04,11.04,Driving
+2824,12.89,12.89,Driving
+2825,0.60,0.00,Not driving
+2826,0.66,0.00,Not driving
+2827,0.66,0.00,Not driving
+2828,0.67,0.00,Not driving
+2829,0.67,0.00,Not driving
+2830,0.67,0.00,Not driving
+2831,0.66,0.00,Not driving
+2832,0.03,0.00,Not driving
+2833,26.77,26.77,Driving
+2834,20.86,20.86,Driving
+2835,28.57,28.57,Driving
+2836,21.94,21.94,Driving
+2837,21.66,21.66,Driving
+2838,16.96,16.96,Driving
+2839,21.04,21.04,Driving
+2840,18.42,18.42,Driving
+2841,19.24,19.24,Driving
+2842,18.43,18.43,Driving
+2843,15.42,15.42,Driving
+2844,16.90,16.90,Driving
+2845,23.29,23.29,Driving
+2846,23.05,23.05,Driving
+2847,23.46,23.46,Driving
+2848,24.95,24.95,Driving
+2849,24.42,24.42,Driving
+2850,20.73,20.73,Driving
+2851,23.90,23.90,Driving
+2852,25.81,25.81,Driving
+2853,28.98,28.98,Driving
+2854,25.92,25.92,Driving
+2855,24.84,24.84,Driving
+2856,23.12,23.12,Driving
+2857,22.46,22.46,Driving
+2858,16.50,16.50,Driving
+2859,0.42,0.00,Not driving
+2860,0.41,0.00,Not driving
+2861,1.09,1.09,Driving
+2862,0.19,0.00,Not driving
+2863,0.85,0.00,Not driving
+2864,0.88,0.88,Driving
+2865,0.86,0.86,Driving
+2866,0.86,0.86,Driving
+2867,0.85,0.00,Not driving
+2868,13.71,13.71,Driving
+2869,29.24,29.24,Driving
+2870,28.66,28.66,Driving
+2871,28.52,28.52,Driving
+2872,28.05,28.05,Driving
+2873,27.60,27.60,Driving
+2874,27.48,27.48,Driving
+2875,27.85,27.85,Driving
+2876,27.63,27.63,Driving
+2877,27.82,27.82,Driving
+2878,27.11,27.11,Driving
+2879,26.02,26.02,Driving
+2880,23.98,23.98,Driving
+2881,22.88,22.88,Driving
+2882,0.22,0.00,Not driving
+2883,8.87,8.87,Driving
+2884,12.57,12.57,Driving
+2885,11.94,11.94,Driving
+2886,0.86,0.86,Driving
+2887,0.87,0.87,Driving
+2888,0.87,0.87,Driving
+2889,0.87,0.87,Driving
+2890,0.86,0.86,Driving
+2891,0.86,0.86,Driving
+2892,0.85,0.00,Not driving
+2893,0.86,0.86,Driving
+2894,0.85,0.00,Not driving
+2895,0.79,0.00,Not driving
+2896,0.81,0.00,Not driving
+2897,0.85,0.00,Not driving
+2898,0.73,0.00,Not driving
+2899,15.60,15.60,Driving
+2900,19.62,19.62,Driving
+2901,17.81,17.81,Driving
+2902,9.89,9.89,Driving
+2903,0.85,0.00,Not driving
+2904,0.83,0.00,Not driving
+2905,0.54,0.00,Not driving
+2906,18.85,18.85,Driving
+2907,31.54,31.54,Driving
+2908,30.77,30.77,Driving
+2909,21.79,21.79,Driving
+2910,15.83,15.83,Driving
+2911,25.14,25.14,Driving
+2912,24.57,24.57,Driving
+2913,20.84,20.84,Driving
+2914,16.04,16.04,Driving
+2915,18.71,18.71,Driving
+2916,15.18,15.18,Driving
+2917,15.01,15.01,Driving
+2918,16.70,16.70,Driving
+2919,16.06,16.06,Driving
+2920,14.76,14.76,Driving
+2921,14.24,14.24,Driving
+2922,16.20,16.20,Driving
+2923,18.52,18.52,Driving
+2924,17.86,17.86,Driving
+2925,17.18,17.18,Driving
+2926,15.51,15.51,Driving
+2927,17.46,17.46,Driving
+2928,9.57,9.57,Driving
+2929,25.01,25.01,Driving
+2930,27.11,27.11,Driving
+2931,24.33,24.33,Driving
+2932,19.80,19.80,Driving
+2933,4.50,4.50,Driving
+2934,18.75,18.75,Driving
+2935,19.80,19.80,Driving
+2936,18.98,18.98,Driving
+2937,18.96,18.96,Driving
+2938,21.21,21.21,Driving
+2939,17.03,17.03,Driving
+2940,17.92,17.92,Driving
+2941,16.97,16.97,Driving
+2942,7.09,7.09,Driving
+2943,18.23,18.23,Driving
+2944,25.07,25.07,Driving
+2945,18.39,18.39,Driving
+2946,19.87,19.87,Driving
+2947,20.26,20.26,Driving
+2948,0.24,0.00,Not driving
+2949,0.62,0.00,Not driving
+2950,5.11,5.11,Driving
+2951,23.27,23.27,Driving
+2952,25.69,25.69,Driving
+2953,27.02,27.02,Driving
+2954,25.18,25.18,Driving
+2955,24.11,24.11,Driving
+2956,16.64,16.64,Driving
+2957,19.57,19.57,Driving
+2958,20.52,20.52,Driving
+2959,17.40,17.40,Driving
+2960,16.77,16.77,Driving
+2961,0.82,0.00,Not driving
+2962,0.83,0.00,Not driving
+2963,0.85,0.00,Not driving
+2964,0.85,0.00,Not driving
+2965,0.84,0.00,Not driving
+2966,0.86,0.86,Driving
+2967,30.52,30.52,Driving
+2968,29.35,29.35,Driving
+2969,27.45,27.45,Driving
+2970,26.06,26.06,Driving
+2971,27.53,27.53,Driving
+2972,29.50,29.50,Driving
+2973,21.13,21.13,Driving
+2974,7.16,7.16,Driving
+2975,1.11,1.11,Driving
+2976,10.69,10.69,Driving
+2977,12.59,12.59,Driving
+2978,0.86,0.86,Driving
+2979,1.00,1.00,Driving
+2980,1.05,1.05,Driving
+2981,0.81,0.00,Not driving
+2982,1.18,1.18,Driving
+2983,15.67,15.67,Driving
+2984,19.53,19.53,Driving
+2985,17.53,17.53,Driving
+2986,9.77,9.77,Driving
+2987,0.84,0.00,Not driving
+2988,0.81,0.00,Not driving
+2989,0.51,0.00,Not driving
+2990,14.73,14.73,Driving
+2991,31.37,31.37,Driving
+2992,30.91,30.91,Driving
+2993,30.81,30.81,Driving
+2994,30.16,30.16,Driving
+2995,29.80,29.80,Driving
+2996,29.74,29.74,Driving
+2997,29.95,29.95,Driving
+2998,29.63,29.63,Driving
+2999,30.00,30.00,Driving
+3000,29.23,29.23,Driving
+3001,28.18,28.18,Driving
+3002,25.63,25.63,Driving
+3003,24.53,24.53,Driving
+3004,1.06,1.06,Driving
+3005,15.75,15.75,Driving
+3006,0.69,0.00,Not driving
+3007,0.82,0.00,Not driving
+3008,0.85,0.00,Not driving
+3009,0.63,0.00,Not driving
+3010,0.86,0.86,Driving
+3011,0.70,0.00,Not driving
+3012,0.63,0.00,Not driving
+3013,0.68,0.00,Not driving
+3014,0.71,0.00,Not driving
+3015,4.40,4.40,Driving
+3016,6.94,6.94,Driving
+3017,14.11,14.11,Driving
+3018,15.80,15.80,Driving
+3019,16.37,16.37,Driving
+3020,20.01,20.01,Driving
+3021,18.89,18.89,Driving
+3022,13.46,13.46,Driving
+3023,11.39,11.39,Driving
+3024,30.93,30.93,Driving
+3025,0.70,0.00,Not driving
+3026,0.64,0.00,Not driving
+3027,20.83,20.83,Driving
+3028,14.04,14.04,Driving
+3029,17.01,17.01,Driving
+3030,17.88,17.88,Driving
+3031,15.13,15.13,Driving
+3032,13.07,13.07,Driving
+3033,12.05,12.05,Driving
+3034,11.79,11.79,Driving
+3035,9.87,9.87,Driving
+3036,0.61,0.00,Not driving
+3037,0.41,0.00,Not driving
+3038,5.12,5.12,Driving
+3039,24.23,24.23,Driving
+3040,26.94,26.94,Driving
+3041,28.40,28.40,Driving
+3042,25.91,25.91,Driving
+3043,24.98,24.98,Driving
+3044,17.41,17.41,Driving
+3045,20.58,20.58,Driving
+3046,21.40,21.40,Driving
+3047,17.98,17.98,Driving
+3048,17.48,17.48,Driving
+3049,0.33,0.00,Not driving
+3050,1.03,1.03,Driving
+3051,1.03,1.03,Driving
+3052,1.07,1.07,Driving
+3053,1.07,1.07,Driving
+3054,1.05,1.05,Driving
+3055,25.05,25.05,Driving
+3056,21.13,21.13,Driving
+3057,26.68,26.68,Driving
+3058,16.43,16.43,Driving
+3059,18.33,18.33,Driving
+3060,17.82,17.82,Driving
+3061,15.65,15.65,Driving
+3062,15.11,15.11,Driving
+3063,15.04,15.04,Driving
+3064,15.04,15.04,Driving
+3065,13.55,13.55,Driving
+3066,3.45,3.45,Driving
+3067,12.58,12.58,Driving
+3068,13.47,13.47,Driving
+3069,13.64,13.64,Driving
+3070,13.68,13.68,Driving
+3071,12.29,12.29,Driving
+3072,12.42,12.42,Driving
+3073,13.66,13.66,Driving
+3074,12.88,12.88,Driving
+3075,13.98,13.98,Driving
+3076,15.72,15.72,Driving
+3077,16.62,16.62,Driving
+3078,17.08,17.08,Driving
+3079,18.56,18.56,Driving
+3080,18.12,18.12,Driving
+3081,18.68,18.68,Driving
+3082,17.58,17.58,Driving
+3083,1.03,1.03,Driving
+3084,1.04,1.04,Driving
+3085,1.06,1.06,Driving
+3086,1.05,1.05,Driving
+3087,1.04,1.04,Driving
+3088,1.07,1.07,Driving
+3089,0.98,0.98,Driving
+3090,0.98,0.98,Driving
+3091,0.98,0.98,Driving
+3092,0.93,0.93,Driving
+3093,0.91,0.91,Driving
+3094,0.84,0.00,Not driving
+3095,0.77,0.00,Not driving
+3096,9.18,9.18,Driving
+3097,19.11,19.11,Driving
+3098,19.78,19.78,Driving
+3099,12.53,12.53,Driving
+3100,15.32,15.32,Driving
+3101,13.70,13.70,Driving
+3102,0.67,0.00,Not driving
+3103,0.66,0.00,Not driving
+3104,0.70,0.00,Not driving
+3105,0.70,0.00,Not driving
+3106,0.64,0.00,Not driving
+3107,0.67,0.00,Not driving
+3108,0.30,0.00,Not driving
+3109,20.64,20.64,Driving
+3110,13.77,13.77,Driving
+3111,16.99,16.99,Driving
+3112,17.69,17.69,Driving
+3113,14.93,14.93,Driving
+3114,13.08,13.08,Driving
+3115,12.11,12.11,Driving
+3116,11.67,11.67,Driving
+3117,10.17,10.17,Driving
+3118,0.93,0.93,Driving
+3119,0.46,0.00,Not driving
+3120,0.67,0.00,Not driving
+3121,0.72,0.00,Not driving
+3122,0.85,0.00,Not driving
+3123,0.29,0.00,Not driving
+3124,0.92,0.92,Driving
+3125,20.44,20.44,Driving
+3126,13.90,13.90,Driving
+3127,17.13,17.13,Driving
+3128,17.63,17.63,Driving
+3129,15.03,15.03,Driving
+3130,13.00,13.00,Driving
+3131,12.24,12.24,Driving
+3132,11.51,11.51,Driving
+3133,9.90,9.90,Driving
+3134,0.65,0.00,Not driving
+3135,0.70,0.00,Not driving
+3136,0.67,0.00,Not driving
+3137,21.07,21.07,Driving
+3138,19.72,19.72,Driving
+3139,29.80,29.80,Driving
+3140,15.70,15.70,Driving
+3141,15.49,15.49,Driving
+3142,16.35,16.35,Driving
+3143,17.65,17.65,Driving
+3144,16.48,16.48,Driving
+3145,16.92,16.92,Driving
+3146,17.32,17.32,Driving
+3147,17.54,17.54,Driving
+3148,18.80,18.80,Driving
+3149,19.29,19.29,Driving
+3150,16.88,16.88,Driving
+3151,20.29,20.29,Driving
+3152,18.32,18.32,Driving
+3153,19.13,19.13,Driving
+3154,16.47,16.47,Driving
+3155,15.81,15.81,Driving
+3156,15.68,15.68,Driving
+3157,15.31,15.31,Driving
+3158,15.23,15.23,Driving
+3159,7.78,7.78,Driving
+3160,12.98,12.98,Driving
+3161,14.38,14.38,Driving
+3162,12.99,12.99,Driving
+3163,12.31,12.31,Driving
+3164,12.44,12.44,Driving
+3165,13.76,13.76,Driving
+3166,11.67,11.67,Driving
+3167,13.81,13.81,Driving
+3168,15.04,15.04,Driving
+3169,16.65,16.65,Driving
+3170,14.59,14.59,Driving
+3171,15.39,15.39,Driving
+3172,15.57,15.57,Driving
+3173,13.56,13.56,Driving
+3174,12.21,12.21,Driving
+3175,11.22,11.22,Driving
+3176,12.28,12.28,Driving
+3177,0.66,0.00,Not driving
+3178,1.50,1.50,Driving
+3179,20.57,20.57,Driving
+3180,13.54,13.54,Driving
+3181,16.89,16.89,Driving
+3182,17.58,17.58,Driving
+3183,14.92,14.92,Driving
+3184,12.93,12.93,Driving
+3185,12.25,12.25,Driving
+3186,11.77,11.77,Driving
+3187,9.92,9.92,Driving
+3188,1.07,1.07,Driving
+3189,1.06,1.06,Driving
+3190,31.72,31.72,Driving
+3191,26.64,26.64,Driving
+3192,25.25,25.25,Driving
+3193,21.95,21.95,Driving
+3194,30.65,30.65,Driving
+3195,30.01,30.01,Driving
+3196,30.47,30.47,Driving
+3197,29.01,29.01,Driving
+3198,28.00,28.00,Driving
+3199,30.02,30.02,Driving
+3200,26.93,26.93,Driving
+3201,25.06,25.06,Driving
+3202,22.22,22.22,Driving
+3203,20.03,20.03,Driving
+3204,19.32,19.32,Driving
+3205,18.97,18.97,Driving
+3206,18.56,18.56,Driving
+3207,19.16,19.16,Driving
+3208,19.03,19.03,Driving
+3209,17.93,17.93,Driving
+3210,17.19,17.19,Driving
+3211,17.54,17.54,Driving
+3212,17.27,17.27,Driving
+3213,13.19,13.19,Driving
+3214,18.71,18.71,Driving
+3215,17.90,17.90,Driving
+3216,17.52,17.52,Driving
+3217,0.12,0.00,Not driving
+3218,10.90,10.90,Driving
+3219,22.04,22.04,Driving
+3220,3.11,3.11,Driving
+3221,1.00,1.00,Driving
+3222,1.06,1.06,Driving
+3223,0.90,0.90,Driving
+3224,0.28,0.00,Not driving
+3225,0.70,0.00,Not driving
+3226,8.66,8.66,Driving
+3227,12.44,12.44,Driving
+3228,13.66,13.66,Driving
+3229,13.56,13.56,Driving
+3230,16.77,16.77,Driving
+3231,15.12,15.12,Driving
+3232,14.53,14.53,Driving
+3233,14.41,14.41,Driving
+3234,13.52,13.52,Driving
+3235,0.70,0.00,Not driving
+3236,0.79,0.00,Not driving
+3237,0.67,0.00,Not driving
+3238,0.71,0.00,Not driving
+3239,0.69,0.00,Not driving
+3240,8.66,8.66,Driving
+3241,12.58,12.58,Driving
+3242,11.88,11.88,Driving
+3243,1.12,1.12,Driving
+3244,1.06,1.06,Driving
+3245,1.04,1.04,Driving
+3246,0.53,0.00,Not driving
+3247,22.84,22.84,Driving
+3248,23.16,23.16,Driving
+3249,22.57,22.57,Driving
+3250,21.35,21.35,Driving
+3251,18.20,18.20,Driving
+3252,17.71,17.71,Driving
+3253,18.43,18.43,Driving
+3254,15.98,15.98,Driving
+3255,16.45,16.45,Driving
+3256,16.24,16.24,Driving
+3257,27.35,27.35,Driving
+3258,7.93,7.93,Driving
+3259,10.21,10.21,Driving
+3260,11.18,11.18,Driving
+3261,13.09,13.09,Driving
+3262,17.19,17.19,Driving
+3263,14.60,14.60,Driving
+3264,14.36,14.36,Driving
+3265,14.44,14.44,Driving
+3266,13.50,13.50,Driving
+3267,12.80,12.80,Driving
+3268,10.24,10.24,Driving
+3269,13.96,13.96,Driving
+3270,13.54,13.54,Driving
+3271,12.95,12.95,Driving
+3272,12.91,12.91,Driving
+3273,12.55,12.55,Driving
+3274,10.24,10.24,Driving
+3275,11.34,11.34,Driving
+3276,9.64,9.64,Driving
+3277,6.04,6.04,Driving
+3278,0.67,0.00,Not driving
+3279,0.53,0.00,Not driving
+3280,0.34,0.00,Not driving
+3281,14.48,14.48,Driving
+3282,1.10,1.10,Driving
+3283,1.10,1.10,Driving
+3284,1.08,1.08,Driving
+3285,0.50,0.00,Not driving
+3286,7.98,7.98,Driving
+3287,6.36,6.36,Driving
+3288,6.19,6.19,Driving
+3289,7.38,7.38,Driving
+3290,6.87,6.87,Driving
+3291,8.58,8.58,Driving
+3292,1.63,1.63,Driving
+3293,18.84,18.84,Driving
+3294,19.23,19.23,Driving
+3295,18.58,18.58,Driving
+3296,13.25,13.25,Driving
+3297,6.86,6.86,Driving
+3298,0.20,0.00,Not driving
+3299,6.23,6.23,Driving
+3300,10.44,10.44,Driving
+3301,15.07,15.07,Driving
+3302,8.37,8.37,Driving
+3303,4.58,4.58,Driving
+3304,1.17,1.17,Driving
+3305,9.51,9.51,Driving
+3306,13.15,13.15,Driving
+3307,12.59,12.59,Driving
+3308,1.08,1.08,Driving
+3309,3.11,3.11,Driving
+3310,0.53,0.00,Not driving
+3311,0.27,0.00,Not driving
+3312,0.08,0.00,Not driving
+3313,0.14,0.00,Not driving
+3314,0.09,0.00,Not driving
+3315,8.36,8.36,Driving
+3316,16.99,16.99,Driving
+3317,13.40,13.40,Driving
+3318,16.40,16.40,Driving
+3319,17.12,17.12,Driving
+3320,13.05,13.05,Driving
+3321,22.17,22.17,Driving
+3322,16.39,16.39,Driving
+3323,16.06,16.06,Driving
+3324,18.19,18.19,Driving
+3325,14.09,14.09,Driving
+3326,12.21,12.21,Driving
+3327,10.63,10.63,Driving
+3328,13.73,13.73,Driving
+3329,13.81,13.81,Driving
+3330,15.51,15.51,Driving
+3331,21.18,21.18,Driving
+3332,17.97,17.97,Driving
+3333,10.47,10.47,Driving
+3334,9.47,9.47,Driving
+3335,11.98,11.98,Driving
+3336,12.99,12.99,Driving
+3337,11.60,11.60,Driving
+3338,12.47,12.47,Driving
+3339,13.62,13.62,Driving
+3340,12.16,12.16,Driving
+3341,11.53,11.53,Driving
+3342,0.60,0.00,Not driving
+3343,0.41,0.00,Not driving
+3344,24.10,24.10,Driving
+3345,26.18,26.18,Driving
+3346,25.93,25.93,Driving
+3347,24.59,24.59,Driving
+3348,22.38,22.38,Driving
+3349,21.34,21.34,Driving
+3350,19.66,19.66,Driving
+3351,0.38,0.00,Not driving
+3352,26.12,26.12,Driving
+3353,15.42,15.42,Driving
+3354,21.14,21.14,Driving
+3355,20.93,20.93,Driving
+3356,14.65,14.65,Driving
+3357,14.85,14.85,Driving
+3358,16.16,16.16,Driving
+3359,5.87,5.87,Driving
+3360,17.28,17.28,Driving
+3361,16.62,16.62,Driving
+3362,17.17,17.17,Driving
+3363,17.40,17.40,Driving
+3364,17.37,17.37,Driving
+3365,18.49,18.49,Driving
+3366,20.61,20.61,Driving
+3367,18.41,18.41,Driving
+3368,18.31,18.31,Driving
+3369,14.13,14.13,Driving
+3370,11.99,11.99,Driving
+3371,11.17,11.17,Driving
+3372,12.19,12.19,Driving
+3373,13.59,13.59,Driving
+3374,15.00,15.00,Driving
+3375,13.62,13.62,Driving
+3376,17.36,17.36,Driving
+3377,2.38,2.38,Driving
+3378,11.10,11.10,Driving
+3379,4.55,4.55,Driving
+3380,6.74,6.74,Driving
+3381,13.88,13.88,Driving
+3382,7.33,7.33,Driving
+3383,12.59,12.59,Driving
+3384,7.84,7.84,Driving
+3385,8.11,8.11,Driving
+3386,11.06,11.06,Driving
+3387,20.63,20.63,Driving
+3388,14.16,14.16,Driving
+3389,9.94,9.94,Driving
+3390,12.18,12.18,Driving
+3391,21.72,21.72,Driving
+3392,22.86,22.86,Driving
+3393,17.07,17.07,Driving
+3394,15.01,15.01,Driving
+3395,14.93,14.93,Driving
+3396,11.33,11.33,Driving
+3397,13.40,13.40,Driving
+3398,14.93,14.93,Driving
+3399,15.64,15.64,Driving
+3400,13.90,13.90,Driving
+3401,13.66,13.66,Driving
+3402,13.76,13.76,Driving
+3403,11.73,11.73,Driving
+3404,11.86,11.86,Driving
+3405,11.67,11.67,Driving
+3406,11.23,11.23,Driving
+3407,12.84,12.84,Driving
+3408,10.34,10.34,Driving
+3409,12.21,12.21,Driving
+3410,11.73,11.73,Driving
+3411,2.72,2.72,Driving
+3412,14.82,14.82,Driving
+3413,26.68,26.68,Driving
+3414,25.19,25.19,Driving
+3415,19.97,19.97,Driving
+3416,17.98,17.98,Driving
+3417,17.33,17.33,Driving
+3418,16.70,16.70,Driving
+3419,15.18,15.18,Driving
+3420,14.68,14.68,Driving
+3421,8.06,8.06,Driving
+3422,0.05,0.00,Not driving
+3423,21.15,21.15,Driving
+3424,14.87,14.87,Driving
+3425,21.47,21.47,Driving
+3426,12.65,12.65,Driving
+3427,0.64,0.00,Not driving
+3428,0.68,0.00,Not driving
+3429,0.70,0.00,Not driving
+3430,5.01,5.01,Driving
+3431,1.02,1.02,Driving
+3432,0.35,0.00,Not driving
+3433,9.44,9.44,Driving
+3434,1.04,1.04,Driving
+3435,1.05,1.05,Driving
+3436,1.02,1.02,Driving
+3437,1.02,1.02,Driving
+3438,1.02,1.02,Driving
+3439,1.05,1.05,Driving
+3440,1.05,1.05,Driving
+3441,1.05,1.05,Driving
+3442,1.01,1.01,Driving
+3443,10.60,10.60,Driving
+3444,21.50,21.50,Driving
+3445,3.07,3.07,Driving
+3446,0.70,0.00,Not driving
+3447,0.31,0.00,Not driving
+3448,23.36,23.36,Driving
+3449,25.41,25.41,Driving
+3450,23.69,23.69,Driving
+3451,0.61,0.00,Not driving
+3452,0.69,0.00,Not driving
+3453,0.65,0.00,Not driving
+3454,0.66,0.00,Not driving
+3455,0.67,0.00,Not driving
+3456,0.68,0.00,Not driving
+3457,0.67,0.00,Not driving
+3458,0.03,0.00,Not driving
+3459,17.32,17.32,Driving
+3460,24.80,24.80,Driving
+3461,20.26,20.26,Driving
+3462,3.46,3.46,Driving
+3463,16.41,16.41,Driving
+3464,27.86,27.86,Driving
+3465,0.95,0.95,Driving
+3466,1.10,1.10,Driving
+3467,0.85,0.00,Not driving
+3468,0.82,0.00,Not driving
+3469,0.90,0.90,Driving
+3470,1.21,1.21,Driving
+3471,1.14,1.14,Driving
+3472,1.12,1.12,Driving
+3473,1.14,1.14,Driving
+3474,0.26,0.00,Not driving
+3475,0.81,0.00,Not driving
+3476,1.20,1.20,Driving
+3477,1.15,1.15,Driving
+3478,0.95,0.95,Driving
+3479,0.90,0.90,Driving
+3480,1.29,1.29,Driving
+3481,27.96,27.96,Driving
+3482,4.36,4.36,Driving
+3483,6.46,6.46,Driving
+3484,8.98,8.98,Driving
+3485,22.28,22.28,Driving
+3486,27.88,27.88,Driving
+3487,28.63,28.63,Driving
+3488,24.87,24.87,Driving
+3489,21.54,21.54,Driving
+3490,19.77,19.77,Driving
+3491,20.14,20.14,Driving
+3492,22.45,22.45,Driving
+3493,21.35,21.35,Driving
+3494,20.38,20.38,Driving
+3495,20.86,20.86,Driving
+3496,25.92,25.92,Driving
+3497,28.46,28.46,Driving
+3498,28.20,28.20,Driving
+3499,26.44,26.44,Driving
+3500,25.33,25.33,Driving
+3501,23.40,23.40,Driving
+3502,21.22,21.22,Driving
+3503,21.02,21.02,Driving
+3504,19.06,19.06,Driving
+3505,18.91,18.91,Driving
+3506,18.67,18.67,Driving
+3507,17.78,17.78,Driving
+3508,17.50,17.50,Driving
+3509,17.62,17.62,Driving
+3510,17.59,17.59,Driving
+3511,17.30,17.30,Driving
+3512,16.32,16.32,Driving
+3513,15.99,15.99,Driving
+3514,15.91,15.91,Driving
+3515,16.24,16.24,Driving
+3516,16.07,16.07,Driving
+3517,15.80,15.80,Driving
+3518,16.32,16.32,Driving
+3519,15.71,15.71,Driving
+3520,16.54,16.54,Driving
+3521,15.66,15.66,Driving
+3522,9.73,9.73,Driving
+3523,7.06,7.06,Driving
+3524,3.49,3.49,Driving
+3525,3.07,3.07,Driving
+3526,0.68,0.00,Not driving
+3527,0.49,0.00,Not driving
+3528,0.39,0.00,Not driving
+3529,2.25,2.25,Driving
+3530,15.53,15.53,Driving
+3531,15.22,15.22,Driving
+3532,13.12,13.12,Driving
+3533,13.89,13.89,Driving
+3534,17.13,17.13,Driving
+3535,16.40,16.40,Driving
+3536,16.35,16.35,Driving
+3537,17.21,17.21,Driving
+3538,16.26,16.26,Driving
+3539,15.98,15.98,Driving
+3540,15.04,15.04,Driving
+3541,13.85,13.85,Driving
+3542,28.81,28.81,Driving
+3543,21.99,21.99,Driving
+3544,21.01,21.01,Driving
+3545,15.91,15.91,Driving
+3546,18.61,18.61,Driving
+3547,18.21,18.21,Driving
+3548,9.50,9.50,Driving
+3549,5.75,5.75,Driving
+3550,8.63,8.63,Driving
+3551,9.53,9.53,Driving
+3552,1.07,1.07,Driving
+3553,1.20,1.20,Driving
+3554,1.12,1.12,Driving
+3555,1.15,1.15,Driving
+3556,0.73,0.00,Not driving
+3557,0.62,0.00,Not driving
+3558,1.12,1.12,Driving
+3559,0.44,0.00,Not driving
+3560,0.89,0.89,Driving
+3561,1.18,1.18,Driving
+3562,25.06,25.06,Driving
+3563,14.62,14.62,Driving
+3564,23.70,23.70,Driving
+3565,14.89,14.89,Driving
+3566,13.65,13.65,Driving
+3567,14.51,14.51,Driving
+3568,13.92,13.92,Driving
+3569,7.72,7.72,Driving
+3570,13.25,13.25,Driving
+3571,12.04,12.04,Driving
+3572,9.70,9.70,Driving
+3573,8.59,8.59,Driving
+3574,9.45,9.45,Driving
+3575,7.17,7.17,Driving
+3576,8.26,8.26,Driving
+3577,8.33,8.33,Driving
+3578,8.45,8.45,Driving
+3579,7.10,7.10,Driving
+3580,6.57,6.57,Driving
+3581,5.65,5.65,Driving
+3582,5.48,5.48,Driving
+3583,9.31,9.31,Driving
+3584,10.19,10.19,Driving
+3585,9.32,9.32,Driving
+3586,8.72,8.72,Driving
+3587,1.06,1.06,Driving
+3588,0.72,0.00,Not driving
+3589,0.78,0.00,Not driving
+3590,0.84,0.00,Not driving
+3591,0.80,0.00,Not driving
+3592,0.79,0.00,Not driving
+3593,0.85,0.00,Not driving
+3594,0.82,0.00,Not driving
+3595,0.61,0.00,Not driving
+3596,22.88,22.88,Driving
+3597,23.11,23.11,Driving
+3598,21.60,21.60,Driving
+3599,0.30,0.00,Not driving
+3600,0.99,0.99,Driving
+3601,1.00,1.00,Driving
+3602,0.03,0.00,Not driving
+3603,14.71,14.71,Driving
+3604,9.59,9.59,Driving
+3605,12.49,12.49,Driving
+3606,13.69,13.69,Driving
+3607,11.47,11.47,Driving
+3608,12.12,12.12,Driving
+3609,13.56,13.56,Driving
+3610,14.87,14.87,Driving
+3611,11.84,11.84,Driving
+3612,15.76,15.76,Driving
+3613,16.58,16.58,Driving
+3614,13.19,13.19,Driving
+3615,0.71,0.00,Not driving
+3616,0.79,0.00,Not driving
+3617,0.79,0.00,Not driving
+3618,0.81,0.00,Not driving
+3619,0.81,0.00,Not driving
+3620,0.88,0.88,Driving
+3621,0.78,0.00,Not driving
+3622,0.69,0.00,Not driving
+3623,0.73,0.00,Not driving
+3624,0.73,0.00,Not driving
+3625,0.74,0.00,Not driving
+3626,0.72,0.00,Not driving
+3627,0.71,0.00,Not driving
+3628,0.78,0.00,Not driving
+3629,0.73,0.00,Not driving
+3630,0.74,0.00,Not driving
+3631,0.74,0.00,Not driving
+3632,0.74,0.00,Not driving
+3633,0.77,0.00,Not driving
+3634,0.77,0.00,Not driving
+3635,12.75,12.75,Driving
+3636,7.60,7.60,Driving
+3637,12.13,12.13,Driving
+3638,12.50,12.50,Driving
+3639,13.08,13.08,Driving
+3640,23.46,23.46,Driving
+3641,21.49,21.49,Driving
+3642,26.96,26.96,Driving
+3643,23.13,23.13,Driving
+3644,13.36,13.36,Driving
+3645,13.27,13.27,Driving
+3646,13.77,13.77,Driving
+3647,9.42,9.42,Driving
+3648,12.96,12.96,Driving
+3649,12.46,12.46,Driving
+3650,10.69,10.69,Driving
+3651,7.87,7.87,Driving
+3652,10.79,10.79,Driving
+3653,10.85,10.85,Driving
+3654,11.93,11.93,Driving
+3655,8.81,8.81,Driving
+3656,8.69,8.69,Driving
+3657,9.56,9.56,Driving
+3658,11.70,11.70,Driving
+3659,8.82,8.82,Driving
+3660,10.35,10.35,Driving
+3661,8.59,8.59,Driving
+3662,9.73,9.73,Driving
+3663,10.61,10.61,Driving
+3664,9.82,9.82,Driving
+3665,9.13,9.13,Driving
+3666,8.89,8.89,Driving
+3667,9.17,9.17,Driving
+3668,8.17,8.17,Driving
+3669,8.49,8.49,Driving
+3670,8.21,8.21,Driving
+3671,8.58,8.58,Driving
+3672,9.71,9.71,Driving
+3673,11.61,11.61,Driving
+3674,8.99,8.99,Driving
+3675,9.52,9.52,Driving
+3676,9.17,9.17,Driving
+3677,11.67,11.67,Driving
+3678,11.51,11.51,Driving
+3679,10.78,10.78,Driving
+3680,11.06,11.06,Driving
+3681,0.71,0.00,Not driving
+3682,0.69,0.00,Not driving
+3683,0.69,0.00,Not driving
+3684,0.67,0.00,Not driving
+3685,0.74,0.00,Not driving
+3686,6.29,6.29,Driving
+3687,3.36,3.36,Driving
+3688,0.91,0.91,Driving
+3689,1.13,1.13,Driving
+3690,0.82,0.00,Not driving
+3691,0.76,0.00,Not driving
+3692,0.89,0.89,Driving
+3693,1.17,1.17,Driving
+3694,1.14,1.14,Driving
+3695,1.15,1.15,Driving
+3696,1.16,1.16,Driving
+3697,0.26,0.00,Not driving
+3698,0.80,0.00,Not driving
+3699,1.22,1.22,Driving
+3700,1.14,1.14,Driving
+3701,0.92,0.92,Driving
+3702,0.88,0.88,Driving
+3703,1.26,1.26,Driving
+3704,9.25,9.25,Driving
+3705,0.88,0.88,Driving
+3706,0.88,0.88,Driving
+3707,0.88,0.88,Driving
+3708,0.86,0.86,Driving
+3709,0.86,0.86,Driving
+3710,0.86,0.86,Driving
+3711,0.84,0.00,Not driving
+3712,0.84,0.00,Not driving
+3713,0.85,0.00,Not driving
+3714,0.81,0.00,Not driving
+3715,0.82,0.00,Not driving
+3716,0.86,0.86,Driving
+3717,0.74,0.00,Not driving
+3718,27.94,27.94,Driving
+3719,16.51,16.51,Driving
+3720,22.71,22.71,Driving
+3721,22.32,22.32,Driving
+3722,15.69,15.69,Driving
+3723,15.85,15.85,Driving
+3724,16.99,16.99,Driving
+3725,6.36,6.36,Driving
+3726,18.47,18.47,Driving
+3727,17.39,17.39,Driving
+3728,18.45,18.45,Driving
+3729,18.48,18.48,Driving
+3730,18.01,18.01,Driving
+3731,19.33,19.33,Driving
+3732,21.57,21.57,Driving
+3733,19.42,19.42,Driving
+3734,19.35,19.35,Driving
+3735,15.16,15.16,Driving
+3736,12.89,12.89,Driving
+3737,11.81,11.81,Driving
+3738,12.60,12.60,Driving
+3739,14.40,14.40,Driving
+3740,16.11,16.11,Driving
+3741,14.62,14.62,Driving
+3742,0.69,0.00,Not driving
+3743,0.69,0.00,Not driving
+3744,0.69,0.00,Not driving
+3745,0.71,0.00,Not driving
+3746,0.67,0.00,Not driving
+3747,0.70,0.00,Not driving
+3748,0.68,0.00,Not driving
+3749,0.70,0.00,Not driving
+3750,16.63,16.63,Driving
+3751,13.44,13.44,Driving
+3752,10.46,10.46,Driving
+3753,10.11,10.11,Driving
+3754,10.44,10.44,Driving
+3755,10.89,10.89,Driving
+3756,10.53,10.53,Driving
+3757,2.56,2.56,Driving
+3758,10.85,10.85,Driving
+3759,17.25,17.25,Driving
+3760,32.08,32.08,Driving
+3761,13.51,13.51,Driving
+3762,21.74,21.74,Driving
+3763,17.22,17.22,Driving
+3764,20.60,20.60,Driving
+3765,12.74,12.74,Driving
+3766,9.63,9.63,Driving
+3767,15.32,15.32,Driving
+3768,30.45,30.45,Driving
+3769,30.14,30.14,Driving
+3770,30.66,30.66,Driving
+3771,0.22,0.00,Not driving
+3772,0.25,0.00,Not driving
+3773,28.48,28.48,Driving
+3774,21.67,21.67,Driving
+3775,21.70,21.70,Driving
+3776,21.47,21.47,Driving
+3777,16.85,16.85,Driving
+3778,15.12,15.12,Driving
+3779,4.15,4.15,Driving
+3780,17.06,17.06,Driving
+3781,17.40,17.40,Driving
+3782,18.76,18.76,Driving
+3783,19.27,19.27,Driving
+3784,20.26,20.26,Driving
+3785,19.18,19.18,Driving
+3786,16.97,16.97,Driving
+3787,16.18,16.18,Driving
+3788,14.63,14.63,Driving
+3789,13.95,13.95,Driving
+3790,4.11,4.11,Driving
+3791,13.58,13.58,Driving
+3792,15.34,15.34,Driving
+3793,15.32,15.32,Driving
+3794,14.56,14.56,Driving
+3795,14.31,14.31,Driving
+3796,15.24,15.24,Driving
+3797,13.08,13.08,Driving
+3798,13.17,13.17,Driving
+3799,0.42,0.00,Not driving
+3800,0.11,0.00,Not driving
+3801,0.74,0.00,Not driving
+3802,0.79,0.00,Not driving
+3803,0.85,0.00,Not driving
+3804,0.29,0.00,Not driving
+3805,0.78,0.00,Not driving
+3806,0.77,0.00,Not driving
+3807,0.87,0.87,Driving
+3808,0.27,0.00,Not driving
+3809,0.45,0.00,Not driving
+3810,0.15,0.00,Not driving
+3811,0.73,0.00,Not driving
+3812,0.81,0.00,Not driving
+3813,8.03,8.03,Driving
+3814,6.74,6.74,Driving
+3815,6.33,6.33,Driving
+3816,7.72,7.72,Driving
+3817,7.20,7.20,Driving
+3818,1.05,1.05,Driving
+3819,0.33,0.00,Not driving
+3820,1.03,1.03,Driving
+3821,11.96,11.96,Driving
+3822,7.02,7.02,Driving
+3823,11.51,11.51,Driving
+3824,11.82,11.82,Driving
+3825,12.38,12.38,Driving
+3826,21.89,21.89,Driving
+3827,20.15,20.15,Driving
+3828,25.48,25.48,Driving
+3829,21.32,21.32,Driving
+3830,12.77,12.77,Driving
+3831,12.53,12.53,Driving
+3832,12.54,12.54,Driving
+3833,8.94,8.94,Driving
+3834,12.04,12.04,Driving
+3835,11.80,11.80,Driving
+3836,9.96,9.96,Driving
+3837,7.31,7.31,Driving
+3838,9.75,9.75,Driving
+3839,10.10,10.10,Driving
+3840,10.65,10.65,Driving
+3841,8.70,8.70,Driving
+3842,8.18,8.18,Driving
+3843,8.88,8.88,Driving
+3844,11.08,11.08,Driving
+3845,8.11,8.11,Driving
+3846,9.84,9.84,Driving
+3847,7.95,7.95,Driving
+3848,9.37,9.37,Driving
+3849,10.00,10.00,Driving
+3850,9.38,9.38,Driving
+3851,8.74,8.74,Driving
+3852,8.04,8.04,Driving
+3853,8.37,8.37,Driving
+3854,7.74,7.74,Driving
+3855,7.68,7.68,Driving
+3856,7.84,7.84,Driving
+3857,8.24,8.24,Driving
+3858,8.58,8.58,Driving
+3859,10.26,10.26,Driving
+3860,0.11,0.00,Not driving
+3861,1.04,1.04,Driving
+3862,1.05,1.05,Driving
+3863,1.08,1.08,Driving
+3864,1.08,1.08,Driving
+3865,1.05,1.05,Driving
+3866,1.04,1.04,Driving
+3867,0.12,0.00,Not driving
+3868,1.05,1.05,Driving
+3869,1.06,1.06,Driving
+3870,1.12,1.12,Driving
+3871,22.44,22.44,Driving
+3872,24.02,24.02,Driving
+3873,15.65,15.65,Driving
+3874,21.00,21.00,Driving
+3875,15.77,15.77,Driving
+3876,18.41,18.41,Driving
+3877,16.22,16.22,Driving
+3878,20.68,20.68,Driving
+3879,23.44,23.44,Driving
+3880,19.85,19.85,Driving
+3881,17.33,17.33,Driving
+3882,15.97,15.97,Driving
+3883,16.52,16.52,Driving
+3884,15.26,15.26,Driving
+3885,18.03,18.03,Driving
+3886,17.72,17.72,Driving
+3887,18.26,18.26,Driving
+3888,17.66,17.66,Driving
+3889,16.24,16.24,Driving
+3890,13.10,13.10,Driving
+3891,16.23,16.23,Driving
+3892,15.31,15.31,Driving
+3893,14.82,14.82,Driving
+3894,13.14,13.14,Driving
+3895,15.07,15.07,Driving
+3896,14.00,14.00,Driving
+3897,13.05,13.05,Driving
+3898,13.84,13.84,Driving
+3899,12.54,12.54,Driving
+3900,11.77,11.77,Driving
+3901,13.11,13.11,Driving
+3902,13.36,13.36,Driving
+3903,13.68,13.68,Driving
+3904,12.07,12.07,Driving
+3905,12.87,12.87,Driving
+3906,12.48,12.48,Driving
+3907,11.80,11.80,Driving
+3908,14.54,14.54,Driving
+3909,1.06,1.06,Driving
+3910,1.03,1.03,Driving
+3911,1.42,1.42,Driving
+3912,0.82,0.00,Not driving
+3913,1.10,1.10,Driving
+3914,0.73,0.00,Not driving
+3915,0.39,0.00,Not driving
+3916,0.97,0.97,Driving
+3917,1.05,1.05,Driving
+3918,1.06,1.06,Driving
+3919,1.41,1.41,Driving
+3920,0.83,0.00,Not driving
+3921,1.10,1.10,Driving
+3922,0.69,0.00,Not driving
+3923,0.40,0.00,Not driving
+3924,13.27,13.27,Driving
+3925,0.27,0.00,Not driving
+3926,0.66,0.00,Not driving
+3927,0.09,0.00,Not driving
+3928,1.46,1.46,Driving
+3929,0.23,0.00,Not driving
+3930,0.70,0.00,Not driving
+3931,0.06,0.00,Not driving
+3932,1.46,1.46,Driving
+3933,4.29,4.29,Driving
+3934,1.20,1.20,Driving
+3935,1.21,1.21,Driving
+3936,14.60,14.60,Driving
+3937,15.24,15.24,Driving
+3938,15.98,15.98,Driving
+3939,24.45,24.45,Driving
+3940,22.05,22.05,Driving
+3941,19.60,19.60,Driving
+3942,17.47,17.47,Driving
+3943,18.83,18.83,Driving
+3944,17.93,17.93,Driving
+3945,1.16,1.16,Driving
+3946,1.19,1.19,Driving
+3947,4.28,4.28,Driving
+3948,19.73,19.73,Driving
+3949,21.72,21.72,Driving
+3950,22.67,22.67,Driving
+3951,21.32,21.32,Driving
+3952,20.38,20.38,Driving
+3953,14.05,14.05,Driving
+3954,1.55,1.55,Driving
+3955,0.65,0.00,Not driving
+3956,0.67,0.00,Not driving
+3957,0.68,0.00,Not driving
+3958,0.65,0.00,Not driving
+3959,1.54,1.54,Driving
+3960,0.61,0.00,Not driving
+3961,0.66,0.00,Not driving
+3962,0.65,0.00,Not driving
+3963,0.66,0.00,Not driving
+3964,18.58,18.58,Driving
+3965,16.18,16.18,Driving
+3966,16.48,16.48,Driving
+3967,22.49,22.49,Driving
+3968,14.20,14.20,Driving
+3969,11.06,11.06,Driving
+3970,0.88,0.88,Driving
+3971,0.67,0.00,Not driving
+3972,0.65,0.00,Not driving
+3973,0.85,0.00,Not driving
+3974,0.67,0.00,Not driving
+3975,0.68,0.00,Not driving
+3976,0.70,0.00,Not driving
+3977,0.66,0.00,Not driving
+3978,0.63,0.00,Not driving
+3979,0.76,0.00,Not driving
+3980,0.88,0.88,Driving
+3981,0.68,0.00,Not driving
+3982,0.68,0.00,Not driving
+3983,0.84,0.00,Not driving
+3984,0.66,0.00,Not driving
+3985,0.68,0.00,Not driving
+3986,0.70,0.00,Not driving
+3987,0.66,0.00,Not driving
+3988,0.60,0.00,Not driving
+3989,0.73,0.00,Not driving
+3990,0.88,0.88,Driving
+3991,6.81,6.81,Driving
+3992,13.22,13.22,Driving
+3993,14.46,14.46,Driving
+3994,18.17,18.17,Driving
+3995,17.06,17.06,Driving
+3996,1.04,1.04,Driving
+3997,1.06,1.06,Driving
+3998,1.05,1.05,Driving
+3999,1.07,1.07,Driving
+4000,1.08,1.08,Driving
+4001,1.01,1.01,Driving
+4002,1.05,1.05,Driving
+4003,1.05,1.05,Driving
+4004,1.06,1.06,Driving
+4005,1.06,1.06,Driving
+4006,1.03,1.03,Driving
+4007,11.77,11.77,Driving
+4008,12.33,12.33,Driving
+4009,13.15,13.15,Driving
+4010,20.00,20.00,Driving
+4011,17.93,17.93,Driving
+4012,15.82,15.82,Driving
+4013,14.57,14.57,Driving
+4014,15.28,15.28,Driving
+4015,1.05,1.05,Driving
+4016,1.02,1.02,Driving
+4017,0.04,0.00,Not driving
+4018,1.03,1.03,Driving
+4019,1.03,1.03,Driving
+4020,0.05,0.00,Not driving
+4021,1.04,1.04,Driving
+4022,3.74,3.74,Driving
+4023,16.98,16.98,Driving
+4024,19.04,19.04,Driving
+4025,19.93,19.93,Driving
+4026,18.89,18.89,Driving
+4027,17.76,17.76,Driving
+4028,0.73,0.00,Not driving
+4029,0.78,0.00,Not driving
+4030,0.87,0.87,Driving
+4031,0.63,0.00,Not driving
+4032,0.86,0.86,Driving
+4033,0.70,0.00,Not driving
+4034,0.68,0.00,Not driving
+4035,0.70,0.00,Not driving
+4036,0.73,0.00,Not driving
+4037,0.69,0.00,Not driving
+4038,0.76,0.00,Not driving
+4039,0.78,0.00,Not driving
+4040,0.61,0.00,Not driving
+4041,0.87,0.87,Driving
+4042,0.69,0.00,Not driving
+4043,0.66,0.00,Not driving
+4044,0.66,0.00,Not driving
+4045,0.69,0.00,Not driving
+4046,0.69,0.00,Not driving
+4047,0.80,0.00,Not driving
+4048,0.79,0.00,Not driving
+4049,14.94,14.94,Driving
+4050,16.05,16.05,Driving
+4051,15.13,15.13,Driving
+4052,0.85,0.00,Not driving
+4053,0.65,0.00,Not driving
+4054,0.67,0.00,Not driving
+4055,0.84,0.00,Not driving
+4056,0.72,0.00,Not driving
+4057,0.66,0.00,Not driving
+4058,0.67,0.00,Not driving
+4059,0.65,0.00,Not driving
+4060,0.64,0.00,Not driving
+4061,0.68,0.00,Not driving
+4062,0.86,0.86,Driving
+4063,0.68,0.00,Not driving
+4064,0.64,0.00,Not driving
+4065,0.86,0.86,Driving
+4066,0.65,0.00,Not driving
+4067,0.67,0.00,Not driving
+4068,0.69,0.00,Not driving
+4069,0.67,0.00,Not driving
+4070,0.67,0.00,Not driving
+4071,0.72,0.00,Not driving
+4072,0.89,0.89,Driving
+4073,0.66,0.00,Not driving
+4074,0.68,0.00,Not driving
+4075,0.87,0.87,Driving
+4076,9.21,9.21,Driving
+4077,8.26,8.26,Driving
+4078,9.30,9.30,Driving
+4079,9.34,9.34,Driving
+4080,8.13,8.13,Driving
+4081,8.82,8.82,Driving
+4082,10.42,10.42,Driving
+4083,5.75,5.75,Driving
+4084,8.08,8.08,Driving
+4085,7.32,7.32,Driving
+4086,7.17,7.17,Driving
+4087,9.87,9.87,Driving
+4088,9.34,9.34,Driving
+4089,9.08,9.08,Driving
+4090,0.42,0.00,Not driving
+4091,0.40,0.00,Not driving
+4092,0.38,0.00,Not driving
+4093,5.72,5.72,Driving
+4094,18.85,18.85,Driving
+4095,18.02,18.02,Driving
+4096,15.91,15.91,Driving
+4097,0.68,0.00,Not driving
+4098,0.53,0.00,Not driving
+4099,0.34,0.00,Not driving
+4100,0.67,0.00,Not driving
+4101,0.48,0.00,Not driving
+4102,0.34,0.00,Not driving
+4103,0.70,0.00,Not driving
+4104,0.55,0.00,Not driving
+4105,6.49,6.49,Driving
+4106,7.62,7.62,Driving
+4107,0.77,0.00,Not driving
+4108,0.68,0.00,Not driving
+4109,0.65,0.00,Not driving
+4110,0.68,0.00,Not driving
+4111,0.68,0.00,Not driving
+4112,0.51,0.00,Not driving
+4113,0.76,0.00,Not driving
+4114,0.66,0.00,Not driving
+4115,0.63,0.00,Not driving
+4116,0.65,0.00,Not driving
+4117,0.71,0.00,Not driving
+4118,0.51,0.00,Not driving
+4119,0.75,0.00,Not driving
+4120,0.68,0.00,Not driving
+4121,0.68,0.00,Not driving
+4122,0.69,0.00,Not driving
+4123,16.60,16.60,Driving
+4124,11.37,11.37,Driving
+4125,7.96,7.96,Driving
+4126,0.32,0.00,Not driving
+4127,0.98,0.98,Driving
+4128,1.05,1.05,Driving
+4129,0.01,0.00,Not driving
+4130,0.32,0.00,Not driving
+4131,0.99,0.99,Driving
+4132,1.05,1.05,Driving
+4133,0.01,0.00,Not driving
+4134,0.32,0.00,Not driving
+4135,0.98,0.98,Driving
+4136,1.01,1.01,Driving
+4137,12.48,12.48,Driving
+4138,8.07,8.07,Driving
+4139,6.92,6.92,Driving
+4140,8.55,8.55,Driving
+4141,9.44,9.44,Driving
+4142,6.82,6.82,Driving
+4143,10.52,10.52,Driving
+4144,10.44,10.44,Driving
+4145,0.76,0.00,Not driving
+4146,0.72,0.00,Not driving
+4147,0.69,0.00,Not driving
+4148,0.71,0.00,Not driving
+4149,0.70,0.00,Not driving
+4150,0.76,0.00,Not driving
+4151,0.75,0.00,Not driving
+4152,0.72,0.00,Not driving
+4153,0.72,0.00,Not driving
+4154,0.66,0.00,Not driving
+4155,0.76,0.00,Not driving
+4156,0.73,0.00,Not driving
+4157,0.75,0.00,Not driving
+4158,0.73,0.00,Not driving
+4159,13.50,13.50,Driving
+4160,7.91,7.91,Driving
+4161,6.70,6.70,Driving
+4162,1.06,1.06,Driving
+4163,1.08,1.08,Driving
+4164,1.11,1.11,Driving
+4165,1.06,1.06,Driving
+4166,1.11,1.11,Driving
+4167,1.08,1.08,Driving
+4168,1.02,1.02,Driving
+4169,1.12,1.12,Driving
+4170,1.11,1.11,Driving
+4171,0.87,0.87,Driving
+4172,0.84,0.00,Not driving
+4173,0.83,0.00,Not driving
+4174,0.87,0.87,Driving
+4175,0.82,0.00,Not driving
+4176,0.69,0.00,Not driving
+4177,0.89,0.89,Driving
+4178,0.61,0.00,Not driving
+4179,0.87,0.87,Driving
+4180,0.73,0.00,Not driving
+4181,0.70,0.00,Not driving
+4182,0.74,0.00,Not driving
+4183,0.72,0.00,Not driving
+4184,0.86,0.86,Driving
+4185,0.84,0.00,Not driving
+4186,0.82,0.00,Not driving
+4187,0.67,0.00,Not driving
+4188,0.73,0.00,Not driving
+4189,0.62,0.00,Not driving
+4190,0.82,0.00,Not driving
+4191,0.61,0.00,Not driving
+4192,0.72,0.00,Not driving
+4193,0.65,0.00,Not driving
+4194,0.86,0.86,Driving
+4195,9.07,9.07,Driving
+4196,5.96,5.96,Driving
+4197,4.88,4.88,Driving
+4198,3.16,3.16,Driving
+4199,1.76,1.76,Driving
+4200,0.78,0.00,Not driving
+4201,0.71,0.00,Not driving
+4202,0.66,0.00,Not driving
+4203,0.78,0.00,Not driving
+4204,0.84,0.00,Not driving
+4205,0.90,0.90,Driving
+4206,0.70,0.00,Not driving
+4207,0.68,0.00,Not driving
+4208,0.62,0.00,Not driving
+4209,0.66,0.00,Not driving
+4210,0.61,0.00,Not driving
+4211,0.67,0.00,Not driving
+4212,0.82,0.00,Not driving
+4213,0.63,0.00,Not driving
+4214,0.79,0.00,Not driving
+4215,0.69,0.00,Not driving
+4216,0.67,0.00,Not driving
+4217,0.75,0.00,Not driving
+4218,0.73,0.00,Not driving
+4219,0.73,0.00,Not driving
+4220,0.64,0.00,Not driving
+4221,0.77,0.00,Not driving
+4222,8.19,8.19,Driving
+4223,5.62,5.62,Driving
+4224,4.04,4.04,Driving
+4225,3.12,3.12,Driving
+4226,1.89,1.89,Driving
+4227,1.36,1.36,Driving
+4228,0.97,0.97,Driving
+4229,0.05,0.00,Not driving
+4230,0.04,0.00,Not driving
+4231,0.04,0.00,Not driving
+4232,0.06,0.00,Not driving
+4233,0.04,0.00,Not driving
+4234,0.05,0.00,Not driving
+4235,0.02,0.00,Not driving
+4236,0.04,0.00,Not driving
+4237,0.04,0.00,Not driving
+4238,0.04,0.00,Not driving
+4239,0.03,0.00,Not driving
+4240,0.02,0.00,Not driving
+4241,0.04,0.00,Not driving
+4242,0.03,0.00,Not driving
+4243,0.06,0.00,Not driving
+4244,0.05,0.00,Not driving
+4245,0.02,0.00,Not driving
+4246,0.05,0.00,Not driving
+4247,0.03,0.00,Not driving
+4248,0.05,0.00,Not driving
+4249,0.03,0.00,Not driving
+4250,0.02,0.00,Not driving
+4251,0.06,0.00,Not driving
+4252,0.05,0.00,Not driving
+4253,0.02,0.00,Not driving
+4254,0.01,0.00,Not driving
+4255,0.03,0.00,Not driving
+4256,0.02,0.00,Not driving
+4257,0.03,0.00,Not driving
+4258,0.05,0.00,Not driving
+4259,0.06,0.00,Not driving
+4260,0.03,0.00,Not driving
+4261,0.06,0.00,Not driving
+4262,0.06,0.00,Not driving
+4263,0.03,0.00,Not driving
+4264,0.01,0.00,Not driving
+4265,0.05,0.00,Not driving
+4266,0.05,0.00,Not driving
+4267,0.08,0.00,Not driving
+4268,0.06,0.00,Not driving
+4269,0.05,0.00,Not driving
+4270,0.07,0.00,Not driving
+4271,0.02,0.00,Not driving
+4272,0.04,0.00,Not driving
+4273,0.04,0.00,Not driving
+4274,0.07,0.00,Not driving
+4275,0.05,0.00,Not driving
+4276,0.03,0.00,Not driving
+4277,0.06,0.00,Not driving
+4278,0.03,0.00,Not driving
+4279,0.05,0.00,Not driving
+4280,0.03,0.00,Not driving
+4281,0.04,0.00,Not driving
+4282,0.05,0.00,Not driving
+4283,0.04,0.00,Not driving
+4284,0.03,0.00,Not driving
+4285,0.06,0.00,Not driving
+4286,0.05,0.00,Not driving
+4287,0.04,0.00,Not driving
+4288,0.05,0.00,Not driving
+4289,0.03,0.00,Not driving
+4290,0.07,0.00,Not driving
+4291,0.04,0.00,Not driving
+4292,0.05,0.00,Not driving
+4293,0.05,0.00,Not driving
+4294,0.03,0.00,Not driving
+4295,0.02,0.00,Not driving
+4296,0.04,0.00,Not driving
+4297,0.05,0.00,Not driving
+4298,0.06,0.00,Not driving
+4299,0.05,0.00,Not driving
+4300,0.02,0.00,Not driving
+4301,0.05,0.00,Not driving
+4302,0.05,0.00,Not driving
+4303,0.06,0.00,Not driving
+4304,0.05,0.00,Not driving
+4305,0.02,0.00,Not driving
+4306,0.06,0.00,Not driving
+4307,0.03,0.00,Not driving
+4308,0.05,0.00,Not driving
+4309,0.02,0.00,Not driving
+4310,0.05,0.00,Not driving
+4311,0.03,0.00,Not driving
+4312,0.06,0.00,Not driving
+4313,0.07,0.00,Not driving
+4314,0.06,0.00,Not driving
+4315,0.02,0.00,Not driving
+4316,0.03,0.00,Not driving
+4317,0.03,0.00,Not driving
+4318,0.05,0.00,Not driving
+4319,0.05,0.00,Not driving
+4320,0.04,0.00,Not driving

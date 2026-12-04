@@ -1,5 +1,5 @@
 {
-  "source": "data/raw/own_rickshaw/test_run_data.csv (Normal Operation columns only)",
+  "source": "data/own_rickshaw/normal_operation_current_1hz.csv (Normal Operation run)",
   "V_sys": 48.0,
   "V_band": [
     44.0,

@@ -94,7 +94,7 @@ The robustness step (`s10_robustness.py`) is the slowest, at about 10-15 minutes
 | `s04_duty_cycle.py`, `packsim.py` | Synthetic duty cycle, vehicle model, pack circuit and thermal simulation |
 | `matlab/s04b_simulink_pack.m` | Builds and runs the Simulink pack model; exports traces and subsystem diagrams |
 | `s04c_simulink_figure.py` | Simulink versus Python comparison and model diagrams |
-| `s04d_measured_cycle.py` | Check of the synthetic duty against a measured current log (log not included) |
+| `s04d_measured_cycle.py` | Check of the synthetic duty against the authors' measured current log (`data/own_rickshaw/`, normal-operation run) |
 | `lifesim.py`, `fade_model.py` | Vectorised weekly ageing and cost simulator; fade-model equations |
 | `s05_scenarios_opt.py` | Deterministic scenarios, grid-search optimisation, station load |
 | `check_soc_shape.py` | Scheduled charging with the SEI-only SOC dependence |

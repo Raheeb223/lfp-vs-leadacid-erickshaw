@@ -4,6 +4,7 @@ paper/
 # Datasets: download from the original sources (see data/README.md)
 data/*
 !data/README.md
+!data/own_rickshaw/
 
 # Python
 __pycache__/

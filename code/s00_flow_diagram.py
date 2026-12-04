@@ -32,11 +32,11 @@ box(0, YS[6], 25, BH, "GMP Lithium pack (Bangladesh)\n3000 cycle records", dashe
 # models
 box(34, 31, 28, 9, "Calendar + cycle fade model\nsuperposition, power laws, Arrhenius\nLOTPO-CV, bootstrap (n = 351)\nexternal test; PyBaMM SEI check")
 box(34, 18.5, 22.5, 9, "1RC Thevenin model (pack)\nfit: DST; test: US06, FUDS\nvehicle + lumped thermal\nre-run in Simulink", fs=5.8)
-box(34, 6, 28, 9, "Weekly ageing loop (15 y)\nhourly SOC/temperature profile\nLFP vs lead-acid (Miner damage)")
+box(34, 6, 28, 9, "Weekly ageing loop (15 y simulated)\nhourly SOC/temperature profile\nLFP vs lead-acid (Miner damage)")
 box(34, -2.2, 28, 5.2, "Data-quality audit: excluded from\ncalibration and validation", dashed=True, fs=5.6)
 # outputs
 box(72, 31, 27, 9, "Validated fade law\nparameters with 95 % CIs")
-box(72, 18.5, 27, 9, "LCOS and cost per km\ngrid-search optimum\n(size, DoD cap, charging)")
+box(72, 18.5, 27, 9, "LCOS over first 10 y, cost per km\ngrid-search optimum\n(size, DoD cap, charging)")
 box(72, 6, 27, 9, "Monte Carlo bands (N = 4000)\nSobol indices (16 384 runs)\nstation load vs 40 kW limit")
 mid = [y + BH / 2 for y in YS]
 XL = 25.6   # right edge of data boxes (incl. pad)

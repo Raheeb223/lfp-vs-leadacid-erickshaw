@@ -1,7 +1,8 @@
 ﻿"""Step 4d: check the synthetic duty cycle against a measured e-rickshaw current log (author's own test run).
 
-Data: data/raw/own_rickshaw/test_run_data.csv, "Normal Operation" columns only (the "IEMS Operation"
-columns belong to another study and are not used). 1 Hz battery current, 4320 s (72 min), no voltage,
+Data: data/own_rickshaw/normal_operation_current_1hz.csv (released with this repository): the "Normal Operation"
+columns of the authors' test-run log; the "IEMS Operation" columns of the original log belong to another study and are
+neither used nor released. 1 Hz battery current, 4320 s (72 min), no voltage,
 speed or temperature channels. Battery power is therefore P = V_sys * I with an assumed system voltage
 V_sys = 48 V (4 x 12 V easy-bike pack); 44 V and 52 V bound the terminal-voltage range of the pack.
 
@@ -9,7 +10,7 @@ Outputs: results/measured_cycle.json, paper/figs/fig06c_measured_cycle.{pdf,png}
 """
 import os, csv
 import numpy as np
-from common import RAW, save_json, load_json, savefig, plt, C
+from common import ROOT, save_json, load_json, savefig, plt, C
 from packsim import simulate_day
 from lifesim import sim_lfp, sim_la, BASE
 
@@ -18,15 +19,12 @@ I_OFF = 0.85            # A: at or below this the motor is off (threshold used i
 HOURS = 8.0
 from lifesim import E_LFP_STD, E_LA_STD
 
-# ---------------- load Normal Operation columns (cols 0-3); IEMS columns (5-8) are ignored
-path = os.path.join(RAW, "own_rickshaw", "test_run_data.csv")
+# ---------------- load the Normal Operation log (time_s, current_A, corrected_current_A, state)
+path = os.path.join(ROOT, "data", "own_rickshaw", "normal_operation_current_1hz.csv")
 t, I = [], []
-with open(path, newline="", encoding="utf-8-sig") as f:
-    rows = list(csv.reader(f))
-assert rows[1][0].strip() == "Normal Operation" and rows[2][0].startswith("Time")
-for r in rows[3:]:
-    if r[0].strip():
-        t.append(float(r[0])); I.append(float(r[1]))
+with open(path, newline="", encoding="utf-8") as f:
+    for r in csv.DictReader(f):
+        t.append(float(r["time_s"])); I.append(float(r["current_A"]))
 t = np.array(t); I = np.array(I)
 assert np.all(np.diff(t) == 1.0) and (I >= 0).all()
 n = len(I)
@@ -98,7 +96,7 @@ for k, v in age.items():
           "LFP/LA LCOS", round(v["lfp_over_la_lcos"], 3), "sched gain", round(v["sched_gain"], 3),
           "sizes", round(v["E_la"], 2), round(v["E_lfp"], 2))
 
-save_json(dict(source="data/raw/own_rickshaw/test_run_data.csv (Normal Operation columns only)",
+save_json(dict(source="data/own_rickshaw/normal_operation_current_1hz.csv (Normal Operation run)",
                V_sys=V_SYS, V_band=[V_LO, V_HI], I_off=I_OFF, measured=meas, synthetic=synth,
                pack_measured=pack, pack_synthetic_512=syn_512, ageing=age, m_field=m_field), "measured_cycle.json")
 
