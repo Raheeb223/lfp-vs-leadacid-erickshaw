@@ -25,7 +25,14 @@ BASE = dict(
     # operating days per week (7 = every day of the year); upper SOC bound of the LFP pack (1 = full charge);
     # non-fade service-life cap of the LFP pack in years (inf = replacement by fade only)
     days=7.0, soc_max=1.0, life_cap=np.inf,
+    # review-5 sensitivity options (defaults reproduce the base model exactly):
+    # soc_mid  - first-stage target of the two-stage strategy, i.e. the lowest SOC at which the pack rests overnight
+    # c_clip   - lower clip on the mean C-rate in the cycle term (0.2 = calibration domain; 0 = extrapolate with b2)
+    # dT_solar - peak extra battery temperature from sun on the enclosure, 07:00-18:00, half-sine (K)
+    # cap_true - real capacity as a fraction of the labelled capacity (relabelled cells); cost uses the label
+    soc_mid=0.5, c_clip=0.2, dT_solar=0.0, cap_true=1.0,
 )
+SOLAR = np.where((H >= 7) & (H < 18), np.sin(np.pi * (H - 7) / 11), 0.0)   # daytime solar heating shape, peak 1
 E_LFP_STD = 5.12     # 16S 100 Ah LFP pack (kWh)
 E_LA_STD = 6.0       # five 12 V 100 Ah lead-acid batteries (kWh): the set size reported for Bangladeshi vehicles
 SOC_RESERVE = 0.10   # lowest SOC the LFP pack may reach (BMS cut-off margin)
@@ -50,14 +57,16 @@ def disc(w, r):
 def sim_lfp(E_nom, dod_max, strategy, n=None, p_cal=None, p_cyc=None, record=False, soc_fn=None, **kw):
     """strategy: 0 = uncontrolled (charge on arrival at 18:00, rest full overnight),
                  1 = scheduled (charge finishes at 07:00, rest at end-of-shift SOC),
-                 2 = two-stage (charge on arrival to 50 % SOC, rest, then finish at 0.2C just before 07:00).
+                 2 = two-stage (charge on arrival to 50 % SOC, rest, then finish at 0.2C just before 07:00),
+                 3 = scheduled with a rest floor (top up to soc_mid on arrival if below it, then as strategy 1).
     "Full" means the upper SOC bound soc_max (1.0 by default); the lowest allowed SOC is SOC_RESERVE, so the usable
     DoD is min(dod_max, soc_max - SOC_RESERVE).
     soc_fn: optional callable replacing the calendar SOC factor (1 + s1*SOC^s2); used only for sensitivity checks."""
     if n is None:
         n = max([np.size(E_nom), np.size(dod_max), np.size(strategy)] + [np.size(v) for v in kw.values()])
     P = {k: _arr(kw.get(k, v), n) for k, v in BASE.items()}
-    E_nom = _arr(E_nom, n); strategy = _arr(strategy, n)
+    E_lab = _arr(E_nom, n); strategy = _arr(strategy, n)
+    E_nom = E_lab * P["cap_true"]                   # physical energy; prices and salvage use the labelled energy E_lab
     smax = np.clip(P["soc_max"], 0.2, 1.0)
     dod_max = np.minimum(_arr(dod_max, n), smax - SOC_RESERVE)
     days = P["days"]
@@ -68,7 +77,7 @@ def sim_lfp(E_nom, dod_max, strategy, n=None, p_cal=None, p_cyc=None, record=Fal
     E_grid = P["E_day"] / (eta_rt * P["eta_charger"])
     dT_op = 4.3 * (4.0 / E_nom) ** 0.7               # operating temperature rise fitted to step-4 results
     Qc = np.zeros(n); Qy = np.zeros(n)
-    cost = P["price_lfp"] * E_nom + P["charger_lfp"]
+    cost = P["price_lfp"] * E_lab + P["charger_lfp"]
     energy_pv = np.zeros(n); n_repl = np.zeros(n); first_life = np.full(n, np.nan)
     w_start = np.zeros(n)                             # week in which the pack in service was installed
     infeasible = E_req / E_nom > dod_max              # cannot meet demand even when new
@@ -88,7 +97,7 @@ def sim_lfp(E_nom, dod_max, strategy, n=None, p_cal=None, p_cyc=None, record=Fal
         if eol.any():
             first_life = np.where(eol & np.isnan(first_life), w / 52, first_life)
             if w < WEEKS_COST:
-                cost = cost + eol * P["price_lfp"] * E_nom * disc(w, P["r"])
+                cost = cost + eol * P["price_lfp"] * E_lab * disc(w, P["r"])
                 n_repl += eol
             Qc = np.where(eol, 0, Qc); Qy = np.where(eol, 0, Qy); w_start = np.where(eol, w, w_start)
             soh = 1 - Qc - Qy
@@ -105,17 +114,22 @@ def sim_lfp(E_nom, dod_max, strategy, n=None, p_cal=None, p_cyc=None, record=Fal
         ch_s = np.clip((hh[None, :] - 5.0) / 8.0, 0, 1)
         soc_s = soc_end[:, None] + dod[:, None] * ch_s
         # two-stage: 0.2C to SOC_MID on arrival, rest, then 0.2C to full ending at 07:00 (13 h after 18:00)
-        s1 = np.maximum(soc_end, np.minimum(SOC_MID, smax))
+        s1 = np.maximum(soc_end, np.minimum(P["soc_mid"], smax))
         t1 = (s1 - soc_end) / c; t2 = (smax - s1) / c
         soc_2 = (soc_end[:, None] + c[:, None] * np.clip(hh[None, :], 0, t1[:, None])
                  + c[:, None] * np.clip(hh[None, :] - (13 - t2[:, None]), 0, t2[:, None]))
+        # scheduled with a rest floor (strategy 3): 0.2C top-up to soc_mid on arrival only if the pack is below it, rest,
+        # then the same slow 23:00-07:00 charge as strategy 1 from the higher of soc_end and soc_mid
+        soc_3 = np.where(hh[None, :] < 5.0, soc_end[:, None] + c[:, None] * np.clip(hh[None, :], 0, t1[:, None]),
+                         s1[:, None] + (smax - s1)[:, None] * np.clip((hh[None, :] - 5.0) / 8.0, 0, 1))
         st = strategy[:, None]
-        soc[:, night] = np.where(st == 1, soc_s, np.where(st == 2, soc_2, soc_u))[:, night]
+        soc[:, night] = np.where(st == 1, soc_s, np.where(st == 2, soc_2, np.where(st == 3, soc_3, soc_u)))[:, night]
         Tamb = week_temps(w, P["dT_amb"])
         charging01 = night[None, :] & (soc < smax[:, None] - 0.001) & (soc > soc_end[:, None] + 1e-6)
         charging2 = night[None, :] & ((hh[None, :] < t1[:, None]) | (hh[None, :] >= 13 - t2[:, None]))
-        charging = np.where(st == 2, charging2, charging01)
-        Tb = Tamb + dT_op[:, None] * (DRIVE[None, :] | charging)
+        charging3 = night[None, :] & ((hh[None, :] < t1[:, None]) | ((hh[None, :] >= 5.0) & (hh[None, :] < 13.0)))
+        charging = np.where(st == 2, charging2, np.where(st == 3, charging3, charging01))
+        Tb = Tamb + dT_op[:, None] * (DRIVE[None, :] | charging) + P["dT_solar"][:, None] * SOLAR[None, :]
         # day-averaged calendar stress factor (Arrhenius x SOC term), hourly resolution
         def kcal(Tb_, soc_):
             return (np.exp(pc[0])[:, None] * np.exp(-pc[1][:, None] / fm.R_GAS * (1 / (Tb_ + 273.15) - 1 / fm.T_REF))
@@ -127,7 +141,7 @@ def sim_lfp(E_nom, dod_max, strategy, n=None, p_cal=None, p_cyc=None, record=Fal
             kc = (days * kc + (7 - days) * kc_idle) / 7
         Qc = fm.step_state(Qc, kc * P["f_cal"], 7 * 24.0, pc[4])
         T_op = (Tb * DRIVE[None, :]).sum(1) / DRIVE.sum()
-        Cm = np.maximum(0.5 * (c + P["E_day"] / 8 / E_nom), 0.2)  # clipped to calibration range
+        Cm = np.maximum(0.5 * (c + P["E_day"] / 8 / E_nom), P["c_clip"])  # clipped to calibration range by default
         ky = np.exp(py[0]) * np.exp(-py[1] / fm.R_GAS * (1 / (T_op + 273.15) - 1 / fm.T_REF)) * np.clip(1 + py[2] * (dod - 0.8), 1e-3, None) * np.exp(py[3] * (Cm - 1))
         Qy = fm.step_state(Qy, ky * P["f_cyc"], days * dod, py[4])
         if w < WEEKS_COST:
@@ -136,13 +150,13 @@ def sim_lfp(E_nom, dod_max, strategy, n=None, p_cal=None, p_cyc=None, record=Fal
             energy_pv += days * P["E_day"] * dfac
         if w == WEEKS_COST - 1:
             soh_h = 1 - Qc - Qy
-            salvage = np.clip((soh_h - 0.8) / 0.2, 0, 1) * P["price_lfp"] * E_nom * disc(WEEKS_COST, P["r"])
+            salvage = np.clip((soh_h - 0.8) / 0.2, 0, 1) * P["price_lfp"] * E_lab * disc(WEEKS_COST, P["r"])
             cost = cost - salvage
         if record:
             traj.append(1 - Qc - Qy)
     lcos = np.where(infeasible, np.nan, cost / energy_pv)
     out = dict(lcos=lcos, cost_per_km=lcos * P["E_day"] / P["km_day"], first_life=np.where(np.isnan(first_life), 15.0, first_life),
-               n_repl=n_repl, infeasible=infeasible, soh_end=1 - Qc - Qy)
+               n_repl=n_repl, infeasible=infeasible, soh_end=1 - Qc - Qy, energy_pv=energy_pv)
     if record:
         out["traj"] = np.array(traj)
     return out
@@ -170,7 +184,7 @@ def sim_la(E_nom, n=None, record=False, **kw):
             D = np.where(eol, 0, D)
             soh = 1 - 0.2 * D
             dod = P["E_day"] / (P["eta_dis_la"] * P["u_la"] * E_nom * soh)
-        Tm = week_temps(w, P["dT_amb"])[:, DRIVE].mean(1) + 2.0
+        Tm = week_temps(w, P["dT_amb"])[:, DRIVE].mean(1) + 2.0 + P["dT_solar"] * SOLAR[DRIVE].mean()
         AF = np.where(Tm > 25, 2 ** ((Tm - 25) / P["T2_la"]), 1.0)
         N = P["N100"] * np.clip(dod, 0.05, 1.0) ** (-P["k_la"])
         D = D + P["days"] * AF / N

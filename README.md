@@ -19,24 +19,27 @@ This repository contains the complete analysis pipeline behind a study of whethe
 3. **External tests, without refitting.** The fade model is tested on LiFeYPO4 cells of another manufacturer (Sadil et al.) and on a 280 Ah prismatic LFP cell (University of Bath). A physics-based SEI check uses PyBaMM.
 4. **Pack model.** A first-order Thevenin circuit model is identified on CALCE A123 data and scaled to a 16S pack, with a lumped thermal model, a road-load vehicle model and a synthetic urban duty cycle. A Simulink re-implementation, built entirely from a MATLAB script, verifies the Python code.
 5. **Long-horizon ageing loop.** Weekly steps over 15 years in Dhaka's climate, for three overnight strategies: uncontrolled, scheduled (delayed) and two-stage charging, with an optional upper-SOC cap. Lead-acid life comes from a Palmgren-Miner cycle-life model (five-battery 6.0 kWh set, measured temperature rule).
-6. **Cost and decision analysis.** Levelised cost of storage (LCOS) over 10 years and a grid-search optimum of pack size, DoD limit, upper-SOC limit and charging strategy. The primary result is the **break-even lead-acid set life**: how long a lead-acid set must last to cost the same as LFP. The robustness analysis covers:
+6. **Cost and decision analysis.** Levelised cost of storage (LCOS) over 10 years and a grid-search optimum of pack size, DoD limit, upper-SOC limit and charging strategy. The primary result is a **break-even map** between LFP pack life and lead-acid set life: for any LFP pack life, the lead-acid set life at which the two cost the same. It needs neither an LFP fade multiplier nor the lead-acid ageing model. The robustness analysis covers:
    - Monte Carlo (N = 4000) and Sobol indices;
    - correlated-input scenarios;
    - break-even prices and lives;
    - a lead-acid evaluation against MIT laboratory data and against set lives reported in Bangladesh;
    - field-grade LFP scenarios (fade multiplier, or a non-fade service-life limit);
    - designs re-optimised for each sample;
-   - hot-pack, activation-energy, discount-rate, derating, DoD-coefficient and operating-day checks.
+   - hot-pack and daytime solar heating, activation-energy, discount-rate, derating, DoD-coefficient, operating-day and shift-length checks;
+   - a slower on-arrival baseline and scheduled charging with a rest-SOC floor;
+   - pack size chosen for minimum worst-case regret under uncertain demand, relabelled cells, LFP price, LFP-only extra costs and a driver cash-flow example.
 
 ## Main findings
 
-- **Break-even lead-acid set life.** Against field-grade LFP packs, a five-battery lead-acid set must last more than a median 24 months (95% range 13-52) to be cheaper. Against cells like a tested 280 Ah cell, the figure is 46 months, and against poor cells 13 months. Reported set lives in Bangladesh are 8-18 months, and sellers claim up to 24.
+- **Break-even.** An LFP pack has the lower 10-year LCOS if it lasts about twice as long as the five-battery lead-acid set it replaces (Monte Carlo median; 95% range about 0.9-3.6 times). For the 8-18 months reported for lead-acid sets, LFP packs must last about 1.3-3 years. Modelled LFP lives (4.4 years survey-anchored; about 5 and 8.5 years for two tested cell types) meet this, but if the 750-800 Ah turnover reported for e-rickshaw LFP cells were their life, lead-acid would be cheaper. The conclusion is therefore conditional on field LFP life.
 - **The fade model failed its absolute external tests.** It under-predicted fade on two other cell types (x1.2 and x1.5-1.7), and there a throughput power law was at least as accurate. Absolute LFP life is therefore treated as uncertain.
 - **Scheduled charging:**
-  - extends LFP life by a median 23% (11-45%) and lowers LCOS by 10% (3-21%), or 1.5% for nominal cells in the optimised design;
+  - extends modelled LFP life by a median 23% (11-45%) and lowers LCOS by 10% (3-21%), or 1.5% for nominal cells in the optimised design; against a slower 0.1C on-arrival charger the gains are 18% and 8%;
+  - a 20% rest-SOC floor keeps almost all of the gain and protects aged packs from over-discharge;
   - the life gain falls to 12-14% with an SEI-only SOC dependence, and to zero if packs are retired for reasons other than fade;
   - it lowers a 50-vehicle station's peak from 57 to 25 kW. This is a load-shifting effect that does not depend on battery ageing.
-- **Neither a DoD limit below 90% nor a top-of-charge cap lowered cost** under the fitted model. The data cannot resolve a DoD effect, so this is "not supported by the available data", not "proven irrelevant".
+- **Neither a DoD limit below 90% nor a top-of-charge cap lowered cost** under the fitted model. The data cannot resolve a DoD effect, so this is "not supported by the available data", not "proven irrelevant". The 5.0 kWh optimum is a boundary solution; under uncertain demand (3.0-4.4 kWh/day) a 6.0 kWh pack limits the worst-case cost penalty to 11-15%.
 
 Monte Carlo shares of samples in which LFP is cheaper are reported in `results/` as secondary quantities. They depend on the sampled ranges and are not probabilities.
 ## Repository layout
@@ -100,6 +103,7 @@ The robustness step (`s10_robustness.py`) is the slowest, at about 10-15 minutes
 | `s06c_leadacid_evidence.py` | Field-anchored lead-acid scenarios and break-even lead-acid life |
 | `s10_robustness.py` | Discount rate, hot packs, cycle-ageing activation energy, DoD optimum per bootstrap set, per-sample re-optimisation, lead-acid derating |
 | `s11_breakeven_life_sobol.py` | Break-even lead-acid set life under uncertainty, Sobol with set-life input, DoD-coefficient threshold, operating days |
+| `s12_review5.py` | Break-even map, e-rickshaw cycling-study reading, charging baselines and rest floor, solar heating, C-rate extrapolation, sizing regret, operating intensity, LFP price, relabelled cells, LFP-only costs, driver cash flow |
 | `s08_breakeven_charging.py` | Break-even LFP price and life, tariff effect, charging feasibility |
 | `s09_literature.py` | Literature database and comparison tables |
 | `check_mc_corner.py` | Characterises the samples in which LFP is more expensive |
@@ -111,7 +115,9 @@ The robustness step (`s10_robustness.py`) is the slowest, at about 10-15 minutes
 - The fade model is calibrated on one 3 Ah cylindrical LFP cell. On every other cell tested it under-predicted fade (by factors of 1.2-1.7), so absolute LFP lives are treated as uncertain.
 - The lead-acid cycle life is not fitted to e-rickshaw batteries. The laboratory data available (10 Ah standby batteries) cannot test it.
 - The duty cycle is synthetic. It was checked against a single 72-minute current log.
-- Battery temperature is modelled from monthly climate normals; hot-pack cases are covered only by uniform offsets.
+- Battery temperature is modelled from monthly climate normals; solar loading is covered only by assumed offsets and a daytime profile.
+- The rickshaw duty lies partly outside the calibration domain (mean rate about 0.09C), and the model has no knee, plating or resistance growth.
+- The field evidence on both chemistries (a driver survey and a press report) is grey literature; this is why the primary result is a break-even rather than a verdict.
 
 ## Data and licences
 

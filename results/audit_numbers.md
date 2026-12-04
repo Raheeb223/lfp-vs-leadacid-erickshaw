@@ -127,8 +127,8 @@
 | Sec. 4.7 | Station peaks reduction (%) | 56 | 55.68 | +0.32 | Correct |  |
 | Sec. 4.7 | Two-stage station peak (kW) | 57 | 56.89 | +0.11 | Correct |  |
 | Table 10 | Best LCOS, nominal, SOC cap 0.8, uncontrolled | 30.8 | 30.831 | -0.031 | Correct |  |
-| Table 10 | Best LCOS, nominal, SOC cap 0.8, scheduled | 30.4 | 30.382 | +0.018 | Correct |  |
 | Table 10 | Best LCOS, nominal, SOC cap 1.0, scheduled | 27.5 | 27.500 | -0.000 | Correct |  |
+| Table 10 | Best LCOS, nominal, SOC cap 0.8, scheduled | 30.4 | 30.382 | +0.018 | Correct |  |
 | Table 10 | Best LCOS, survey-anchored, no cap, scheduled | 39.7 | 39.711 | -0.011 | Correct |  |
 | Sec. 4.7 | Two-stage life gain median (%) | 18 | 17.59 | +0.41 | Correct |  |
 | Sec. 4.7 | Two-stage LCOS gain median (%) | 8 | 8.04 | -0.04 | Correct |  |
@@ -225,4 +225,115 @@
 | Sec. 4.1 | 40 degC/100 % SOC loss after 29 months (%) | 13.6 | 13.610 | -0.010 | Correct |  |
 | Sec. 4.1 | 40 degC/0 % SOC loss after 29 months (%) | 3.5 | 3.549 | -0.049 | Correct |  |
 | Introduction | Hasan: lead-acid life under a year, sometimes 4-6 months; >1 million rickshaws; 8-10 h charging |  | full text not accessible in this revision |  | Cannot verify | Authors must check against the full text of [hasan2020] before submission |
-| Sec. 2.1; Sec. 5 | Bharathamani 2025: 750-800 Ah for 6 Ah cells = 125-133 FEC | 125-135 | 125-133 FEC |  | Correct | End criterion not stated in abstract; authors must read the full text |
+| Sec. 2.1; Sec. 5 | Bharathamani 2025: 750-800 Ah for 6 Ah cells = 125-133 FEC | 125-133 | 125-133 FEC |  | Correct | End criterion not stated in abstract; authors must read the full text |
+| Abstract; Sec. 4.5 | Map: median LFP/LA life ratio, lowest (1-4 y) | 1.9 | 1.857 | +0.043 | Correct |  |
+| Abstract; Sec. 4.5 | Map: median LFP/LA life ratio, highest (1-4 y) | 2.0 | 2.000 | +0.000 | Correct |  |
+| Abstract; Sec. 4.5 | Map: ratio 95% range, low | 0.9 | 0.916 | -0.016 | Correct |  |
+| Abstract; Sec. 4.5 | Map: ratio 95% range, high | 3.6 | 3.628 | -0.028 | Correct |  |
+| Sec. 4.5; Concl. 1 | Map: ratio at base inputs, low | 1.5 | 1.529 | -0.029 | Correct |  |
+| Sec. 4.5; Concl. 1 | Map: ratio at base inputs, high | 1.7 | 1.677 | +0.023 | Correct |  |
+| Sec. 4.5 | LFP life needed vs 8-month sets, MC median (y) | 1.3 | 1.319 | -0.019 | Correct |  |
+| Sec. 4.5 | LFP life needed vs 8-month sets, base (y) | 1.1 | 1.115 | -0.015 | Correct |  |
+| Sec. 4.5 | LFP life needed vs 12-month sets, MC median (y) | 1.9 | 1.882 | +0.018 | Correct |  |
+| Sec. 4.5 | LFP life needed vs 12-month sets, base (y) | 1.6 | 1.619 | -0.019 | Correct |  |
+| Sec. 4.5 | LFP life needed vs 18-month sets, MC median (y) | 3.0 | 2.957 | +0.043 | Correct |  |
+| Sec. 4.5 | LFP life needed vs 18-month sets, base (y) | 2.4 | 2.400 | +0.000 | Correct |  |
+| Sec. 4.5 | LFP life needed vs 24-month sets, MC median (y) | 3.9 | 3.862 | +0.038 | Correct |  |
+| Sec. 4.5 | LFP life needed vs 24-month sets, base (y) | 3.3 | 3.324 | -0.024 | Correct |  |
+| Sec. 4.5 | FEC per day, 5.12 kWh | 0.70 | 0.7019 | -0.0019 | Correct |  |
+| Sec. 4.5 | 125 FEC in months | 5.9 | 5.855 | +0.045 | Correct |  |
+| Sec. 4.5 | 133 FEC in months | 6.2 | 6.229 | -0.029 | Correct |  |
+| Sec. 4.5; Sec. 5 | Break-even vs 129-FEC LFP, MC median (months) | 3.5 | 3.462 | +0.038 | Correct |  |
+| Sec. 4.5 | Break-even vs 129-FEC LFP, MC 2.5% (months) | 2.1 | 2.077 | +0.023 | Correct |  |
+| Sec. 4.5 | Break-even vs 129-FEC LFP, MC 97.5% (months) | 5.8 | 5.769 | +0.031 | Correct |  |
+| Sec. 4.5 | Break-even vs 125-FEC LFP, base (months) | 3.7 | 3.692 | +0.008 | Correct |  |
+| Sec. 4.5 | Break-even vs 133-FEC LFP, base (months) | 3.9 | 3.923 | -0.023 | Correct |  |
+| Sec. 4.6 | S, scheduled 23:00-07:00 vs U 0.2C: life gain (%) | 23 | 22.61 | +0.39 | Correct |  |
+| Sec. 4.6 | S, scheduled 23:00-07:00 vs U 0.2C: LCOS reduction (%) | 10 | 10.03 | -0.03 | Correct |  |
+| Sec. 4.6 | S with 20% rest floor vs U 0.2C: life gain (%) | 21 | 21.14 | -0.14 | Correct |  |
+| Sec. 4.6 | S with 20% rest floor vs U 0.2C: LCOS reduction (%) | 9.5 | 9.516 | -0.016 | Correct |  |
+| Sec. 4.6 | S with 30% rest floor vs U 0.2C: life gain (%) | 16 | 16.38 | -0.38 | Correct |  |
+| Sec. 4.6 | S with 30% rest floor vs U 0.2C: LCOS reduction (%) | 7.7 | 7.664 | +0.036 | Correct |  |
+| Sec. 4.6; Concl. 3 | S vs U 0.1C: life gain (%) | 18 | 17.86 | +0.14 | Correct |  |
+| Sec. 4.6; Concl. 3 | S vs U 0.1C: LCOS reduction (%) | 8 | 8.11 | -0.11 | Correct |  |
+| Sec. 4.6 | All scheduled variants cheaper in every sample (share) | 1 | 1.00 | +0.00 | Correct |  |
+| Sec. 4.6 | S + 20% floor life, nominal (y) | 12.1 | 12.077 | +0.023 | Correct |  |
+| Sec. 4.6 | S + 20% floor life, survey (y) | 4.35 | 4.3462 | +0.0038 | Correct |  |
+| Sec. 4.6 | S life, survey (y) | 4.38 | 4.3846 | -0.0046 | Correct |  |
+| Sec. 4.6 | Standby current to empty reserve in 5 h (A) | 2 | 2.00 | +0.00 | Correct |  |
+| Sec. 4.6 | Days to empty reserve at 30 mA | 14 | 13.89 | +0.11 | Correct |  |
+| Sec. 4.6; Concl. 4 | Max regret 6.0 kWh, nominal (%) | 11 | 10.81 | +0.19 | Correct |  |
+| Abstract; Sec. 4.6; Concl. 4 | Max regret 6.0 kWh, survey (%) | 15 | 14.65 | +0.35 | Correct |  |
+| Sec. 4.6 | Max regret 5.5 kWh, nominal (%) | 38 | 37.59 | +0.41 | Correct |  |
+| Sec. 4.6 | Max regret 5.5 kWh, survey (%) | 99 | 98.63 | +0.37 | Correct |  |
+| Sec. 4.6 | 6.0 vs 5.0 kWh LCOS penalty, nominal (%) | 10 | 10.15 | -0.15 | Correct |  |
+| Sec. 4.6 | 6.0 vs 5.0 kWh LCOS penalty, survey (%) | 15 | 14.52 | +0.48 | Correct |  |
+| Sec. 4.6; Table 15 | Break-even vs 6.0 kWh, survey (months) | 23.5 | 23.538 | -0.038 | Correct |  |
+| Sec. 4.6 | Break-even vs 6.0 kWh, 280 Ah (months) | 45 | 44.77 | +0.23 | Correct |  |
+| Table 16 | Break-even vs 6.0 kWh, nominal (months) | 58 | 58.38 | -0.38 | Correct |  |
+| Table 16 | 6.0 kWh, 90% capacity, survey (months) | 23.8 | 23.769 | +0.031 | Correct |  |
+| Table 16 | 6.0 kWh, 80% capacity, survey (months) | 18.5 | 18.462 | +0.038 | Correct |  |
+| Table 16 | 6.0 kWh, 90% capacity, nominal (months) | 58 | 58.38 | -0.38 | Correct |  |
+| Table 16 | 6.0 kWh, 80% capacity, nominal (months) | 47 | 46.62 | +0.38 | Correct |  |
+| Table 16 | 365 d, 8 h: lead-acid life (months) | 14.8 | 14.769 | +0.031 | Correct |  |
+| Table 16 | 365 d, 8 h: break-even, survey (months) | 29.5 | 29.538 | -0.038 | Correct |  |
+| Table 16 | 365 d, 8 h: break-even, nominal (months) | 81 | 80.54 | +0.46 | Correct |  |
+| Table 16 | 300 d, 8 h: lead-acid life (months) | 17.8 | 17.769 | +0.031 | Correct |  |
+| Table 16 | 300 d, 8 h: break-even, survey (months) | 28.8 | 28.846 | -0.046 | Correct |  |
+| Table 16 | 300 d, 8 h: break-even, nominal (months) | 75 | 75.23 | -0.23 | Correct |  |
+| Table 16 | 365 d, 6 h: lead-acid life (months) | 19.4 | 19.385 | +0.015 | Correct |  |
+| Table 16 | 365 d, 6 h: break-even, survey (months) | 27.2 | 27.231 | -0.031 | Correct |  |
+| Table 16 | 365 d, 6 h: break-even, nominal (months) | 72 | 71.77 | +0.23 | Correct |  |
+| Table 16 | 300 d, 6 h: lead-acid life (months) | 23.5 | 23.538 | -0.038 | Correct |  |
+| Table 16 | 300 d, 6 h: break-even, survey (months) | 27.2 | 27.231 | -0.031 | Correct |  |
+| Table 16 | 300 d, 6 h: break-even, nominal (months) | 69 | 68.54 | +0.46 | Correct |  |
+| Table 16 | C-rate unclipped (b2 extrapolated): lead-acid life (months) | 14.8 | 14.769 | +0.031 | Correct |  |
+| Table 16 | C-rate unclipped (b2 extrapolated): break-even, survey (months) | 29.8 | 29.769 | +0.031 | Correct |  |
+| Table 16 | C-rate unclipped (b2 extrapolated): break-even, nominal (months) | 81 | 81.00 | +0.00 | Correct |  |
+| Table 16 | solar +10 K peak: lead-acid life (months) | 12.9 | 12.923 | -0.023 | Correct |  |
+| Table 16 | solar +10 K peak: break-even, survey (months) | 25.4 | 25.385 | +0.015 | Correct |  |
+| Table 16 | solar +10 K peak: break-even, nominal (months) | 76 | 76.38 | -0.38 | Correct |  |
+| Table 16 | solar +15 K peak: lead-acid life (months) | 11.8 | 11.769 | +0.031 | Correct |  |
+| Table 16 | solar +15 K peak: break-even, survey (months) | 22.2 | 22.154 | +0.046 | Correct |  |
+| Table 16 | solar +15 K peak: break-even, nominal (months) | 62 | 62.31 | -0.31 | Correct |  |
+| Table 16 | solar 15 K + amb 2 K: lead-acid life | 11.1 | 11.077 | +0.023 | Correct |  |
+| Table 16 | solar 15 K + amb 2 K: break-even, survey | 19.8 | 19.846 | -0.046 | Correct |  |
+| Table 16 | solar 15 K + amb 2 K: break-even, nominal | 54 | 54.23 | -0.23 | Correct |  |
+| Sec. 4.10 | Solar 15 K: scheduled nominal life (y) | 9.3 | 9.288 | +0.012 | Correct |  |
+| Sec. 4.10 | Solar 15 K: scheduled survey life (y) | 3.3 | 3.288 | +0.012 | Correct |  |
+| Sec. 4.10 | Solar cases: lowest scheduling life gain (%) | 16 | 16.28 | -0.28 | Correct |  |
+| Sec. 4.10 | Solar cases: highest scheduling life gain (%) | 20 | 20.42 | -0.42 | Correct |  |
+| Sec. 4.10 | C-rate unclipped: change in nominal U life (%) | 1 | 0.93 | +0.07 | Correct |  |
+| Table 16; Sec. 4.10 | LFP price 12000: break-even, survey (months) | 76 | 75.92 | +0.08 | Correct |  |
+| Table 16 | LFP price 12000: break-even, nominal | >180 | NaN (beyond 15-year window) |  | Correct |  |
+| Table 16; Sec. 4.10 | LFP price 16000: break-even, survey (months) | 46 | 46.15 | -0.15 | Correct |  |
+| Table 16 | LFP price 16000: break-even, nominal | >180 | NaN (beyond 15-year window) |  | Correct |  |
+| Table 16; Sec. 4.10 | LFP price 32000: break-even, survey (months) | 18.5 | 18.462 | +0.038 | Correct |  |
+| Table 16 | LFP price 32000: break-even, nominal (months) | 43 | 42.92 | +0.08 | Correct |  |
+| Table 16; Sec. 4.10 | LFP price 40000: break-even, survey (months) | 14.5 | 14.538 | -0.038 | Correct |  |
+| Table 16 | LFP price 40000: break-even, nominal (months) | 31 | 31.38 | -0.38 | Correct |  |
+| Table 16 | Real capacity 90%: break-even, survey (months) | 15.5 | 15.462 | +0.038 | Correct |  |
+| Table 16 | Real capacity 80%: break-even, survey (months) | 1.2 | 1.154 | +0.046 | Correct |  |
+| Table 16 | Real capacity 90%: break-even, nominal (months) | 45 | 44.54 | +0.46 | Correct |  |
+| Table 16 | Real capacity 80%: break-even, nominal (months) | 2.1 | 2.077 | +0.023 | Correct |  |
+| Sec. 4.10 | Real capacity 90%: survey life (y) | 2.1 | 2.115 | -0.015 | Correct |  |
+| Sec. 4.5 | LFP-only cost allowance vs 12-month sets, survey (kTk/y) | 38 | 38.42 | -0.42 | Correct |  |
+| Sec. 4.5 | LFP-only cost allowance vs 12-month sets, nominal (kTk/y) | 55 | 54.65 | +0.35 | Correct |  |
+| Sec. 4.5 | LFP-only cost allowance vs 18-month sets, survey (kTk/y) | 17 | 17.14 | -0.14 | Correct |  |
+| Sec. 4.5 | LFP-only cost allowance vs 18-month sets, nominal (kTk/y) | 33 | 33.37 | -0.37 | Correct |  |
+| Sec. 4.5 | LFP-only cost allowance vs 24-month sets, survey (kTk/y) | 6 | 6.13 | -0.13 | Correct |  |
+| Sec. 4.5 | LFP-only cost allowance vs 24-month sets, nominal (kTk/y) | 22 | 22.35 | -0.35 | Correct |  |
+| Sec. 4.5; Sec. 5 | LFP pack + charger (kTk) | 118.6 | 118.640 | -0.040 | Correct |  |
+| Sec. 4.5 | Cash crossover vs 12-month sets (month) | 12 | 12.00 | +0.00 | Correct |  |
+| Sec. 4.5 | Cash crossover vs 18-month sets (month) | 18 | 18.00 | +0.00 | Correct |  |
+| Sec. 4.5 | 10-y saving vs 18-month sets (kTk) | 159 | 158.70 | +0.30 | Correct |  |
+| Sec. 4.5 | 10-y saving vs 12-month sets (kTk) | 418 | 417.90 | +0.10 | Correct |  |
+| Sec. 4.5 | Loan payment 25% (kTk/month) | 6.3 | 6.332 | -0.032 | Correct |  |
+| Sec. 4.5 | Loan payment 40% (kTk/month) | 7.3 | 7.259 | +0.041 | Correct |  |
+| Sec. 4.5 | Loan interest 25% (kTk) | 33 | 33.33 | -0.33 | Correct |  |
+| Sec. 4.5 | Loan interest 40% (kTk) | 56 | 55.58 | +0.42 | Correct |  |
+| Sec. 4.5 | LFP electricity (kTk/month) | 1.4 | 1.394 | +0.006 | Correct |  |
+| Sec. 4.5 | Lead-acid monthly equivalent, 18-month sets (kTk) | 5.3 | 5.342 | -0.042 | Correct |  |
+| Sec. 4.5 | Lead-acid monthly equivalent, 12-month sets (kTk) | 7.1 | 7.142 | -0.042 | Correct |  |
+| Sec. 4.5; Sec. 5 | Extra monthly cost during 40% loan vs 12-month sets (kTk) | 1.5 | 1.511 | -0.011 | Correct |  |
+| Sec. 4.5; Sec. 5 | Extra monthly cost during 40% loan vs 18-month sets (kTk) | 3.3 | 3.311 | -0.011 | Correct |  |
