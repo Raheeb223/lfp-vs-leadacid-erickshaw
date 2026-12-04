@@ -127,8 +127,8 @@
 | Sec. 4.7 | Station peaks reduction (%) | 56 | 55.68 | +0.32 | Correct |  |
 | Sec. 4.7 | Two-stage station peak (kW) | 57 | 56.89 | +0.11 | Correct |  |
 | Table 10 | Best LCOS, nominal, SOC cap 0.8, scheduled | 30.4 | 30.382 | +0.018 | Correct |  |
-| Table 10 | Best LCOS, nominal, SOC cap 1.0, scheduled | 27.5 | 27.500 | -0.000 | Correct |  |
 | Table 10 | Best LCOS, nominal, SOC cap 0.8, uncontrolled | 30.8 | 30.831 | -0.031 | Correct |  |
+| Table 10 | Best LCOS, nominal, SOC cap 1.0, scheduled | 27.5 | 27.500 | -0.000 | Correct |  |
 | Table 10 | Best LCOS, survey-anchored, no cap, scheduled | 39.7 | 39.711 | -0.011 | Correct |  |
 | Sec. 4.7 | Two-stage life gain median (%) | 18 | 17.59 | +0.41 | Correct |  |
 | Sec. 4.7 | Two-stage LCOS gain median (%) | 8 | 8.04 | -0.04 | Correct |  |
@@ -138,36 +138,36 @@
 | Sec. 4.7 | Scheduled life gain, nominal cells (%) | 21 | 20.70 | +0.30 | Correct |  |
 | Sec. 4.7 | Scheduled LCOS gain, nominal cells (%) | 5 | 5.02 | -0.02 | Correct |  |
 | Sec. 4.7 | Share of samples where scheduled is no worse | 1.00 | 1.0000 | +0.0000 | Correct |  |
-| Abstract; Table 9; Fig. 12 | Break-even set life, nominal (x1.00), scheduled, median (months) | 58 | 58.15 | -0.15 | Correct |  |
-| Abstract; Table 9; Fig. 12 | Break-even set life, nominal (x1.00), scheduled, 2.5 % (months) | 28 | 27.69 | +0.31 | Correct |  |
-| Abstract; Table 9; Fig. 12 | Break-even set life, nominal (x1.00), scheduled, 97.5 % (months) | 158 | 158.27 | -0.27 | Correct |  |
-| Abstract; Table 9; Fig. 12 | Break-even set life, 280 Ah cell (x1.19), scheduled, median (months) | 46 | 45.69 | +0.31 | Correct |  |
-| Abstract; Table 9; Fig. 12 | Break-even set life, 280 Ah cell (x1.19), scheduled, 2.5 % (months) | 22 | 21.69 | +0.31 | Correct |  |
-| Abstract; Table 9; Fig. 12 | Break-even set life, 280 Ah cell (x1.19), scheduled, 97.5 % (months) | 116 | 115.85 | +0.15 | Correct |  |
-| Abstract; Table 9; Fig. 12 | Break-even set life, Sadil cells (x1.61), scheduled, median (months) | 29 | 28.62 | +0.38 | Correct |  |
-| Abstract; Table 9; Fig. 12 | Break-even set life, Sadil cells (x1.61), scheduled, 2.5 % (months) | 15 | 14.77 | +0.23 | Correct |  |
-| Abstract; Table 9; Fig. 12 | Break-even set life, Sadil cells (x1.61), scheduled, 97.5 % (months) | 66 | 65.78 | +0.22 | Correct |  |
-| Abstract; Table 9; Fig. 12 | Break-even set life, field-anchored (x1.76), scheduled, median (months) | 24 | 24.23 | -0.23 | Correct |  |
-| Abstract; Table 9; Fig. 12 | Break-even set life, field-anchored (x1.76), scheduled, 2.5 % (months) | 13 | 12.69 | +0.31 | Correct |  |
-| Abstract; Table 9; Fig. 12 | Break-even set life, field-anchored (x1.76), scheduled, 97.5 % (months) | 52 | 51.69 | +0.31 | Correct |  |
-| Abstract; Table 9; Fig. 12 | Break-even set life, poor (x2.50), scheduled, median (months) | 13 | 12.92 | +0.08 | Correct |  |
-| Abstract; Table 9; Fig. 12 | Break-even set life, poor (x2.50), scheduled, 2.5 % (months) | 7 | 6.92 | +0.08 | Correct |  |
-| Abstract; Table 9; Fig. 12 | Break-even set life, poor (x2.50), scheduled, 97.5 % (months) | 26 | 25.62 | +0.38 | Correct |  |
-| Abstract; Table 9; Fig. 12 | Break-even set life, nominal fade, 43.5-month service life, scheduled, median (months) | 23 | 22.85 | +0.15 | Correct |  |
-| Abstract; Table 9; Fig. 12 | Break-even set life, nominal fade, 43.5-month service life, scheduled, 2.5 % (months) | 13 | 12.69 | +0.31 | Correct |  |
-| Abstract; Table 9; Fig. 12 | Break-even set life, nominal fade, 43.5-month service life, scheduled, 97.5 % (months) | 48 | 48.47 | -0.47 | Correct |  |
-| Abstract; Table 9; Fig. 12 | Break-even set life, field-anchored (x1.76), uncontrolled, median (months) | 19 | 19.38 | -0.38 | Correct |  |
-| Abstract; Table 9; Fig. 12 | Break-even set life, field-anchored (x1.76), uncontrolled, 2.5 % (months) | 10 | 9.92 | +0.08 | Correct |  |
-| Abstract; Table 9; Fig. 12 | Break-even set life, field-anchored (x1.76), uncontrolled, 97.5 % (months) | 42 | 42.24 | -0.24 | Correct |  |
-| Abstract; Table 9; Fig. 12 | Break-even set life, nominal (x1.00), uncontrolled, median (months) | 51 | 51.46 | -0.46 | Correct |  |
-| Abstract; Table 9; Fig. 12 | Break-even set life, nominal (x1.00), uncontrolled, 2.5 % (months) | 23 | 23.08 | -0.08 | Correct |  |
-| Abstract; Table 9; Fig. 12 | Break-even set life, nominal (x1.00), uncontrolled, 97.5 % (months) | 144 | 144.00 | +0.00 | Correct |  |
-| Abstract; Table 9; Fig. 12 | Break-even set life, field-anchored (x1.76), scheduled, r = 0.40, median (months) | 19 | 18.69 | +0.31 | Correct |  |
-| Abstract; Table 9; Fig. 12 | Break-even set life, field-anchored (x1.76), scheduled, r = 0.40, 2.5 % (months) | 9 | 9.23 | -0.23 | Correct |  |
-| Abstract; Table 9; Fig. 12 | Break-even set life, field-anchored (x1.76), scheduled, r = 0.40, 97.5 % (months) | 50 | 50.08 | -0.08 | Correct |  |
-| Abstract; Table 9; Fig. 12 | Break-even set life, nominal (x1.00), scheduled, r = 0.40, median (months) | 28 | 27.69 | +0.31 | Correct |  |
-| Abstract; Table 9; Fig. 12 | Break-even set life, nominal (x1.00), scheduled, r = 0.40, 2.5 % (months) | 13 | 13.38 | -0.38 | Correct |  |
-| Abstract; Table 9; Fig. 12 | Break-even set life, nominal (x1.00), scheduled, r = 0.40, 97.5 % (months) | 88 | 87.90 | +0.10 | Correct |  |
+| Abstract; Table 9; Fig. 13 | Break-even set life, nominal (x1.00), scheduled, median (months) | 58 | 58.15 | -0.15 | Correct |  |
+| Abstract; Table 9; Fig. 13 | Break-even set life, nominal (x1.00), scheduled, 2.5 % (months) | 28 | 27.69 | +0.31 | Correct |  |
+| Abstract; Table 9; Fig. 13 | Break-even set life, nominal (x1.00), scheduled, 97.5 % (months) | 158 | 158.27 | -0.27 | Correct |  |
+| Abstract; Table 9; Fig. 13 | Break-even set life, 280 Ah cell (x1.19), scheduled, median (months) | 46 | 45.69 | +0.31 | Correct |  |
+| Abstract; Table 9; Fig. 13 | Break-even set life, 280 Ah cell (x1.19), scheduled, 2.5 % (months) | 22 | 21.69 | +0.31 | Correct |  |
+| Abstract; Table 9; Fig. 13 | Break-even set life, 280 Ah cell (x1.19), scheduled, 97.5 % (months) | 116 | 115.85 | +0.15 | Correct |  |
+| Abstract; Table 9; Fig. 13 | Break-even set life, Sadil cells (x1.61), scheduled, median (months) | 29 | 28.62 | +0.38 | Correct |  |
+| Abstract; Table 9; Fig. 13 | Break-even set life, Sadil cells (x1.61), scheduled, 2.5 % (months) | 15 | 14.77 | +0.23 | Correct |  |
+| Abstract; Table 9; Fig. 13 | Break-even set life, Sadil cells (x1.61), scheduled, 97.5 % (months) | 66 | 65.78 | +0.22 | Correct |  |
+| Abstract; Table 9; Fig. 13 | Break-even set life, field-anchored (x1.76), scheduled, median (months) | 24 | 24.23 | -0.23 | Correct |  |
+| Abstract; Table 9; Fig. 13 | Break-even set life, field-anchored (x1.76), scheduled, 2.5 % (months) | 13 | 12.69 | +0.31 | Correct |  |
+| Abstract; Table 9; Fig. 13 | Break-even set life, field-anchored (x1.76), scheduled, 97.5 % (months) | 52 | 51.69 | +0.31 | Correct |  |
+| Abstract; Table 9; Fig. 13 | Break-even set life, poor (x2.50), scheduled, median (months) | 13 | 12.92 | +0.08 | Correct |  |
+| Abstract; Table 9; Fig. 13 | Break-even set life, poor (x2.50), scheduled, 2.5 % (months) | 7 | 6.92 | +0.08 | Correct |  |
+| Abstract; Table 9; Fig. 13 | Break-even set life, poor (x2.50), scheduled, 97.5 % (months) | 26 | 25.62 | +0.38 | Correct |  |
+| Abstract; Table 9; Fig. 13 | Break-even set life, nominal fade, 43.5-month service life, scheduled, median (months) | 23 | 22.85 | +0.15 | Correct |  |
+| Abstract; Table 9; Fig. 13 | Break-even set life, nominal fade, 43.5-month service life, scheduled, 2.5 % (months) | 13 | 12.69 | +0.31 | Correct |  |
+| Abstract; Table 9; Fig. 13 | Break-even set life, nominal fade, 43.5-month service life, scheduled, 97.5 % (months) | 48 | 48.47 | -0.47 | Correct |  |
+| Abstract; Table 9; Fig. 13 | Break-even set life, field-anchored (x1.76), uncontrolled, median (months) | 19 | 19.38 | -0.38 | Correct |  |
+| Abstract; Table 9; Fig. 13 | Break-even set life, field-anchored (x1.76), uncontrolled, 2.5 % (months) | 10 | 9.92 | +0.08 | Correct |  |
+| Abstract; Table 9; Fig. 13 | Break-even set life, field-anchored (x1.76), uncontrolled, 97.5 % (months) | 42 | 42.24 | -0.24 | Correct |  |
+| Abstract; Table 9; Fig. 13 | Break-even set life, nominal (x1.00), uncontrolled, median (months) | 51 | 51.46 | -0.46 | Correct |  |
+| Abstract; Table 9; Fig. 13 | Break-even set life, nominal (x1.00), uncontrolled, 2.5 % (months) | 23 | 23.08 | -0.08 | Correct |  |
+| Abstract; Table 9; Fig. 13 | Break-even set life, nominal (x1.00), uncontrolled, 97.5 % (months) | 144 | 144.00 | +0.00 | Correct |  |
+| Abstract; Table 9; Fig. 13 | Break-even set life, field-anchored (x1.76), scheduled, r = 0.40, median (months) | 19 | 18.69 | +0.31 | Correct |  |
+| Abstract; Table 9; Fig. 13 | Break-even set life, field-anchored (x1.76), scheduled, r = 0.40, 2.5 % (months) | 9 | 9.23 | -0.23 | Correct |  |
+| Abstract; Table 9; Fig. 13 | Break-even set life, field-anchored (x1.76), scheduled, r = 0.40, 97.5 % (months) | 50 | 50.08 | -0.08 | Correct |  |
+| Abstract; Table 9; Fig. 13 | Break-even set life, nominal (x1.00), scheduled, r = 0.40, median (months) | 28 | 27.69 | +0.31 | Correct |  |
+| Abstract; Table 9; Fig. 13 | Break-even set life, nominal (x1.00), scheduled, r = 0.40, 2.5 % (months) | 13 | 13.38 | -0.38 | Correct |  |
+| Abstract; Table 9; Fig. 13 | Break-even set life, nominal (x1.00), scheduled, r = 0.40, 97.5 % (months) | 88 | 87.90 | +0.10 | Correct |  |
 | Table 9 | Nominal cells: share beyond 15-year window (%) | 8.8 | 8.800 | +0.000 | Correct |  |
 | Sec. 4.10 | Deterministic break-even, survey-anchored, 7 days (months) | 29.5 | 29.538 | -0.038 | Correct |  |
 | Sec. 4.10 | Deterministic break-even, survey-anchored, 6 days (months) | 28.8 | 28.846 | -0.046 | Correct |  |

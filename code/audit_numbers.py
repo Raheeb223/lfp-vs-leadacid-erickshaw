@@ -223,7 +223,7 @@ for (case, strat), pm in {("nominal (x1.00)", "scheduled"): ("58", "28", "158"),
                           ("nominal (x1.00)", "scheduled, r = 0.40"): ("28", "13", "88")}.items():
     rr = BE[(case, strat)]["life_be_mo"]
     for lab_, key, p_ in (("median", "median", pm[0]), ("2.5 %", "lo95", pm[1]), ("97.5 %", "hi95", pm[2])):
-        chk("Abstract; Table 9; Fig. 12", f"Break-even set life, {case}, {strat}, {lab_} (months)", p_, rr[key], 0)
+        chk("Abstract; Table 9; Fig. 13", f"Break-even set life, {case}, {strat}, {lab_} (months)", p_, rr[key], 0)
 chk("Table 9", "Nominal cells: share beyond 15-year window (%)", "8.8", 100 * BE[("nominal (x1.00)", "scheduled")]["share_unresolved"], 1)
 dpw = {x["days"]: x for x in bl["days_per_week"]}
 chk("Sec. 4.10", "Deterministic break-even, survey-anchored, 7 days (months)", "29.5", dpw[7.0]["breakeven_life_mo_field"], 1)
