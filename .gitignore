@@ -1,0 +1,29 @@
+# Manuscript (kept private until publication)
+paper/
+
+# Datasets: download from the original sources (see data/README.md)
+data/*
+!data/README.md
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# MATLAB / Simulink build artefacts
+code/matlab/slprj/
+*.slxc
+*.asv
+
+# Editors and OS
+.vscode/
+.idea/
+.claude/
+Thumbs.db
+.DS_Store
+~$*
+
+# Stray files
+code/main.tex

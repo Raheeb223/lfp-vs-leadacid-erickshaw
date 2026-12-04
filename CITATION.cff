@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "lfp-vs-leadacid-erickshaw: degradation-aware comparison of LiFePO4 and lead-acid batteries for e-rickshaws in Bangladesh"
+type: software
+authors:
+  - family-names: Sadman
+    given-names: Raheeb
+    affiliation: BRAC University
+license: MIT
+repository-code: "https://github.com/Raheeb223/lfp-vs-leadacid-erickshaw"
+date-released: 2026-12-04
+keywords:
+  - LiFePO4
+  - lead-acid
+  - battery degradation
+  - levelised cost of storage
+  - electric three-wheeler
+  - Bangladesh

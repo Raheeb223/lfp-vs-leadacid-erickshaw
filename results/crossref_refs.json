@@ -1,0 +1,5815 @@
+{
+ "naumann2018": {
+  "author": [
+   {
+    "given": "Maik",
+    "family": "Naumann",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Michael",
+    "family": "Schimpe",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Peter",
+    "family": "Keil",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Holger C.",
+    "family": "Hesse",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Andreas",
+    "family": "Jossen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "Analysis and modeling of calendar aging of a commercial LiFePO4/graphite cell"
+  ],
+  "container-title": [
+   "Journal of Energy Storage"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     6
+    ]
+   ]
+  },
+  "volume": "17",
+  "page": "153-169",
+  "article-number": null,
+  "DOI": "10.1016/j.est.2018.01.019",
+  "issue": null,
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "naumann2020": {
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-1995-3069",
+    "authenticated-orcid": false,
+    "given": "Maik",
+    "family": "Naumann",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-6523-3986",
+    "authenticated-orcid": false,
+    "given": "Franz B.",
+    "family": "Spingler",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Andreas",
+    "family": "Jossen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "Analysis and modeling of cycle aging of a commercial LiFePO4/graphite cell"
+  ],
+  "container-title": [
+   "Journal of Power Sources"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     3
+    ]
+   ]
+  },
+  "volume": "451",
+  "page": "227666",
+  "article-number": "227666",
+  "DOI": "10.1016/j.jpowsour.2019.227666",
+  "issue": null,
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "wang2011": {
+  "author": [
+   {
+    "given": "John",
+    "family": "Wang",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ping",
+    "family": "Liu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jocelyn",
+    "family": "Hicks-Garner",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Elena",
+    "family": "Sherman",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Souren",
+    "family": "Soukiazian",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mark",
+    "family": "Verbrugge",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Harshad",
+    "family": "Tataria",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "James",
+    "family": "Musser",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Peter",
+    "family": "Finamore",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "Cycle-life model for graphite-LiFePO4 cells"
+  ],
+  "container-title": [
+   "Journal of Power Sources"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2011,
+     4
+    ]
+   ]
+  },
+  "volume": "196",
+  "page": "3942-3948",
+  "article-number": null,
+  "DOI": "10.1016/j.jpowsour.2010.11.134",
+  "issue": "8",
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "schmalstieg2014": {
+  "author": [
+   {
+    "given": "Johannes",
+    "family": "Schmalstieg",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Stefan",
+    "family": "K\u00e4bitz",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Madeleine",
+    "family": "Ecker",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Dirk Uwe",
+    "family": "Sauer",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "A holistic aging model for Li(NiMnCo)O2 based 18650 lithium-ion batteries"
+  ],
+  "container-title": [
+   "Journal of Power Sources"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014,
+     7
+    ]
+   ]
+  },
+  "volume": "257",
+  "page": "325-334",
+  "article-number": null,
+  "DOI": "10.1016/j.jpowsour.2014.02.012",
+  "issue": null,
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "xu2018": {
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0001-8225-0684",
+    "authenticated-orcid": false,
+    "given": "Bolun",
+    "family": "Xu",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Alexandre",
+    "family": "Oudalov",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Andreas",
+    "family": "Ulbig",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Goran",
+    "family": "Andersson",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-6471-0285",
+    "authenticated-orcid": false,
+    "given": "Daniel S.",
+    "family": "Kirschen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "Modeling of Lithium-Ion Battery Degradation for Cell Life Assessment"
+  ],
+  "container-title": [
+   "IEEE Transactions on Smart Grid"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     3
+    ]
+   ]
+  },
+  "volume": "9",
+  "page": "1131-1140",
+  "article-number": null,
+  "DOI": "10.1109/tsg.2016.2578950",
+  "issue": "2",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "type": "journal-article"
+ },
+ "sarasketa2014": {
+  "author": [
+   {
+    "given": "Junli",
+    "family": "Shi",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Tao",
+    "family": "Shen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Huasheng",
+    "family": "Hu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Yonggao",
+    "family": "Xia",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Zhaoping",
+    "family": "Liu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "Sandwich-like heat-resistance composite separators with tunable pore structure for high power high safety lithium ion batteries"
+  ],
+  "container-title": [
+   "Journal of Power Sources"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014,
+     12
+    ]
+   ]
+  },
+  "volume": "271",
+  "page": "134-142",
+  "article-number": null,
+  "DOI": "10.1016/j.jpowsour.2014.07.151",
+  "issue": null,
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "sarasketa2015": {
+  "author": [
+   {
+    "given": "E.",
+    "family": "Sarasketa-Zabala",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "I.",
+    "family": "Gandiaga",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "E.",
+    "family": "Martinez-Laserna",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "L.M.",
+    "family": "Rodriguez-Martinez",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "I.",
+    "family": "Villarreal",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "Cycle ageing analysis of a LiFePO4/graphite cell with dynamic model validations: Towards realistic lifetime predictions"
+  ],
+  "container-title": [
+   "Journal of Power Sources"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2015,
+     2
+    ]
+   ]
+  },
+  "volume": "275",
+  "page": "573-587",
+  "article-number": null,
+  "DOI": "10.1016/j.jpowsour.2014.10.153",
+  "issue": null,
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "schimpe2018": {
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0001-5000-2045",
+    "authenticated-orcid": false,
+    "given": "M.",
+    "family": "Schimpe",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "M. E.",
+    "family": "von Kuepach",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "M.",
+    "family": "Naumann",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "H. C.",
+    "family": "Hesse",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "K.",
+    "family": "Smith",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "A.",
+    "family": "Jossen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "Comprehensive Modeling of Temperature-Dependent Degradation Mechanisms in Lithium Iron Phosphate Batteries"
+  ],
+  "container-title": [
+   "Journal of The Electrochemical Society"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "volume": "165",
+  "page": "A181-A193",
+  "article-number": null,
+  "DOI": "10.1149/2.1181714jes",
+  "issue": "2",
+  "publisher": "The Electrochemical Society",
+  "type": "journal-article"
+ },
+ "keil2016": {
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0003-4986-2413",
+    "authenticated-orcid": false,
+    "given": "Peter",
+    "family": "Keil",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Simon F.",
+    "family": "Schuster",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "J\u00f6rn",
+    "family": "Wilhelm",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Julian",
+    "family": "Travi",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Andreas",
+    "family": "Hauser",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ralph C.",
+    "family": "Karl",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Andreas",
+    "family": "Jossen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "Calendar Aging of Lithium-Ion Batteries"
+  ],
+  "container-title": [
+   "Journal of The Electrochemical Society"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "volume": "163",
+  "page": "A1872-A1880",
+  "article-number": null,
+  "DOI": "10.1149/2.0411609jes",
+  "issue": "9",
+  "publisher": "The Electrochemical Society",
+  "type": "journal-article"
+ },
+ "ecker2014": {
+  "author": [
+   {
+    "given": "Madeleine",
+    "family": "Ecker",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Nerea",
+    "family": "Nieto",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Stefan",
+    "family": "K\u00e4bitz",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Johannes",
+    "family": "Schmalstieg",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Holger",
+    "family": "Blanke",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Alexander",
+    "family": "Warnecke",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Dirk Uwe",
+    "family": "Sauer",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "Calendar and cycle life study of Li(NiMnCo)O2-based 18650 lithium-ion batteries"
+  ],
+  "container-title": [
+   "Journal of Power Sources"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014,
+     2
+    ]
+   ]
+  },
+  "volume": "248",
+  "page": "839-851",
+  "article-number": null,
+  "DOI": "10.1016/j.jpowsour.2013.09.143",
+  "issue": null,
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "preger2020": {
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0001-8558-2529",
+    "authenticated-orcid": false,
+    "given": "Yuliya",
+    "family": "Preger",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Heather M.",
+    "family": "Barkholtz",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Armando",
+    "family": "Fresquez",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Daniel L.",
+    "family": "Campbell",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Benjamin W.",
+    "family": "Juba",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-1879-0234",
+    "authenticated-orcid": false,
+    "given": "Jessica",
+    "family": "Rom\u00e0n-Kustas",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Summer R.",
+    "family": "Ferreira",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-0469-636X",
+    "authenticated-orcid": false,
+    "given": "Babu",
+    "family": "Chalamala",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "Degradation of Commercial Lithium-Ion Cells as a Function of Chemistry and Cycling Conditions"
+  ],
+  "container-title": [
+   "Journal of The Electrochemical Society"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     1,
+     9
+    ]
+   ]
+  },
+  "volume": "167",
+  "page": "120532",
+  "article-number": null,
+  "DOI": "10.1149/1945-7111/abae37",
+  "issue": "12",
+  "publisher": "The Electrochemical Society",
+  "type": "journal-article"
+ },
+ "severson2019": {
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-0412-4217",
+    "authenticated-orcid": false,
+    "given": "Kristen A.",
+    "family": "Severson",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-4745-5726",
+    "authenticated-orcid": false,
+    "given": "Peter M.",
+    "family": "Attia",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-0624-1924",
+    "authenticated-orcid": false,
+    "given": "Norman",
+    "family": "Jin",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-0445-8436",
+    "authenticated-orcid": false,
+    "given": "Nicholas",
+    "family": "Perkins",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-1288-3798",
+    "authenticated-orcid": false,
+    "given": "Benben",
+    "family": "Jiang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-3741-5720",
+    "authenticated-orcid": false,
+    "given": "Zi",
+    "family": "Yang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-4273-5817",
+    "authenticated-orcid": false,
+    "given": "Michael H.",
+    "family": "Chen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-6433-7217",
+    "authenticated-orcid": false,
+    "given": "Muratahan",
+    "family": "Aykol",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-9922-1169",
+    "authenticated-orcid": false,
+    "given": "Patrick K.",
+    "family": "Herring",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-3301-6255",
+    "authenticated-orcid": false,
+    "given": "Dimitrios",
+    "family": "Fraggedakis",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-8200-4501",
+    "authenticated-orcid": false,
+    "given": "Martin Z.",
+    "family": "Bazant",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-5211-3934",
+    "authenticated-orcid": false,
+    "given": "Stephen J.",
+    "family": "Harris",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-7066-3470",
+    "authenticated-orcid": false,
+    "given": "William C.",
+    "family": "Chueh",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-4304-3484",
+    "authenticated-orcid": false,
+    "given": "Richard D.",
+    "family": "Braatz",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "Data-driven prediction of battery cycle life before capacity degradation"
+  ],
+  "container-title": [
+   "Nature Energy"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     3,
+     25
+    ]
+   ]
+  },
+  "volume": "4",
+  "page": "383-391",
+  "article-number": null,
+  "DOI": "10.1038/s41560-019-0356-8",
+  "issue": "5",
+  "publisher": "Springer Science and Business Media LLC",
+  "type": "journal-article"
+ },
+ "vetter2005": {
+  "author": [
+   {
+    "given": "J.",
+    "family": "Vetter",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "P.",
+    "family": "Nov\u00e1k",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "M.R.",
+    "family": "Wagner",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "C.",
+    "family": "Veit",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "K.-C.",
+    "family": "M\u00f6ller",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "J.O.",
+    "family": "Besenhard",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "M.",
+    "family": "Winter",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "M.",
+    "family": "Wohlfahrt-Mehrens",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "C.",
+    "family": "Vogler",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "A.",
+    "family": "Hammouche",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "Ageing mechanisms in lithium-ion batteries"
+  ],
+  "container-title": [
+   "Journal of Power Sources"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2005,
+     9
+    ]
+   ]
+  },
+  "volume": "147",
+  "page": "269-281",
+  "article-number": null,
+  "DOI": "10.1016/j.jpowsour.2005.01.006",
+  "issue": "1-2",
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "birkl2017": {
+  "author": [
+   {
+    "given": "Christoph R.",
+    "family": "Birkl",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Matthew R.",
+    "family": "Roberts",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Euan",
+    "family": "McTurk",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Peter G.",
+    "family": "Bruce",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-0620-3955",
+    "authenticated-orcid": false,
+    "given": "David A.",
+    "family": "Howey",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "Degradation diagnostics for lithium ion cells"
+  ],
+  "container-title": [
+   "Journal of Power Sources"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017,
+     2
+    ]
+   ]
+  },
+  "volume": "341",
+  "page": "373-386",
+  "article-number": null,
+  "DOI": "10.1016/j.jpowsour.2016.12.011",
+  "issue": null,
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "edge2021": {
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0003-4643-2426",
+    "authenticated-orcid": false,
+    "given": "Jacqueline S.",
+    "family": "Edge",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Department of Mechanical Engineering"
+     },
+     {
+      "name": "Imperial College London"
+     },
+     {
+      "name": "London SW7 2AZ"
+     },
+     {
+      "name": "UK"
+     },
+     {
+      "name": "The Faraday Institution, Quad One"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Simon",
+    "family": "O\u2019Kane",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Mechanical Engineering"
+     },
+     {
+      "name": "Imperial College London"
+     },
+     {
+      "name": "London SW7 2AZ"
+     },
+     {
+      "name": "UK"
+     },
+     {
+      "name": "The Faraday Institution, Quad One"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ryan",
+    "family": "Prosser",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Mechanical Engineering"
+     },
+     {
+      "name": "Imperial College London"
+     },
+     {
+      "name": "London SW7 2AZ"
+     },
+     {
+      "name": "UK"
+     },
+     {
+      "name": "The Faraday Institution, Quad One"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Niall D.",
+    "family": "Kirkaldy",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Mechanical Engineering"
+     },
+     {
+      "name": "Imperial College London"
+     },
+     {
+      "name": "London SW7 2AZ"
+     },
+     {
+      "name": "UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-4914-5062",
+    "authenticated-orcid": false,
+    "given": "Anisha N.",
+    "family": "Patel",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Mechanical Engineering"
+     },
+     {
+      "name": "Imperial College London"
+     },
+     {
+      "name": "London SW7 2AZ"
+     },
+     {
+      "name": "UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Alastair",
+    "family": "Hales",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Mechanical Engineering"
+     },
+     {
+      "name": "Imperial College London"
+     },
+     {
+      "name": "London SW7 2AZ"
+     },
+     {
+      "name": "UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Abir",
+    "family": "Ghosh",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Mechanical Engineering"
+     },
+     {
+      "name": "Imperial College London"
+     },
+     {
+      "name": "London SW7 2AZ"
+     },
+     {
+      "name": "UK"
+     },
+     {
+      "name": "The Faraday Institution, Quad One"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-2526-4654",
+    "authenticated-orcid": false,
+    "given": "Weilong",
+    "family": "Ai",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "The Faraday Institution, Quad One"
+     },
+     {
+      "name": "Didcot"
+     },
+     {
+      "name": "UK"
+     },
+     {
+      "name": "Dyson School of Design Engineering"
+     },
+     {
+      "name": "Imperial College London"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jingyi",
+    "family": "Chen",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Dyson School of Design Engineering"
+     },
+     {
+      "name": "Imperial College London"
+     },
+     {
+      "name": "London SW7 2AZ"
+     },
+     {
+      "name": "UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-5714-9840",
+    "authenticated-orcid": false,
+    "given": "Jiang",
+    "family": "Yang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Mechanical Engineering"
+     },
+     {
+      "name": "Imperial College London"
+     },
+     {
+      "name": "London SW7 2AZ"
+     },
+     {
+      "name": "UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Shen",
+    "family": "Li",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Mechanical Engineering"
+     },
+     {
+      "name": "Imperial College London"
+     },
+     {
+      "name": "London SW7 2AZ"
+     },
+     {
+      "name": "UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mei-Chin",
+    "family": "Pang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Mechanical Engineering"
+     },
+     {
+      "name": "Imperial College London"
+     },
+     {
+      "name": "London SW7 2AZ"
+     },
+     {
+      "name": "UK"
+     },
+     {
+      "name": "The Faraday Institution, Quad One"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-0259-8590",
+    "authenticated-orcid": false,
+    "given": "Laura",
+    "family": "Bravo Diaz",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Mechanical Engineering"
+     },
+     {
+      "name": "Imperial College London"
+     },
+     {
+      "name": "London SW7 2AZ"
+     },
+     {
+      "name": "UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-9417-9851",
+    "authenticated-orcid": false,
+    "given": "Anna",
+    "family": "Tomaszewska",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Dyson School of Design Engineering"
+     },
+     {
+      "name": "Imperial College London"
+     },
+     {
+      "name": "London SW7 2AZ"
+     },
+     {
+      "name": "UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "M. Waseem",
+    "family": "Marzook",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Mechanical Engineering"
+     },
+     {
+      "name": "Imperial College London"
+     },
+     {
+      "name": "London SW7 2AZ"
+     },
+     {
+      "name": "UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-4524-9446",
+    "authenticated-orcid": false,
+    "given": "Karthik N.",
+    "family": "Radhakrishnan",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Mechanical Engineering"
+     },
+     {
+      "name": "Imperial College London"
+     },
+     {
+      "name": "London SW7 2AZ"
+     },
+     {
+      "name": "UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Huizhi",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Mechanical Engineering"
+     },
+     {
+      "name": "Imperial College London"
+     },
+     {
+      "name": "London SW7 2AZ"
+     },
+     {
+      "name": "UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yatish",
+    "family": "Patel",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Mechanical Engineering"
+     },
+     {
+      "name": "Imperial College London"
+     },
+     {
+      "name": "London SW7 2AZ"
+     },
+     {
+      "name": "UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Billy",
+    "family": "Wu",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "The Faraday Institution, Quad One"
+     },
+     {
+      "name": "Didcot"
+     },
+     {
+      "name": "UK"
+     },
+     {
+      "name": "Dyson School of Design Engineering"
+     },
+     {
+      "name": "Imperial College London"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-1324-8366",
+    "authenticated-orcid": false,
+    "given": "Gregory J.",
+    "family": "Offer",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Mechanical Engineering"
+     },
+     {
+      "name": "Imperial College London"
+     },
+     {
+      "name": "London SW7 2AZ"
+     },
+     {
+      "name": "UK"
+     },
+     {
+      "name": "The Faraday Institution, Quad One"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "Lithium ion battery degradation: what you need to know"
+  ],
+  "container-title": [
+   "Physical Chemistry Chemical Physics"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "volume": "23",
+  "page": "8200-8221",
+  "article-number": null,
+  "DOI": "10.1039/d1cp00359c",
+  "issue": "14",
+  "publisher": "Royal Society of Chemistry (RSC)",
+  "type": "journal-article"
+ },
+ "hu2012": {
+  "author": [
+   {
+    "given": "Y.Q.",
+    "family": "Zhang",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "X.H.",
+    "family": "Xia",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "J.P.",
+    "family": "Tu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Y.J.",
+    "family": "Mai",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "S.J.",
+    "family": "Shi",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "X.L.",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "C.D.",
+    "family": "Gu.",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "Self-assembled synthesis of hierarchically porous NiO film and its application for electrochemical capacitors"
+  ],
+  "container-title": [
+   "Journal of Power Sources"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2012,
+     2
+    ]
+   ]
+  },
+  "volume": "199",
+  "page": "413-417",
+  "article-number": null,
+  "DOI": "10.1016/j.jpowsour.2011.10.065",
+  "issue": null,
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "sobol2001": {
+  "author": [
+   {
+    "given": "I.M",
+    "family": "Sobol\u2032",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "Global sensitivity indices for nonlinear mathematical models and their Monte Carlo estimates"
+  ],
+  "container-title": [
+   "Mathematics and Computers in Simulation"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2001,
+     2
+    ]
+   ]
+  },
+  "volume": "55",
+  "page": "271-280",
+  "article-number": null,
+  "DOI": "10.1016/s0378-4754(00)00270-6",
+  "issue": "1-3",
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "saltelli2010": {
+  "author": [
+   {
+    "given": "Andrea",
+    "family": "Saltelli",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Paola",
+    "family": "Annoni",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ivano",
+    "family": "Azzini",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Francesca",
+    "family": "Campolongo",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Marco",
+    "family": "Ratto",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Stefano",
+    "family": "Tarantola",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "Variance based sensitivity analysis of model output. Design and estimator for the total sensitivity index"
+  ],
+  "container-title": [
+   "Computer Physics Communications"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2010,
+     2
+    ]
+   ]
+  },
+  "volume": "181",
+  "page": "259-270",
+  "article-number": null,
+  "DOI": "10.1016/j.cpc.2009.09.018",
+  "issue": "2",
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "herman2017": {
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-4081-3175",
+    "authenticated-orcid": false,
+    "given": "Jon",
+    "family": "Herman",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-9367-1791",
+    "authenticated-orcid": false,
+    "given": "Will",
+    "family": "Usher",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "SALib: An open-source Python library for Sensitivity Analysis"
+  ],
+  "container-title": [
+   "The Journal of Open Source Software"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017,
+     1,
+     10
+    ]
+   ]
+  },
+  "volume": "2",
+  "page": "97",
+  "article-number": null,
+  "DOI": "10.21105/joss.00097",
+  "issue": "9",
+  "publisher": "The Open Journal",
+  "type": "journal-article"
+ },
+ "iwanaga2022": {
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0001-8173-0870",
+    "authenticated-orcid": false,
+    "given": "Takuya",
+    "family": "Iwanaga",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-9367-1791",
+    "authenticated-orcid": false,
+    "given": "William",
+    "family": "Usher",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-4081-3175",
+    "authenticated-orcid": false,
+    "given": "Jonathan",
+    "family": "Herman",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "Toward SALib 2.0: Advancing the accessibility and interpretability of global sensitivity analyses"
+  ],
+  "container-title": [
+   "Socio-Environmental Systems Modelling"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     5,
+     31
+    ]
+   ]
+  },
+  "volume": "4",
+  "page": "18155",
+  "article-number": null,
+  "DOI": "10.18174/sesmo.18155",
+  "issue": null,
+  "publisher": "Wageningen University and Research",
+  "type": "journal-article"
+ },
+ "ruetschi2004": {
+  "author": [
+   {
+    "given": "Patrick T.",
+    "family": "Moseley",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "High rate partial-state-of-charge operation of VRLA batteries"
+  ],
+  "container-title": [
+   "Journal of Power Sources"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2004,
+     3
+    ]
+   ]
+  },
+  "volume": "127",
+  "page": "27-32",
+  "article-number": null,
+  "DOI": "10.1016/j.jpowsour.2003.09.005",
+  "issue": "1-2",
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "schiffer2007": {
+  "author": [
+   {
+    "given": "Seo Young",
+    "family": "Kim",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Won Nyun",
+    "family": "Kim",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "Effect of cathode inlet manifold configuration on performance of 10-cell proton-exchange membrane fuel cell"
+  ],
+  "container-title": [
+   "Journal of Power Sources"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2007,
+     4
+    ]
+   ]
+  },
+  "volume": "166",
+  "page": "430-434",
+  "article-number": null,
+  "DOI": "10.1016/j.jpowsour.2006.12.104",
+  "issue": "2",
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "dufo2014": {
+  "author": [
+   {
+    "given": "Rodolfo",
+    "family": "Dufo-L\u00f3pez",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Juan M.",
+    "family": "Lujano-Rojas",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jos\u00e9 L.",
+    "family": "Bernal-Agust\u00edn",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "Comparison of different lead\u2013acid battery lifetime prediction models for use in simulation of stand-alone photovoltaic systems"
+  ],
+  "container-title": [
+   "Applied Energy"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014,
+     2
+    ]
+   ]
+  },
+  "volume": "115",
+  "page": "242-253",
+  "article-number": null,
+  "DOI": "10.1016/j.apenergy.2013.11.021",
+  "issue": null,
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "wenzl2005": {
+  "author": [
+   {
+    "given": "Heinz",
+    "family": "Wenzl",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ian",
+    "family": "Baring-Gould",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Rudi",
+    "family": "Kaiser",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Bor Yann",
+    "family": "Liaw",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Per",
+    "family": "Lundsager",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jim",
+    "family": "Manwell",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Alan",
+    "family": "Ruddell",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Vojtech",
+    "family": "Svoboda",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "Life prediction of batteries for selecting the technically most suitable and cost effective battery"
+  ],
+  "container-title": [
+   "Journal of Power Sources"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2005,
+     6
+    ]
+   ]
+  },
+  "volume": "144",
+  "page": "373-384",
+  "article-number": null,
+  "DOI": "10.1016/j.jpowsour.2004.11.045",
+  "issue": "2",
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "may2018": {
+  "author": [
+   {
+    "given": "Geoffrey J.",
+    "family": "May",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Alistair",
+    "family": "Davidson",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Boris",
+    "family": "Monahov",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "Lead batteries for utility energy storage: A review"
+  ],
+  "container-title": [
+   "Journal of Energy Storage"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     2
+    ]
+   ]
+  },
+  "volume": "15",
+  "page": "145-157",
+  "article-number": null,
+  "DOI": "10.1016/j.est.2017.11.008",
+  "issue": null,
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "schmidt2019": {
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-8902-2913",
+    "authenticated-orcid": false,
+    "given": "Oliver",
+    "family": "Schmidt",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Sylvain",
+    "family": "Melchior",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Adam",
+    "family": "Hawkes",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Iain",
+    "family": "Staffell",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "Projecting the Future Levelized Cost of Electricity Storage Technologies"
+  ],
+  "container-title": [
+   "Joule"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     1
+    ]
+   ]
+  },
+  "volume": "3",
+  "page": "81-100",
+  "article-number": null,
+  "DOI": "10.1016/j.joule.2018.12.008",
+  "issue": "1",
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "julch2016": {
+  "author": [
+   {
+    "given": "Verena",
+    "family": "J\u00fclch",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "Comparison of electricity storage options using levelized cost of storage (LCOS) method"
+  ],
+  "container-title": [
+   "Applied Energy"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016,
+     12
+    ]
+   ]
+  },
+  "volume": "183",
+  "page": "1594-1606",
+  "article-number": null,
+  "DOI": "10.1016/j.apenergy.2016.08.165",
+  "issue": null,
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "hasan2020": {
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0003-4849-8664",
+    "authenticated-orcid": false,
+    "given": "A.S.M. Mominul",
+    "family": "Hasan",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Department of Energy and Environmental Management, Europa-Universitaet Flensburg, 24943 Flensburg, Germany"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "Electric Rickshaw Charging Stations as Distributed Energy Storages for Integrating Intermittent Renewable Energy Sources: A Case of Bangladesh"
+  ],
+  "container-title": [
+   "Energies"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     11,
+     22
+    ]
+   ]
+  },
+  "volume": "13",
+  "page": "6119",
+  "article-number": null,
+  "DOI": "10.3390/en13226119",
+  "issue": "22",
+  "publisher": "MDPI AG",
+  "type": "journal-article"
+ },
+ "virtanen2020": {
+  "author": [
+   {
+    "given": "Pauli",
+    "family": "Virtanen",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-0300-3333",
+    "authenticated-orcid": false,
+    "given": "Ralf",
+    "family": "Gommers",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Travis E.",
+    "family": "Oliphant",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-4806-3601",
+    "authenticated-orcid": false,
+    "given": "Matt",
+    "family": "Haberland",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-2364-6157",
+    "authenticated-orcid": false,
+    "given": "Tyler",
+    "family": "Reddy",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "David",
+    "family": "Cournapeau",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Evgeni",
+    "family": "Burovski",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Pearu",
+    "family": "Peterson",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Warren",
+    "family": "Weckesser",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jonathan",
+    "family": "Bright",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-9276-1891",
+    "authenticated-orcid": false,
+    "given": "St\u00e9fan J.",
+    "family": "van der Walt",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Matthew",
+    "family": "Brett",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Joshua",
+    "family": "Wilson",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-5263-5070",
+    "authenticated-orcid": false,
+    "given": "K. Jarrod",
+    "family": "Millman",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Nikolay",
+    "family": "Mayorov",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-4548-3558",
+    "authenticated-orcid": false,
+    "given": "Andrew R. J.",
+    "family": "Nelson",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Eric",
+    "family": "Jones",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Robert",
+    "family": "Kern",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Eric",
+    "family": "Larson",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "C J",
+    "family": "Carey",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "\u0130lhan",
+    "family": "Polat",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yu",
+    "family": "Feng",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Eric W.",
+    "family": "Moore",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jake",
+    "family": "VanderPlas",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-5540-4825",
+    "authenticated-orcid": false,
+    "given": "Denis",
+    "family": "Laxalde",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Josef",
+    "family": "Perktold",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Robert",
+    "family": "Cimrman",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ian",
+    "family": "Henriksen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "E. A.",
+    "family": "Quintero",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Charles R.",
+    "family": "Harris",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Anne M.",
+    "family": "Archibald",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-3632-8529",
+    "authenticated-orcid": false,
+    "given": "Ant\u00f4nio H.",
+    "family": "Ribeiro",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Fabian",
+    "family": "Pedregosa",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-2382-8308",
+    "authenticated-orcid": false,
+    "given": "Paul",
+    "family": "van Mulbregt",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "name": "SciPy 1.0 Contributors",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Aditya",
+    "family": "Vijaykumar",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Alessandro Pietro",
+    "family": "Bardelli",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Alex",
+    "family": "Rothberg",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Andreas",
+    "family": "Hilboll",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Andreas",
+    "family": "Kloeckner",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Anthony",
+    "family": "Scopatz",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Antony",
+    "family": "Lee",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ariel",
+    "family": "Rokem",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "C. Nathan",
+    "family": "Woods",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Chad",
+    "family": "Fulton",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Charles",
+    "family": "Masson",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Christian",
+    "family": "H\u00e4ggstr\u00f6m",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Clark",
+    "family": "Fitzgerald",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "David A.",
+    "family": "Nicholson",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "David R.",
+    "family": "Hagen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Dmitrii V.",
+    "family": "Pasechnik",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Emanuele",
+    "family": "Olivetti",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Eric",
+    "family": "Martin",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Eric",
+    "family": "Wieser",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Fabrice",
+    "family": "Silva",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Felix",
+    "family": "Lenders",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Florian",
+    "family": "Wilhelm",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "G.",
+    "family": "Young",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Gavin A.",
+    "family": "Price",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Gert-Ludwig",
+    "family": "Ingold",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Gregory E.",
+    "family": "Allen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Gregory R.",
+    "family": "Lee",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Herv\u00e9",
+    "family": "Audren",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Irvin",
+    "family": "Probst",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "J\u00f6rg P.",
+    "family": "Dietrich",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jacob",
+    "family": "Silterra",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "James T",
+    "family": "Webber",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Janko",
+    "family": "Slavi\u010d",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Joel",
+    "family": "Nothman",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Johannes",
+    "family": "Buchner",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Johannes",
+    "family": "Kulick",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Johannes L.",
+    "family": "Sch\u00f6nberger",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jos\u00e9 Vin\u00edcius",
+    "family": "de Miranda Cardoso",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Joscha",
+    "family": "Reimer",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Joseph",
+    "family": "Harrington",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Juan Luis Cano",
+    "family": "Rodr\u00edguez",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Juan",
+    "family": "Nunez-Iglesias",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Justin",
+    "family": "Kuczynski",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Kevin",
+    "family": "Tritz",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Martin",
+    "family": "Thoma",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Matthew",
+    "family": "Newville",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Matthias",
+    "family": "K\u00fcmmerer",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Maximilian",
+    "family": "Bolingbroke",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Michael",
+    "family": "Tartre",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mikhail",
+    "family": "Pak",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Nathaniel J.",
+    "family": "Smith",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Nikolai",
+    "family": "Nowaczyk",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Nikolay",
+    "family": "Shebanov",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Oleksandr",
+    "family": "Pavlyk",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Per A.",
+    "family": "Brodtkorb",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Perry",
+    "family": "Lee",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Robert T.",
+    "family": "McGibbon",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Roman",
+    "family": "Feldbauer",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Sam",
+    "family": "Lewis",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Sam",
+    "family": "Tygier",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Scott",
+    "family": "Sievert",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Sebastiano",
+    "family": "Vigna",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Stefan",
+    "family": "Peterson",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Surhud",
+    "family": "More",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Tadeusz",
+    "family": "Pudlik",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Takuya",
+    "family": "Oshima",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Thomas J.",
+    "family": "Pingel",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Thomas P.",
+    "family": "Robitaille",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Thomas",
+    "family": "Spura",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Thouis R.",
+    "family": "Jones",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Tim",
+    "family": "Cera",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Tim",
+    "family": "Leslie",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Tiziano",
+    "family": "Zito",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Tom",
+    "family": "Krauss",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Utkarsh",
+    "family": "Upadhyay",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yaroslav O.",
+    "family": "Halchenko",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yoshiki",
+    "family": "V\u00e1zquez-Baeza",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "SciPy 1.0: fundamental algorithms for scientific computing in Python"
+  ],
+  "container-title": [
+   "Nature Methods"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     2,
+     3
+    ]
+   ]
+  },
+  "volume": "17",
+  "page": "261-272",
+  "article-number": null,
+  "DOI": "10.1038/s41592-019-0686-2",
+  "issue": "3",
+  "publisher": "Springer Science and Business Media LLC",
+  "type": "journal-article"
+ },
+ "harris2020": {
+  "author": [
+   {
+    "given": "Charles R.",
+    "family": "Harris",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-5263-5070",
+    "authenticated-orcid": false,
+    "given": "K. Jarrod",
+    "family": "Millman",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-9276-1891",
+    "authenticated-orcid": false,
+    "given": "St\u00e9fan J.",
+    "family": "van der Walt",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-0300-3333",
+    "authenticated-orcid": false,
+    "given": "Ralf",
+    "family": "Gommers",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Pauli",
+    "family": "Virtanen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "David",
+    "family": "Cournapeau",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Eric",
+    "family": "Wieser",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Julian",
+    "family": "Taylor",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Sebastian",
+    "family": "Berg",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Nathaniel J.",
+    "family": "Smith",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Robert",
+    "family": "Kern",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-1771-9949",
+    "authenticated-orcid": false,
+    "given": "Matti",
+    "family": "Picus",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-5207-0380",
+    "authenticated-orcid": false,
+    "given": "Stephan",
+    "family": "Hoyer",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Marten H.",
+    "family": "van Kerkwijk",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Matthew",
+    "family": "Brett",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Allan",
+    "family": "Haldane",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jaime Fern\u00e1ndez",
+    "family": "del R\u00edo",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-3603-8038",
+    "authenticated-orcid": false,
+    "given": "Mark",
+    "family": "Wiebe",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-7328-4305",
+    "authenticated-orcid": false,
+    "given": "Pearu",
+    "family": "Peterson",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Pierre",
+    "family": "G\u00e9rard-Marchant",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-8700-2292",
+    "authenticated-orcid": false,
+    "given": "Kevin",
+    "family": "Sheppard",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Tyler",
+    "family": "Reddy",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Warren",
+    "family": "Weckesser",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Hameer",
+    "family": "Abbasi",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-8108-7707",
+    "authenticated-orcid": false,
+    "given": "Christoph",
+    "family": "Gohlke",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Travis E.",
+    "family": "Oliphant",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "Array programming with NumPy"
+  ],
+  "container-title": [
+   "Nature"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     9,
+     16
+    ]
+   ]
+  },
+  "volume": "585",
+  "page": "357-362",
+  "article-number": null,
+  "DOI": "10.1038/s41586-020-2649-2",
+  "issue": "7825",
+  "publisher": "Springer Science and Business Media LLC",
+  "type": "journal-article"
+ },
+ "majumdar2015": {
+  "author": [
+   {
+    "given": "Deepanjan",
+    "family": "Majumdar",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Tushar",
+    "family": "Jash",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "Merits and Challenges of E-Rickshaw as An Alternative form of Public Road Transport System: A Case Study in the State of West Bengal in India"
+  ],
+  "container-title": [
+   "Energy Procedia"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2015,
+     11
+    ]
+   ]
+  },
+  "volume": "79",
+  "page": "307-314",
+  "article-number": null,
+  "DOI": "10.1016/j.egypro.2015.11.492",
+  "issue": null,
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "harding2017": {
+  "author": [
+   {
+    "given": "Philip E.",
+    "family": "Graves",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "Implications of global warming: Two eras"
+  ],
+  "container-title": [
+   "World Development Perspectives"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017,
+     9
+    ]
+   ]
+  },
+  "volume": "7-8",
+  "page": "9-14",
+  "article-number": null,
+  "DOI": "10.1016/j.wdp.2017.10.002",
+  "issue": null,
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "delgado2020": {
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-6960-123X",
+    "authenticated-orcid": false,
+    "given": "Jose-Maria",
+    "family": "Delgado-Sanchez",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Department of Applied Physics, University of Seville, Avda. de Reina Mercedes s/n, 41012 Seville, Spain"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-2148-1774",
+    "authenticated-orcid": false,
+    "given": "Isidoro",
+    "family": "Lillo-Bravo",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Energy Engineering, University of Seville, Camino de los Descubrimientos s/n, 41092 Seville, Spain"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "Influence of Degradation Processes in Lead\u2013Acid Batteries on the Technoeconomic Analysis of Photovoltaic Systems"
+  ],
+  "container-title": [
+   "Energies"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     8,
+     6
+    ]
+   ]
+  },
+  "volume": "13",
+  "page": "4075",
+  "article-number": null,
+  "DOI": "10.3390/en13164075",
+  "issue": "16",
+  "publisher": "MDPI AG",
+  "type": "journal-article"
+ },
+ "omar2014": {
+  "author": [
+   {
+    "given": "Noshin",
+    "family": "Omar",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mohamed Abdel",
+    "family": "Monem",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yousef",
+    "family": "Firouz",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Justin",
+    "family": "Salminen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jelle",
+    "family": "Smekens",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Omar",
+    "family": "Hegazy",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Hamid",
+    "family": "Gaulous",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Grietus",
+    "family": "Mulder",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Peter",
+    "family": "Van den Bossche",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Thierry",
+    "family": "Coosemans",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Joeri",
+    "family": "Van Mierlo",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "Lithium iron phosphate based battery \u2013 Assessment of the aging parameters and development of cycle life model"
+  ],
+  "container-title": [
+   "Applied Energy"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014,
+     1
+    ]
+   ]
+  },
+  "volume": "113",
+  "page": "1575-1585",
+  "article-number": null,
+  "DOI": "10.1016/j.apenergy.2013.09.003",
+  "issue": null,
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "dubarry2009": {
+  "author": [
+   {
+    "given": "Matthieu",
+    "family": "Dubarry",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Bor Yann",
+    "family": "Liaw",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "Identify capacity fading mechanism in a commercial LiFePO4 cell"
+  ],
+  "container-title": [
+   "Journal of Power Sources"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2009,
+     10
+    ]
+   ]
+  },
+  "volume": "194",
+  "page": "541-549",
+  "article-number": null,
+  "DOI": "10.1016/j.jpowsour.2009.05.036",
+  "issue": "1",
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "peterson2010": {
+  "author": [
+   {
+    "given": "Scott B.",
+    "family": "Peterson",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jay",
+    "family": "Apt",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "J.F.",
+    "family": "Whitacre",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "Lithium-ion battery cell degradation resulting from realistic vehicle and vehicle-to-grid utilization"
+  ],
+  "container-title": [
+   "Journal of Power Sources"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2010,
+     4
+    ]
+   ]
+  },
+  "volume": "195",
+  "page": "2385-2392",
+  "article-number": null,
+  "DOI": "10.1016/j.jpowsour.2009.10.010",
+  "issue": "8",
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "amine2005": {
+  "author": [
+   {
+    "given": "K.",
+    "family": "Amine",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "J.",
+    "family": "Liu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "I.",
+    "family": "Belharouak",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "High-temperature storage and cycling of C-LiFePO4/graphite Li-ion cells"
+  ],
+  "container-title": [
+   "Electrochemistry Communications"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2005,
+     7
+    ]
+   ]
+  },
+  "volume": "7",
+  "page": "669-673",
+  "article-number": null,
+  "DOI": "10.1016/j.elecom.2005.04.018",
+  "issue": "7",
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "zheng2016": {
+  "author": [
+   {
+    "given": "Fangdan",
+    "family": "Zheng",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yinjiao",
+    "family": "Xing",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jiuchun",
+    "family": "Jiang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Bingxiang",
+    "family": "Sun",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jonghoon",
+    "family": "Kim",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Michael",
+    "family": "Pecht",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "Influence of different open circuit voltage tests on state of charge online estimation for lithium-ion batteries"
+  ],
+  "container-title": [
+   "Applied Energy"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016,
+     12
+    ]
+   ]
+  },
+  "volume": "183",
+  "page": "513-525",
+  "article-number": null,
+  "DOI": "10.1016/j.apenergy.2016.09.010",
+  "issue": null,
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "bharathamani2025": {
+  "author": [
+   {
+    "given": "Dhanus Kumar",
+    "family": "Bharathamani",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Mohankumar",
+    "family": "Nagarajan",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-2520-7791",
+    "authenticated-orcid": false,
+    "given": "Ravi",
+    "family": "Subban",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Nanjan",
+    "family": "Sugumaran",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "Bi-linear capacity decay and internal resistance increase of lithium iron phosphate cell in electric -rickshaw application"
+  ],
+  "container-title": [
+   "Future Batteries"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     9
+    ]
+   ]
+  },
+  "volume": "7",
+  "page": "100097",
+  "article-number": "100097",
+  "DOI": "10.1016/j.fub.2025.100097",
+  "issue": null,
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "sethi2023": {
+  "author": [
+   {
+    "given": "Baisalini",
+    "family": "Sethi",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Sibasis",
+    "family": "Harihar Sahu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Kamala",
+    "family": "Kanta Sahoo",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Shambhu",
+    "family": "Kumar Mahato",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "Experimental study on electric\u2013Rickshaw"
+  ],
+  "container-title": [
+   "Materials Today: Proceedings"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "volume": "90",
+  "page": "234-238",
+  "article-number": null,
+  "DOI": "10.1016/j.matpr.2023.06.172",
+  "issue": null,
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "sui2021": {
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-6180-469X",
+    "authenticated-orcid": false,
+    "given": "Xin",
+    "family": "Sui",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Department of Energy Technology, Aalborg University, 9220 Aalborg, Denmark"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Maciej",
+    "family": "\u015awierczy\u0144ski",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Energy Technology, Aalborg University, 9220 Aalborg, Denmark"
+     },
+     {
+      "name": "Lithium Balance A/S, 2765 Sm\u00f8rum, Denmark"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-2617-7168",
+    "authenticated-orcid": false,
+    "given": "Remus",
+    "family": "Teodorescu",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Energy Technology, Aalborg University, 9220 Aalborg, Denmark"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-2938-8921",
+    "authenticated-orcid": false,
+    "given": "Daniel-Ioan",
+    "family": "Stroe",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Energy Technology, Aalborg University, 9220 Aalborg, Denmark"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "The Degradation Behavior of LiFePO4/C Batteries during Long-Term Calendar Aging"
+  ],
+  "container-title": [
+   "Energies"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     3,
+     20
+    ]
+   ]
+  },
+  "volume": "14",
+  "page": "1732",
+  "article-number": null,
+  "DOI": "10.3390/en14061732",
+  "issue": "6",
+  "publisher": "MDPI AG",
+  "type": "journal-article"
+ },
+ "smith2017": {
+  "author": [
+   {
+    "given": "Kandler",
+    "family": "Smith",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Aron",
+    "family": "Saxon",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Matthew",
+    "family": "Keyser",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Blake",
+    "family": "Lundstrom",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "family": "Ziwei Cao",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Albert",
+    "family": "Roc",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "Life prediction model for grid-connected Li-ion battery energy storage system"
+  ],
+  "container-title": [
+   "2017 American Control Conference (ACC)"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017,
+     5
+    ]
+   ]
+  },
+  "volume": null,
+  "page": "4062-4068",
+  "article-number": null,
+  "DOI": "10.23919/acc.2017.7963578",
+  "issue": null,
+  "publisher": "IEEE",
+  "type": "proceedings-article"
+ },
+ "he2011": {
+  "author": [
+   {
+    "given": "Hongwen",
+    "family": "He",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "National Engineering Laboratory for Electric Vehicles, Beijing Institute of Technology, Beijing, 100081, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Rui",
+    "family": "Xiong",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "National Engineering Laboratory for Electric Vehicles, Beijing Institute of Technology, Beijing, 100081, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jinxin",
+    "family": "Fan",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "National Engineering Laboratory for Electric Vehicles, Beijing Institute of Technology, Beijing, 100081, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "Evaluation of Lithium-Ion Battery Equivalent Circuit Models for State of Charge Estimation by an Experimental Approach"
+  ],
+  "container-title": [
+   "Energies"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2011,
+     3,
+     29
+    ]
+   ]
+  },
+  "volume": "4",
+  "page": "582-598",
+  "article-number": null,
+  "DOI": "10.3390/en4040582",
+  "issue": "4",
+  "publisher": "MDPI AG",
+  "type": "journal-article"
+ },
+ "lairenlakpam2017": {
+  "author": [
+   {
+    "given": "Robindro",
+    "family": "Lairenlakpam",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "CSIR-Indian Institute of Petroleum, Dehradun, India"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Gananath Doulat",
+    "family": "Thakre",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "CSIR-Indian Institute of Petroleum, Dehradun, India"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Poonam",
+    "family": "Gupta",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "CSIR-Indian Institute of Petroleum, Dehradun, India"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Yograj",
+    "family": "Singh",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "CSIR-Indian Institute of Petroleum, Dehradun, India"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Praveen",
+    "family": "Kumar",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of EEE, IIT Guwahati, Guwahati, India"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "Effect of different drive modes on energy consumption of an electric auto rickshaw"
+  ],
+  "container-title": [
+   "2017 IEEE Transportation Electrification Conference (ITEC-India)"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017,
+     12
+    ]
+   ]
+  },
+  "volume": null,
+  "page": "1-5",
+  "article-number": null,
+  "DOI": "10.1109/itec-india.2017.8333832",
+  "issue": null,
+  "publisher": "IEEE",
+  "type": "proceedings-article"
+ },
+ "vutetakis1997": {
+  "author": [
+   {
+    "given": "D.G.",
+    "family": "Vutetkis",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "V.V.",
+    "family": "Vaiswanathan",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "Cycle life testing of a 24-V, 15-Ah sealed lead-acid aircraft battery"
+  ],
+  "container-title": [
+   "The Twelfth Annual Battery Conference on Applications and Advances"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     null
+    ]
+   ]
+  },
+  "volume": null,
+  "page": "1-4",
+  "article-number": null,
+  "DOI": "10.1109/bcaa.1997.574067",
+  "issue": null,
+  "publisher": "IEEE",
+  "type": "proceedings-article"
+ }
+}

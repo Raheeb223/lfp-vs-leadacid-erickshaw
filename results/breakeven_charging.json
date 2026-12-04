@@ -1,0 +1,242 @@
+{
+  "base": {
+    "E_lfp": 5.0,
+    "dod": 0.9,
+    "E_la_opt": 5.6,
+    "lcos_la_opt": 71.29899695648261,
+    "lcos_lfp": 27.50049888325769
+  },
+  "breakeven_price": {
+    "nominal cells (\u00d71.00)": {
+      "A": 13.723171371273006,
+      "B": 0.0006262421596356662,
+      "p_star_at_N100_400": 94126.91772120824,
+      "p_star_range": [
+        42184.9307941464,
+        165719.1884400093
+      ],
+      "p_star_vs_S1_at_N100_400": 153279.2995597668
+    },
+    "external test (\u00d71.61)": {
+      "A": 13.723171371273006,
+      "B": 0.001001293175151329,
+      "p_star_at_N100_400": 58870.11486388025,
+      "p_star_range": [
+        26383.863208310308,
+        103646.3096296014
+      ],
+      "p_star_vs_S1_at_N100_400": 95865.98807012069
+    },
+    "field-anchored (\u00d71.76)": {
+      "A": 13.723171371273006,
+      "B": 0.0011812663544780928,
+      "p_star_at_N100_400": 49900.89153908201,
+      "p_star_range": [
+        22364.119713101754,
+        87855.15821077762
+      ],
+      "p_star_vs_S1_at_N100_400": 81260.21639392317
+    },
+    "poor cells (\u00d72.50)": {
+      "A": 13.723171371273006,
+      "B": 0.0019667533731746872,
+      "p_star_at_N100_400": 29971.34518113395,
+      "p_star_range": [
+        13432.280083986367,
+        52767.33924916145
+      ],
+      "p_star_vs_S1_at_N100_400": 48806.302250701534
+    }
+  },
+  "N100_breakeven": {
+    "nominal cells (\u00d71.00)": 2810.9980858399053,
+    "external test (\u00d71.61)": 1310.6757670340858,
+    "field-anchored (\u00d71.76)": 1042.9578744069959,
+    "poor cells (\u00d72.50)": 558.9153751206853
+  },
+  "min_life": {
+    "210": {
+      "m_star": 4.20616268247184,
+      "life": 0.8461538461538461,
+      "lcos_la": 117.50351383301437
+    },
+    "400": {
+      "m_star": 2.9903495886737614,
+      "life": 1.6346153846153846,
+      "lcos_la": 71.29899695648261
+    },
+    "1020": {
+      "m_star": 1.7839504302615752,
+      "life": 4.3076923076923075,
+      "lcos_la": 40.14115353588036
+    }
+  },
+  "tariff_slope": {
+    "la": 1.424501424501429,
+    "lfp": 1.1396011396011154
+  },
+  "tariff_gap": {
+    "nominal": [
+      6.0,
+      42.27143254615932,
+      20.0,
+      46.26003653476341
+    ],
+    "field": [
+      6.0,
+      30.06090025962593,
+      20.0,
+      34.04950424823006
+    ]
+  },
+  "external_multiplier_case": {
+    "m": 1.6111174707921145,
+    "uncontrolled": {
+      "life": 4.3076923076923075,
+      "lcos": 40.802260773982596
+    },
+    "scheduled": {
+      "life": 5.173076923076923,
+      "lcos": 36.31958211245519
+    }
+  },
+  "charging": [
+    {
+      "case": "Synthetic duty, 5.0 kWh pack (S3)",
+      "SOH": 1.0,
+      "DoD": 0.7187817258883249,
+      "rest_SOC_sched": 0.2812182741116751,
+      "E_pack_in_kWh": 3.6307692307692307,
+      "E_grid_kWh": 4.034188034188034,
+      "P_sched_pack_kW": 0.45384615384615384,
+      "C_sched": 0.09076923076923077,
+      "P_sched_grid_kW": 0.5042735042735043,
+      "charger_margin": 2.2033898305084745,
+      "t_unc_h": 3.6307692307692307,
+      "station_sched_kW": 25.213675213675213,
+      "station_unc_kW": 55.55555555555556,
+      "max_vehicles_sched": 79,
+      "feasible": true
+    },
+    {
+      "case": "Synthetic duty, 5.0 kWh pack (S3)",
+      "SOH": 0.8,
+      "DoD": 0.8984771573604061,
+      "rest_SOC_sched": 0.10152284263959388,
+      "E_pack_in_kWh": 3.6307692307692307,
+      "E_grid_kWh": 4.034188034188034,
+      "P_sched_pack_kW": 0.45384615384615384,
+      "C_sched": 0.09076923076923077,
+      "P_sched_grid_kW": 0.5042735042735043,
+      "charger_margin": 2.2033898305084745,
+      "t_unc_h": 3.6307692307692307,
+      "station_sched_kW": 25.213675213675213,
+      "station_unc_kW": 55.55555555555556,
+      "max_vehicles_sched": 79,
+      "feasible": true
+    },
+    {
+      "case": "Synthetic duty, 5.12 kWh pack (S2)",
+      "SOH": 1.0,
+      "DoD": 0.7019352791878173,
+      "rest_SOC_sched": 0.2980647208121827,
+      "E_pack_in_kWh": 3.6307692307692307,
+      "E_grid_kWh": 4.034188034188034,
+      "P_sched_pack_kW": 0.45384615384615384,
+      "C_sched": 0.08864182692307693,
+      "P_sched_grid_kW": 0.5042735042735043,
+      "charger_margin": 2.256271186440678,
+      "t_unc_h": 3.5456730769230766,
+      "station_sched_kW": 25.213675213675213,
+      "station_unc_kW": 56.88888888888889,
+      "max_vehicles_sched": 79,
+      "feasible": true
+    },
+    {
+      "case": "Synthetic duty, 5.12 kWh pack (S2)",
+      "SOH": 0.8,
+      "DoD": 0.8774190989847716,
+      "rest_SOC_sched": 0.12258090101522845,
+      "E_pack_in_kWh": 3.6307692307692307,
+      "E_grid_kWh": 4.034188034188034,
+      "P_sched_pack_kW": 0.45384615384615384,
+      "C_sched": 0.08864182692307693,
+      "P_sched_grid_kW": 0.5042735042735043,
+      "charger_margin": 2.256271186440678,
+      "t_unc_h": 3.5456730769230766,
+      "station_sched_kW": 25.213675213675213,
+      "station_unc_kW": 56.88888888888889,
+      "max_vehicles_sched": 79,
+      "feasible": true
+    },
+    {
+      "case": "Measured duty, 5.84 kWh pack",
+      "SOH": 1.0,
+      "DoD": 0.7019352791878172,
+      "rest_SOC_sched": 0.2980647208121828,
+      "E_pack_in_kWh": 4.142826666666667,
+      "E_grid_kWh": 4.603140740740741,
+      "P_sched_pack_kW": 0.5178533333333334,
+      "C_sched": 0.08864182692307693,
+      "P_sched_grid_kW": 0.5753925925925927,
+      "charger_margin": 2.256271186440678,
+      "t_unc_h": 3.545673076923077,
+      "station_sched_kW": 28.769629629629634,
+      "station_unc_kW": 64.91208637790334,
+      "max_vehicles_sched": 69,
+      "feasible": true
+    },
+    {
+      "case": "Measured duty, 5.84 kWh pack",
+      "SOH": 0.8,
+      "DoD": 0.8774190989847716,
+      "rest_SOC_sched": 0.12258090101522845,
+      "E_pack_in_kWh": 4.142826666666667,
+      "E_grid_kWh": 4.603140740740741,
+      "P_sched_pack_kW": 0.5178533333333334,
+      "C_sched": 0.08864182692307693,
+      "P_sched_grid_kW": 0.5753925925925927,
+      "charger_margin": 2.256271186440678,
+      "t_unc_h": 3.545673076923077,
+      "station_sched_kW": 28.769629629629634,
+      "station_unc_kW": 64.91208637790334,
+      "max_vehicles_sched": 69,
+      "feasible": true
+    },
+    {
+      "case": "Measured duty, 52 V bound, 6.33 kWh pack",
+      "SOH": 1.0,
+      "DoD": 0.7019352791878173,
+      "rest_SOC_sched": 0.2980647208121827,
+      "E_pack_in_kWh": 4.488062222222222,
+      "E_grid_kWh": 4.986735802469136,
+      "P_sched_pack_kW": 0.5610077777777778,
+      "C_sched": 0.08864182692307693,
+      "P_sched_grid_kW": 0.623341975308642,
+      "charger_margin": 2.256271186440678,
+      "t_unc_h": 3.545673076923077,
+      "station_sched_kW": 31.167098765432097,
+      "station_unc_kW": 70.32142690939527,
+      "max_vehicles_sched": 64,
+      "feasible": true
+    },
+    {
+      "case": "Measured duty, 52 V bound, 6.33 kWh pack",
+      "SOH": 0.8,
+      "DoD": 0.8774190989847716,
+      "rest_SOC_sched": 0.12258090101522845,
+      "E_pack_in_kWh": 4.488062222222222,
+      "E_grid_kWh": 4.986735802469136,
+      "P_sched_pack_kW": 0.5610077777777778,
+      "C_sched": 0.08864182692307693,
+      "P_sched_grid_kW": 0.623341975308642,
+      "charger_margin": 2.256271186440678,
+      "t_unc_h": 3.545673076923077,
+      "station_sched_kW": 31.167098765432097,
+      "station_unc_kW": 70.32142690939527,
+      "max_vehicles_sched": 64,
+      "feasible": true
+    }
+  ],
+  "T_night_min_C": 14.2
+}

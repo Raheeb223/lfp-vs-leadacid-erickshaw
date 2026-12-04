@@ -1,0 +1,218 @@
+{
+  "numbers": {
+    "calRMSE": "0.94",
+    "calRsq": "0.959",
+    "cycRMSE": "1.61",
+    "cycRsq": "0.950",
+    "cvCalMean": "1.17",
+    "cvCycMean": "1.37",
+    "blLin": "3.47",
+    "blPow": "1.92",
+    "pvRMSE": "0.86",
+    "prlRMSE": "1.16",
+    "pvPow": "1.45",
+    "prlPow": "2.72",
+    "pvLin": "5.04",
+    "prlLin": "5.36",
+    "ecmUS": "10.7",
+    "ecmFU": "12.7",
+    "ecmUSii": "7.6",
+    "ecmFUii": "7.6",
+    "lfpLifeU": "10.3",
+    "lfpLifeS": "12.2",
+    "laLife": "0.46",
+    "laLifeMonths": "5.5",
+    "mField": "1.76",
+    "pCheaper": "0.88",
+    "extRatioLo": "1.48",
+    "extRatioHi": "1.71",
+    "extMult": "1.61",
+    "extRMSE": "0.60",
+    "extPow": "0.54",
+    "extLin": "1.41",
+    "pbZlo": "0.55",
+    "pbZhi": "0.60",
+    "socShapeGainNom": "12",
+    "socShapeGainField": "14",
+    "empGainNom": "18",
+    "empGainField": "21",
+    "measImean": "10.5",
+    "measAh": "12.6",
+    "measImax": "32.1",
+    "measPmean": "505",
+    "measPdiff": "14",
+    "measEday": "4.04",
+    "measEdayLo": "3.70",
+    "measEdayHi": "4.38",
+    "measLifeLFP": "10.4",
+    "measLCOSratio": "0.26",
+    "measSchedGain": "19",
+    "slkRMSEdrive": "0.016",
+    "slkRMSEall": "65",
+    "slkSOCmax": "0.64",
+    "corIndep": "0.867",
+    "corBoth": "0.951",
+    "bePriceNom": "94127",
+    "bePriceField": "49901",
+    "bePricePoor": "29971",
+    "beMinLife400": "1.63",
+    "chgStationSched": "25.2",
+    "chgMargin": "2.20"
+  },
+  "scenarios": [
+    {
+      "scenario": "S1 Lead-acid, current practice",
+      "chem": "LA",
+      "E_nom": 4.8,
+      "first_life_y": 0.46153846153846156,
+      "n_repl_10y": 22,
+      "lcos": 108.5189351792586,
+      "cost_per_km": 3.693817601293995,
+      "note": ""
+    },
+    {
+      "scenario": "S1b Lead-acid, cost-optimal size",
+      "chem": "LA",
+      "E_nom": 5.6,
+      "first_life_y": 0.8653846153846154,
+      "n_repl_10y": 11,
+      "lcos": 71.29899695648261,
+      "cost_per_km": 2.42690816563412,
+      "note": ""
+    },
+    {
+      "scenario": "S2 LFP, same duty (uncontrolled charging)",
+      "chem": "LFP",
+      "E_nom": 5.12,
+      "first_life_y": 10.326923076923077,
+      "n_repl_10y": 0,
+      "lcos": 28.246268234325342,
+      "cost_per_km": 0.961459514899151,
+      "note": ""
+    },
+    {
+      "scenario": "S2' LFP, scheduled charging",
+      "chem": "LFP",
+      "E_nom": 5.12,
+      "first_life_y": 12.23076923076923,
+      "n_repl_10y": 0,
+      "lcos": 27.83801532846524,
+      "cost_per_km": 0.9475632140650668,
+      "note": ""
+    },
+    {
+      "scenario": "S3 LFP, optimised size + DoD cap + scheduled charging",
+      "chem": "LFP",
+      "E_nom": 5.0,
+      "first_life_y": 12.25,
+      "n_repl_10y": 0,
+      "lcos": 27.50049888325769,
+      "cost_per_km": 0.9360746735262714,
+      "note": "DoD cap 0.90"
+    },
+    {
+      "scenario": "S2-f LFP, same duty, field-anchored fade",
+      "chem": "LFP",
+      "E_nom": 5.12,
+      "first_life_y": 3.6153846153846154,
+      "n_repl_10y": 2,
+      "lcos": 43.76890457456487,
+      "cost_per_km": 1.4898261749419197,
+      "note": "fade x1.76"
+    },
+    {
+      "scenario": "S3-f LFP, optimised, field-anchored fade",
+      "chem": "LFP",
+      "E_nom": 5.0,
+      "first_life_y": 4.403846153846154,
+      "n_repl_10y": 2,
+      "lcos": 39.71103116979111,
+      "cost_per_km": 1.351702407125582,
+      "note": "DoD cap 0.90; fade x1.76"
+    }
+  ],
+  "mc": {
+    "lcos_lfp_sched": {
+      "median": 42.935116543278184,
+      "lo95": 26.990821462010835,
+      "hi95": 73.3358179828349,
+      "mean": 44.995536394862704
+    },
+    "lcos_lfp_unc": {
+      "median": 47.79611346460331,
+      "lo95": 28.570211274848287,
+      "hi95": 88.25158518673982,
+      "mean": 50.8297548799904
+    },
+    "lcos_la": {
+      "median": 67.87452371663724,
+      "lo95": 41.23941588439895,
+      "hi95": 154.94988725508065,
+      "mean": 76.980074351291
+    },
+    "life_lfp_sched": {
+      "median": 4.269230769230769,
+      "lo95": 2.173076923076923,
+      "hi95": 10.944230769230776,
+      "mean": 4.994850961538462
+    },
+    "life_lfp_unc": {
+      "median": 3.4423076923076925,
+      "lo95": 1.5961538461538463,
+      "hi95": 9.135096153846156,
+      "mean": 4.070307692307693
+    },
+    "life_la": {
+      "median": 0.75,
+      "lo95": 0.3269230769230769,
+      "hi95": 1.3461538461538463,
+      "mean": 0.7891682692307693
+    },
+    "life_lfp_sched_nominal": {
+      "median": 11.5,
+      "lo95": 9.01923076923077,
+      "hi95": 14.0,
+      "mean": 11.501278846153848
+    },
+    "life_lfp_unc_nominal": {
+      "median": 9.538461538461538,
+      "lo95": 6.75,
+      "hi95": 12.057692307692308,
+      "mean": 9.487677884615383
+    },
+    "lcos_lfp_sched_nominal": {
+      "median": 29.649722697942416,
+      "lo95": 22.79542332057193,
+      "hi95": 38.316841034927386,
+      "mean": 29.90973545411117
+    },
+    "cpk_lfp_sched": {
+      "median": 1.6909876994031274,
+      "lo95": 0.9624418741299221,
+      "hi95": 3.1111169617196377,
+      "mean": 1.7953537530650423
+    },
+    "cpk_la": {
+      "median": 2.734887811708881,
+      "lo95": 1.4917399310129837,
+      "hi95": 6.496969274858243,
+      "mean": 3.0728630672949158
+    },
+    "ratio_la_over_lfp": {
+      "median": 1.6201184365467722,
+      "lo95": 0.7565451512184871,
+      "hi95": 4.114352802602545,
+      "mean": 1.8349087303904026
+    },
+    "p_lfp_cheaper": 0.8795,
+    "p_sched_better": 1.0,
+    "life_gain_sched": {
+      "median": 0.22525629077353226,
+      "lo95": 0.10661492777584414,
+      "hi95": 0.4456950800915333,
+      "mean": 0.2408478409749327
+    },
+    "frac_life_capped15": 0.00425,
+    "N": 4000
+  }
+}

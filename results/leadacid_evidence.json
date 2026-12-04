@@ -1,0 +1,374 @@
+{
+  "implied_N100": [
+    {
+      "E_kWh": 4.8,
+      "temp_accel": "x2 per 10 K (base)",
+      "N100_8mo": 610,
+      "N100_12mo": 900,
+      "N100_18mo": 1340,
+      "N100_24mo": 1820,
+      "life_at_400_mo": 5.538461538461538
+    },
+    {
+      "E_kWh": 4.8,
+      "temp_accel": "T2 = 25 K (MIT median)",
+      "N100_8mo": 480,
+      "N100_12mo": 720,
+      "N100_18mo": 1070,
+      "N100_24mo": 1440,
+      "life_at_400_mo": 6.6923076923076925
+    },
+    {
+      "E_kWh": 6.0,
+      "temp_accel": "x2 per 10 K (base)",
+      "N100_8mo": 280,
+      "N100_12mo": 420,
+      "N100_18mo": 620,
+      "N100_24mo": 840,
+      "life_at_400_mo": 11.307692307692307
+    },
+    {
+      "E_kWh": 6.0,
+      "temp_accel": "T2 = 25 K (MIT median)",
+      "N100_8mo": 220,
+      "N100_12mo": 330,
+      "N100_18mo": 500,
+      "N100_24mo": 670,
+      "life_at_400_mo": 14.76923076923077
+    },
+    {
+      "E_kWh": 7.2,
+      "temp_accel": "x2 per 10 K (base)",
+      "N100_8mo": 240,
+      "N100_12mo": 350,
+      "N100_18mo": 520,
+      "N100_24mo": 700,
+      "life_at_400_mo": 14.538461538461537
+    },
+    {
+      "E_kWh": 7.2,
+      "temp_accel": "T2 = 25 K (MIT median)",
+      "N100_8mo": 190,
+      "N100_12mo": 280,
+      "N100_18mo": 410,
+      "N100_24mo": 560,
+      "life_at_400_mo": 17.538461538461537
+    }
+  ],
+  "deterministic": [
+    {
+      "case": "Base model",
+      "lcos_4.8": 108.5189351792586,
+      "life_mo_4.8": 5.538461538461538,
+      "lcos_5.6": 71.29899695648261,
+      "life_mo_5.6": 10.384615384615385
+    },
+    {
+      "case": "Efficiency 0.876 (MIT median)",
+      "lcos_4.8": 106.75250729776542,
+      "life_mo_4.8": 5.538461538461538,
+      "lcos_5.6": 69.53256907498931,
+      "life_mo_5.6": 10.384615384615385
+    },
+    {
+      "case": "T2 = 25 K (MIT median)",
+      "lcos_4.8": 89.8246178666546,
+      "life_mo_4.8": 6.6923076923076925,
+      "lcos_5.6": 61.21404258934358,
+      "life_mo_5.6": 13.846153846153845
+    },
+    {
+      "case": "N100 = 136 (best MIT battery, 25 \u00b0C)",
+      "lcos_4.8": 299.0767364623294,
+      "life_mo_4.8": 2.307692307692308,
+      "lcos_5.6": 183.66219764117324,
+      "life_mo_5.6": 3.9230769230769234
+    },
+    {
+      "case": "T2 MIT + eta 0.876 + N100 = 1020",
+      "lcos_4.8": 45.64286451137551,
+      "life_mo_4.8": 17.076923076923077,
+      "lcos_5.6": 34.35483456194594,
+      "life_mo_5.6": 34.15384615384615
+    },
+    {
+      "case": "T2 MIT + eta 0.876 + N100 = 1820",
+      "lcos_4.8": 32.44843223381685,
+      "life_mo_4.8": 30.23076923076923,
+      "lcos_5.6": 27.39018240181688,
+      "life_mo_5.6": 61.38461538461538
+    }
+  ],
+  "monte_carlo": [
+    {
+      "case": "Base ranges (independent)",
+      "p_lfp_cheaper": 0.86675,
+      "lcos_lfp_median": 43.042832601087476,
+      "lcos_la_median": 67.3500653208874,
+      "life_la_median_mo": 9.0,
+      "life_lfp_median_y": 4.230769230769231
+    },
+    {
+      "case": "T2 from MIT (12-34 K)",
+      "p_lfp_cheaper": 0.8535,
+      "lcos_lfp_median": 43.042832601087476,
+      "lcos_la_median": 64.81006272361549,
+      "life_la_median_mo": 9.692307692307693,
+      "life_lfp_median_y": 4.230769230769231
+    },
+    {
+      "case": "T2 and efficiency from MIT",
+      "p_lfp_cheaper": 0.8405,
+      "lcos_lfp_median": 43.042832601087476,
+      "lcos_la_median": 63.46142824838449,
+      "life_la_median_mo": 9.692307692307693,
+      "life_lfp_median_y": 4.230769230769231
+    },
+    {
+      "case": "As above, life 8-18 months (reports)",
+      "p_lfp_cheaper": 0.74225,
+      "lcos_lfp_median": 43.042832601087476,
+      "lcos_la_median": 53.89506669245346,
+      "life_la_median_mo": 12.461538461538463,
+      "life_lfp_median_y": 4.230769230769231
+    },
+    {
+      "case": "As above, life 8-24 months (incl. sellers)",
+      "p_lfp_cheaper": 0.6195,
+      "lcos_lfp_median": 43.042832601087476,
+      "lcos_la_median": 47.53459202710012,
+      "life_la_median_mo": 15.461538461538463,
+      "life_lfp_median_y": 4.230769230769231
+    },
+    {
+      "case": "Life 8-18 months, LFP fade x1.76-2.5",
+      "p_lfp_cheaper": 0.5445,
+      "lcos_lfp_median": 52.695931676729444,
+      "lcos_la_median": 53.89506669245346,
+      "life_la_median_mo": 12.461538461538463,
+      "life_lfp_median_y": 2.923076923076923
+    },
+    {
+      "case": "Life 8-24 months, LFP fade x1.76-2.5",
+      "p_lfp_cheaper": 0.38575,
+      "lcos_lfp_median": 52.695931676729444,
+      "lcos_la_median": 47.53459202710012,
+      "life_la_median_mo": 15.461538461538463,
+      "life_lfp_median_y": 2.923076923076923
+    }
+  ],
+  "breakeven_life": [
+    {
+      "mult": 1.0,
+      "lfp_case": "nominal",
+      "lfp_life_y": 10.326923076923077,
+      "lcos_lfp": 28.246268234325342,
+      "E_la": 4.8,
+      "la_case": "base",
+      "N100_be": 3940.0,
+      "life_be_mo": 52.38461538461538
+    },
+    {
+      "mult": 1.0,
+      "lfp_case": "nominal",
+      "lfp_life_y": 10.326923076923077,
+      "lcos_lfp": 28.246268234325342,
+      "E_la": 4.8,
+      "la_case": "T2 MIT, eta 0.876",
+      "N100_be": 2510.0,
+      "life_be_mo": 41.769230769230774
+    },
+    {
+      "mult": 1.0,
+      "lfp_case": "nominal",
+      "lfp_life_y": 10.326923076923077,
+      "lcos_lfp": 28.246268234325342,
+      "E_la": 5.6,
+      "la_case": "base",
+      "N100_be": 2560.0,
+      "life_be_mo": 68.3076923076923
+    },
+    {
+      "mult": 1.0,
+      "lfp_case": "nominal",
+      "lfp_life_y": 10.326923076923077,
+      "lcos_lfp": 28.246268234325342,
+      "E_la": 5.6,
+      "la_case": "T2 MIT, eta 0.876",
+      "N100_be": 1630.0,
+      "life_be_mo": 54.92307692307692
+    },
+    {
+      "mult": 1.1862507891701126,
+      "lfp_case": "280 Ah cell",
+      "lfp_life_y": 7.538461538461538,
+      "lcos_lfp": 32.423690784507684,
+      "E_la": 4.8,
+      "la_case": "base",
+      "N100_be": 2710.0,
+      "life_be_mo": 35.53846153846154
+    },
+    {
+      "mult": 1.1862507891701126,
+      "lfp_case": "280 Ah cell",
+      "lfp_life_y": 7.538461538461538,
+      "lcos_lfp": 32.423690784507684,
+      "E_la": 4.8,
+      "la_case": "T2 MIT, eta 0.876",
+      "N100_be": 1830.0,
+      "life_be_mo": 30.46153846153846
+    },
+    {
+      "mult": 1.1862507891701126,
+      "lfp_case": "280 Ah cell",
+      "lfp_life_y": 7.538461538461538,
+      "lcos_lfp": 32.423690784507684,
+      "E_la": 5.6,
+      "la_case": "base",
+      "N100_be": 1680.0,
+      "life_be_mo": 44.769230769230774
+    },
+    {
+      "mult": 1.1862507891701126,
+      "lfp_case": "280 Ah cell",
+      "lfp_life_y": 7.538461538461538,
+      "lcos_lfp": 32.423690784507684,
+      "E_la": 5.6,
+      "la_case": "T2 MIT, eta 0.876",
+      "N100_be": 1150.0,
+      "life_be_mo": 39.0
+    },
+    {
+      "mult": 1.61,
+      "lfp_case": "Sadil cells",
+      "lfp_life_y": 4.326923076923077,
+      "lcos_lfp": 40.713637828606785,
+      "E_la": 4.8,
+      "la_case": "base",
+      "N100_be": 1660.0,
+      "life_be_mo": 21.461538461538463
+    },
+    {
+      "mult": 1.61,
+      "lfp_case": "Sadil cells",
+      "lfp_life_y": 4.326923076923077,
+      "lcos_lfp": 40.713637828606785,
+      "E_la": 4.8,
+      "la_case": "T2 MIT, eta 0.876",
+      "N100_be": 1210.0,
+      "life_be_mo": 20.076923076923077
+    },
+    {
+      "mult": 1.61,
+      "lfp_case": "Sadil cells",
+      "lfp_life_y": 4.326923076923077,
+      "lcos_lfp": 40.713637828606785,
+      "E_la": 5.6,
+      "la_case": "base",
+      "N100_be": 1000.0,
+      "life_be_mo": 27.46153846153846
+    },
+    {
+      "mult": 1.61,
+      "lfp_case": "Sadil cells",
+      "lfp_life_y": 4.326923076923077,
+      "lcos_lfp": 40.713637828606785,
+      "E_la": 5.6,
+      "la_case": "T2 MIT, eta 0.876",
+      "N100_be": 740.0,
+      "life_be_mo": 25.153846153846153
+    },
+    {
+      "mult": 1.76,
+      "lfp_case": "field-anchored",
+      "lfp_life_y": 3.6153846153846154,
+      "lcos_lfp": 43.769077910076625,
+      "E_la": 4.8,
+      "la_case": "base",
+      "N100_be": 1470.0,
+      "life_be_mo": 19.384615384615387
+    },
+    {
+      "mult": 1.76,
+      "lfp_case": "field-anchored",
+      "lfp_life_y": 3.6153846153846154,
+      "lcos_lfp": 43.769077910076625,
+      "E_la": 4.8,
+      "la_case": "T2 MIT, eta 0.876",
+      "N100_be": 1070.0,
+      "life_be_mo": 18.0
+    },
+    {
+      "mult": 1.76,
+      "lfp_case": "field-anchored",
+      "lfp_life_y": 3.6153846153846154,
+      "lcos_lfp": 43.769077910076625,
+      "E_la": 5.6,
+      "la_case": "base",
+      "N100_be": 870.0,
+      "life_be_mo": 23.076923076923077
+    },
+    {
+      "mult": 1.76,
+      "lfp_case": "field-anchored",
+      "lfp_life_y": 3.6153846153846154,
+      "lcos_lfp": 43.769077910076625,
+      "E_la": 5.6,
+      "la_case": "T2 MIT, eta 0.876",
+      "N100_be": 650.0,
+      "life_be_mo": 21.692307692307693
+    },
+    {
+      "mult": 2.5,
+      "lfp_case": "poor",
+      "lfp_life_y": 1.8461538461538463,
+      "lcos_lfp": 66.4045964794248,
+      "E_la": 4.8,
+      "la_case": "base",
+      "N100_be": 750.0,
+      "life_be_mo": 9.692307692307693
+    },
+    {
+      "mult": 2.5,
+      "lfp_case": "poor",
+      "lfp_life_y": 1.8461538461538463,
+      "lcos_lfp": 66.4045964794248,
+      "E_la": 4.8,
+      "la_case": "T2 MIT, eta 0.876",
+      "N100_be": 590.0,
+      "life_be_mo": 9.692307692307693
+    },
+    {
+      "mult": 2.5,
+      "lfp_case": "poor",
+      "lfp_life_y": 1.8461538461538463,
+      "lcos_lfp": 66.4045964794248,
+      "E_la": 5.6,
+      "la_case": "base",
+      "N100_be": 450.0,
+      "life_be_mo": 12.23076923076923
+    },
+    {
+      "mult": 2.5,
+      "lfp_case": "poor",
+      "lfp_life_y": 1.8461538461538463,
+      "lcos_lfp": 66.4045964794248,
+      "E_la": 5.6,
+      "la_case": "T2 MIT, eta 0.876",
+      "N100_be": 350.0,
+      "life_be_mo": 11.769230769230768
+    }
+  ],
+  "reported_life_months": [
+    8,
+    24
+  ],
+  "T2_MIT": 24.809139077311876,
+  "T2_range": [
+    12.014613080426049,
+    33.95657519515763
+  ],
+  "lcos_lfp_nominal": 28.246268234325342,
+  "lcos_lfp_field": 43.76890457456487,
+  "N": 4000
+}

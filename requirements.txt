@@ -1,0 +1,10 @@
+numpy>=2.0
+scipy>=1.13
+pandas>=2.2
+matplotlib>=3.9
+openpyxl>=3.1
+SALib>=1.5
+python-docx>=1.1
+pypandoc_binary>=1.13
+pypdf>=4.0
+pybamm>=26.10    # optional: physics-based SEI cross-check (s03b)

@@ -1,0 +1,31 @@
+{
+  "n_records": 3000,
+  "missing_values": 0,
+  "dod_equals_cycle_over_30_maxabs": 3.3333407145619276e-09,
+  "capacity_first": 39.9997573,
+  "capacity_last": 28.0,
+  "frac_cycles_capacity_increase": 0.0,
+  "soh_equals_cap_over_40_maxabs": 1.50000118992466e-08,
+  "rul_equals_3000_minus_cycle": true,
+  "current_ks_uniform_stat": 0.016974013620833284,
+  "current_ks_uniform_p": 0.34914441773889804,
+  "temperature_shapiro_W": 0.9994700733166794,
+  "temperature_shapiro_p": 0.5985692230594095,
+  "temperature_mean": 27.967755397246666,
+  "temperature_sd": 1.8725511680470588,
+  "lag1_autocorr_temperature": -0.014031592364994508,
+  "lag1_autocorr_current": -0.024162291422525593,
+  "lag1_autocorr_capacity_increment": 0.9999974621516803,
+  "corr_cellsum_packV": -0.002848021486366941,
+  "corr_dq_temperature": -0.028712834380678134,
+  "corr_dq_abs_current": -0.010674145984335939,
+  "p_dq_temperature": 0.1159335843196992,
+  "p_dq_abs_current": 0.5590033172556864,
+  "quadratic_fit_coeffs": [
+    5.517068247033366e-07,
+    0.0024605156897995546,
+    -0.23956879313576657
+  ],
+  "quadratic_fit_rmse_Ah": 0.05588129397311842,
+  "cell_voltage_sd_mV": 7.962752135504741
+}
