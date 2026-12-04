@@ -3,6 +3,7 @@
 Every entry below was checked against Crossref metadata (DOI, year, venue) during the revision. The "basis" field says
 where each stated finding comes from:
   A = the published abstract (retrieved from Crossref/OpenAlex);
+  F = the full text, read by the authors (open access);
   D = our own re-analysis of the study's public data (this work);
   K = canonical content of a widely cited paper whose abstract was not retrievable; only its best-known result is used.
 Papers whose DOI resolved but whose abstract could not be read were NOT given findings and are listed in
@@ -126,10 +127,10 @@ DEG = [
       lim="Fixed 25~$^\\circ$C; hold-out tests the regression, not cell ageing", basis="A"),
  dict(key="bharathamani2025", who="Bharathamani et al.", year=2025, doi="10.1016/j.fub.2025.100097", chem="LFP (6~Ah cylindrical)", app="E-rickshaw",
       model="Experimental, bi-linear decay", cal="N", cyc="Y", T="N", dodsoc="DoD",
-      data="E-rickshaw-like cycling protocol", valid="--", vclass="NONE",
-      find="750--800~Ah turnover independent of DoD (about 125--133 equivalent full cycles of the 6~Ah cell); bi-linear capacity decay "
-           "(SEI, then active-material isolation); the abstract does not state the end-of-test capacity or criterion",
-      lim="No life model or cost analysis; one cell format; full text not accessible to the authors", basis="A"),
+      data="E-rickshaw-like cycling at 25~$^\\circ$C, four cells, DoD 56--85\\%", valid="--", vclass="NONE",
+      find="End of life (80\\% capacity; for the deepest DoD a voltage limit at 84\\%) after 875--1395 cycles, i.e. about 780 equivalent full cycles (739--793) whatever the DoD; bi-linear capacity decay "
+           "(0.02\\% per equivalent full cycle, then 0.036\\%; SEI, then active-material isolation)",
+      lim="No life model or cost analysis; one cell type, one cell per DoD; 25~$^\\circ$C only", basis="F"),
  dict(key="schiffer2007", who="Schiffer et al.", year=2007, doi="10.1016/j.jpowsour.2006.11.092", chem="Lead-acid", app="Renewable systems",
       model="Weighted Ah-throughput model with corrosion and active-mass terms", cal="Y", cyc="Y", T="Y", dodsoc="SOC",
       data="Field and laboratory data", valid="Comparison with field data", vclass="EXP-HO",
@@ -318,7 +319,7 @@ PLAIN = {
     "gasper2021": ("LFP, general", "Storage, temp., SOC", "Cross-validation", "Machine-found models beat expert-chosen ones; statistical validation is rarely done"),
     "sadil2022": ("LiFeYPO$_4$, car drive cycle", "Storage, cycling, temp., DoD", "Fitting data only", "At 25~$^\\circ$C, throughput and storage time, not current waveform, set the fade; error 0.10--0.93\\%"),
     "najera2023": ("LFP and NMC, general", "All five", "Other models only", "Within 3\\% of manufacturer data; within 5\\% of an NMC laboratory test"),
-    "bharathamani2025": ("LFP (6~Ah), e-rickshaw", "Cycling, DoD", "Not reported", "750--800~Ah turnover (about 125--133 equivalent full cycles) whatever the DoD; fade in two straight-line stages; end criterion not stated in the abstract"),
+    "bharathamani2025": ("LFP (6~Ah), e-rickshaw", "Cycling, DoD", "Not reported", "End of life after about 780 equivalent full cycles whatever the DoD (full text); fade in two straight-line stages"),
     "ezennaya2026": ("LFP, grid balancing", "Storage, cycling, SOC, DoD", "Other models only", "At 25~$^\\circ$C, cycling dominates for storage of $\\le$3~h, calendar ageing for $\\ge$6~h"),
     "schiffer2007": ("Lead-acid, renewables", "Storage, cycling, temp., SOC", "Unseen data", "Ageing depends on charging history, time at low SOC and acid layering, not just cycles"),
     "wieczorek2023": ("Lead-acid gel, off-grid solar", "Cycling, SOC", "Not reported", "Incomplete recharging strongly speeds up ageing; proposes an LFP--lead-acid hybrid"),
@@ -326,10 +327,10 @@ PLAIN = {
 }
 with open(os.path.join(PAPER, "tab_lit_deg.tex"), "w", encoding="utf-8") as f:
     f.write("\\begin{table}[!p]\n\\centering\n\\caption{Battery ageing studies most relevant to this work, in brief (full version: Table~S1 of the "
-            "Supplementary Material), coded from published abstracts. \\emph{Ageing effects}: storage (calendar) ageing, cycling, temperature (temp.), state of charge (SOC), "
+            "Supplementary Material), coded from published abstracts (one from the full text). \\emph{Ageing effects}: storage (calendar) ageing, cycling, temperature (temp.), state of charge (SOC), "
             "depth of discharge (DoD). \\emph{How checked}, weakest to strongest: not reported; other models only; fitting data only (same tests "
             "used for fitting); unseen data or cross-validation. ``Our re-analysis'' = our own analysis of the published data; all other findings "
-            "are from the published abstracts. Papers cited only for a model form are not coded (Supplementary Material, Section~S1). EV = electric vehicle.}\n\\label{tab:lit_deg}\n\\footnotesize\n"
+            "are from the published abstracts, except where marked ``full text''. Papers cited only for a model form are not coded (Supplementary Material, Section~S1). EV = electric vehicle.}\n\\label{tab:lit_deg}\n\\footnotesize\n"
             "\\setlength{\\tabcolsep}{3pt}\\renewcommand{\\arraystretch}{0.9}\n\\begin{tabular}{L{2.5cm}L{2.2cm}L{2.3cm}L{1.9cm}L{6.8cm}}\n\\toprule\n"
             "Study & Battery, use & Ageing effects modelled & How checked & Main finding \\\\\n\\midrule\n"
             "\\multicolumn{5}{l}{\\textit{Lithium-ion cells (mostly LFP)}} \\\\\n")
@@ -367,7 +368,7 @@ with open(os.path.join(PAPER, "supplementary_tables.tex"), "w", encoding="utf-8"
                 f"{YES.get(r['dodsoc'], r['dodsoc'])} & {r['valid']} [{r['vclass']}] \\\\\n")
     f.write("\\bottomrule\n\\end{longtable}\n\n")
     f.write("\\begin{longtable}{L{3.0cm}L{3.2cm}L{5.5cm}L{4.0cm}c}\n"
-            "\\caption{Degradation and modelling studies (b): data, findings and limitations. Basis: A = published abstract, D = our re-analysis "
+            "\\caption{Degradation and modelling studies (b): data, findings and limitations. Basis: A = published abstract, F = full text, D = our re-analysis "
             "of the public data. A study's limitations are stated relative to its own aims.}\\\\\n"
             "\\toprule\nReference & Data & Major findings & Limitations & Basis \\\\\n\\midrule\n\\endhead\n")
     for r in DEG:

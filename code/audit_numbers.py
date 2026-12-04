@@ -299,32 +299,69 @@ chk("Sec. 4.1", "40 degC/0 % SOC loss after 29 months (%)", "3.5", _g.loc[0.0], 
 manual("Introduction", "Hasan: lead-acid life under a year, sometimes 4-6 months; >1 million rickshaws; 8-10 h charging", "",
        "full text not accessible in this revision", "Cannot verify",
        "Authors must check against the full text of [hasan2020] before submission")
-manual("Sec. 2.1; Sec. 5", "Bharathamani 2025: 750-800 Ah for 6 Ah cells = 125-133 FEC", "125-133",
-       f"{750 / 6:.0f}-{800 / 6:.0f} FEC", "Correct", "End criterion not stated in abstract; authors must read the full text")
+manual("Sec. 2.1; Sec. 4.3", "Bharathamani 2025 inputs (Table 1 protocol, 5.5 Ah measured, 875-1395 cycles to end of life)", "",
+       "full text, open access", "Correct", "Their Eq. (1) 'Ah turnover' is already in equivalent full cycles (about 780)")
+# ---------------------------------------------------------------- external test 3 (s02e_external_bharathamani.py)
+bhv = load_json("bharathamani_validation.json")
+_r = [x for x in bhv["rows"] if x["case"] == "clipped 0.2C"]
+chk("Sec. 4.3", "E-rickshaw test: end-of-life FEC, lowest", "739", min(x["FEC_meas"] for x in _r), 0)
+chk("Sec. 4.3", "E-rickshaw test: end-of-life FEC, highest", "793", max(x["FEC_meas"] for x in _r), 0)
+chk("Sec. 4.3", "E-rickshaw test: predicted cycles to 80 %, lowest", "6100", min(x["N_pred"] for x in _r), -2)
+chk("Sec. 4.3", "E-rickshaw test: predicted cycles to 80 %, highest", "8200", max(x["N_pred"] for x in _r), -2)
+chk("Sec. 4.3", "E-rickshaw test: predicted FEC to 80 %, lowest", "4600", min(x["FEC_pred"] for x in _r), -2)
+chk("Sec. 4.3", "E-rickshaw test: predicted FEC to 80 %, highest", "5200", max(x["FEC_pred"] for x in _r), -2)
+chk("Sec. 4.3", "E-rickshaw test: bootstrap lower bound, lowest (cycles)", "4400", min(x["N_pred_lo"] for x in _r), -2)
+chk("Sec. 4.3", "E-rickshaw test: bootstrap lower bound, highest (cycles)", "5900", max(x["N_pred_lo"] for x in _r), -2)
+_rat = bhv["clipped 0.2C"]["ratio_pred_meas_cycles"]
+chk("Sec. 4.3", "E-rickshaw test: predicted/measured cycles, lowest", "5.9", min(_rat), 1)
+chk("Sec. 4.3", "E-rickshaw test: predicted/measured cycles, highest", "7.0", max(_rat), 1)
+chk("Sec. 4.3", "E-rickshaw test: predicted loss at end of life, lowest (%)", "6.7", 100 * min(x["loss_pred_at_N_meas"] for x in _r), 1)
+chk("Sec. 4.3", "E-rickshaw test: predicted loss at end of life, highest (%)", "7.4", 100 * max(x["loss_pred_at_N_meas"] for x in _r), 1)
+chk("Sec. 4.3", "E-rickshaw test: calendar share of predicted loss, mean (%)", "70", 100 * sum(x["calendar_share"] for x in _r) / len(_r), -1)
+_m = bhv["clipped 0.2C"]["implied_mult_cells123"]; _mu = bhv["unclipped"]["implied_mult_cells123"]
+chk("Abstract; Sec. 4.3", "E-rickshaw test: implied multiplier, lowest", "2.69", min(_m), 2)
+chk("Abstract; Sec. 4.3", "E-rickshaw test: implied multiplier, highest", "2.81", max(_m), 2)
+chk("Sec. 4.3", "E-rickshaw test: implied multiplier, mean", "2.75", bhv["clipped 0.2C"]["implied_mult_mean"], 2)
+chk("Sec. 4.3", "E-rickshaw test: implied multiplier unclipped, lowest", "2.71", min(_mu), 2)
+chk("Sec. 4.3", "E-rickshaw test: implied multiplier unclipped, highest", "2.83", max(_mu), 2)
 # ---------------------------------------------------------------- revision 5 (s12_review5.py)
 r5 = load_json("review5.json")
 bm = {round(x["lfp_life_y"], 3): x for x in r5["breakeven_map"]}
-Ls = (1.0, 1.5, 2.0, 3.0, 4.0)
+Ls = sorted(L for L in bm if 1.0 <= L <= 4.0)
 rat_med = [12 * L / bm[L]["be_mc_mo"]["median"] for L in Ls]
 rat_det = [12 * L / bm[L]["be_det_mo"] for L in Ls]
 chk("Abstract; Sec. 4.5", "Map: median LFP/LA life ratio, lowest (1-4 y)", "1.9", min(rat_med), 1)
 chk("Abstract; Sec. 4.5", "Map: median LFP/LA life ratio, highest (1-4 y)", "2.0", max(rat_med), 1)
 chk("Abstract; Sec. 4.5", "Map: ratio 95% range, low", "0.9", min(12 * L / bm[L]["be_mc_mo"]["hi95"] for L in Ls), 1)
-chk("Abstract; Sec. 4.5", "Map: ratio 95% range, high", "3.6", max(12 * L / bm[L]["be_mc_mo"]["lo95"] for L in Ls), 1)
+chk("Abstract; Sec. 4.5", "Map: ratio 95% range, high", "3.7", max(12 * L / bm[L]["be_mc_mo"]["lo95"] for L in Ls), 1)
 chk("Sec. 4.5; Concl. 1", "Map: ratio at base inputs, low", "1.5", min(rat_det), 1)
 chk("Sec. 4.5; Concl. 1", "Map: ratio at base inputs, high", "1.7", max(rat_det), 1)
 for mo, pm, pd_ in (("8", "1.3", "1.1"), ("12", "1.9", "1.6"), ("18", "3.0", "2.4"), ("24", "3.9", "3.3")):
     chk("Sec. 4.5", f"LFP life needed vs {mo}-month sets, MC median (y)", pm, r5["lfp_life_needed"][mo]["lfp_life_needed_y_mc_median"], 1)
     chk("Sec. 4.5", f"LFP life needed vs {mo}-month sets, base (y)", pd_, r5["lfp_life_needed"][mo]["lfp_life_needed_y_det"], 1)
-bh = r5["bharathamani"]; bhc = {c["fec"]: c for c in bh["cases"]}
+bh = r5["bharathamani"]; bhc = bh["cases"]
 chk("Sec. 4.5", "FEC per day, 5.12 kWh", "0.70", bh["fec_per_day"], 2)
-chk("Sec. 4.5", "125 FEC in months", "5.9", bhc[125]["lfp_life_mo"], 1)
-chk("Sec. 4.5", "133 FEC in months", "6.2", bhc[133]["lfp_life_mo"], 1)
-chk("Sec. 4.5; Sec. 5", "Break-even vs 129-FEC LFP, MC median (months)", "3.5", bh["mc_129"]["median"], 1)
-chk("Sec. 4.5", "Break-even vs 129-FEC LFP, MC 2.5% (months)", "2.1", bh["mc_129"]["lo95"], 1)
-chk("Sec. 4.5", "Break-even vs 129-FEC LFP, MC 97.5% (months)", "5.8", bh["mc_129"]["hi95"], 1)
-chk("Sec. 4.5", "Break-even vs 125-FEC LFP, base (months)", "3.7", bhc[125]["be_det_mo"], 1)
-chk("Sec. 4.5", "Break-even vs 133-FEC LFP, base (months)", "3.9", bhc[133]["be_det_mo"], 1)
+chk("Sec. 4.5", "739-793 FEC in years, lowest", "2.9", bhc[0]["lfp_life_mo"] / 12, 1)
+chk("Sec. 4.5", "739-793 FEC in years, highest", "3.1", bhc[-1]["lfp_life_mo"] / 12, 1)
+chk("Sec. 4.5", "Break-even vs 780-FEC LFP, MC median (months)", "18", bh["mc_780"]["median"], 0)
+chk("Sec. 4.5", "Break-even vs 780-FEC LFP, MC 2.5% (months)", "10", bh["mc_780"]["lo95"], 0)
+chk("Sec. 4.5", "Break-even vs 780-FEC LFP, MC 97.5% (months)", "37", bh["mc_780"]["hi95"], 0)
+chk("Sec. 4.5", "Break-even vs 739-FEC LFP, base (months)", "21", bhc[0]["be_det_mo"], 0)
+chk("Sec. 4.5", "Break-even vs 793-FEC LFP, base (months)", "22", bhc[-1]["be_det_mo"], 0)
+chk("Abstract; Sec. 4.5; Concl.", "x2.75 cells: LFP life, scheduled, base (y)", "1.9", bh["life_det_S_y"], 1)
+chk("Abstract; Sec. 4.5; Concl.", "x2.75 cells: LFP life, MC median (y)", "1.8", bh["mc_mult_lfp_life_y"]["median"], 1)
+chk("Sec. 4.5", "x2.75 cells: LFP life, MC 2.5% (y)", "1.5", bh["mc_mult_lfp_life_y"]["lo95"], 1)
+chk("Sec. 4.5", "x2.75 cells: LFP life, MC 97.5% (y)", "2.3", bh["mc_mult_lfp_life_y"]["hi95"], 1)
+_mc = {round(x["mult"], 2): x for x in bh["mult_cases"]}
+chk("Sec. 4.5", "x2.75 cells: LFP life charged on arrival, base (y)", "1.6", _mc[2.75]["life_U_y"], 1)
+chk("Abstract; Sec. 4.5; Concl.", "x2.75 cells: break-even, MC median (months)", "11", bh["mc_mult"]["median"], 0)
+chk("Abstract; Sec. 4.5; Concl.", "x2.75 cells: break-even, MC 2.5% (months)", "6", bh["mc_mult"]["lo95"], 0)
+chk("Abstract; Sec. 4.5; Concl.", "x2.75 cells: break-even, MC 97.5% (months)", "21", bh["mc_mult"]["hi95"], 0)
+chk("Sec. 4.5", "x2.75 cells: break-even, base, lowest (months)", "11", bh["det_range_mo"][0], 0)
+chk("Sec. 4.5", "x2.75 cells: break-even, base, highest (months)", "13", bh["det_range_mo"][1], 0)
+chk("Sec. 4.5", "x2.75 cells: break-even charged on arrival, MC median (months)", "9", bh["mc_mult_uncontrolled"]["median"], 0)
+chk("Sec. 4.5", "x2.75 cells: break-even charged on arrival, MC 2.5% (months)", "5", bh["mc_mult_uncontrolled"]["lo95"], 0)
+chk("Sec. 4.5", "x2.75 cells: break-even charged on arrival, MC 97.5% (months)", "17", bh["mc_mult_uncontrolled"]["hi95"], 0)
 sch = {(x["baseline"], x["strategy"]): x for x in r5["scheduling"]["mc"]}
 for (b, s_, pl, pc) in (("U, 0", "S, scheduled 23:00-07:00", "23", "10"), ("U, 0", "S with 20% rest floor", "21", "9.5"),
                         ("U, 0", "S with 30% rest floor", "16", "7.7")):

@@ -32,8 +32,8 @@ This repository contains the complete analysis pipeline behind a study of whethe
 
 ## Main findings
 
-- **Break-even.** An LFP pack has the lower 10-year LCOS if it lasts about twice as long as the five-battery lead-acid set it replaces (Monte Carlo median; 95% range about 0.9-3.6 times). For the 8-18 months reported for lead-acid sets, LFP packs must last about 1.3-3 years. Modelled LFP lives (4.4 years survey-anchored; about 5 and 8.5 years for two tested cell types) meet this, but if the 750-800 Ah turnover reported for e-rickshaw LFP cells were their life, lead-acid would be cheaper. The conclusion is therefore conditional on field LFP life.
-- **The fade model failed its absolute external tests.** It under-predicted fade on two other cell types (x1.2 and x1.5-1.7), and there a throughput power law was at least as accurate. Absolute LFP life is therefore treated as uncertain.
+- **Break-even.** An LFP pack has the lower 10-year LCOS if it lasts about twice as long as the five-battery lead-acid set it replaces (Monte Carlo median; 95% range about 0.9-3.7 times). For the 8-18 months reported for lead-acid sets, LFP packs must last about 1.3-3 years. The LFP life estimates disagree. The survey anchor (4.4 years) and two tested cell types (about 5 and 8.5 years) meet this condition. Cells that age like those of a published e-rickshaw cycling test (end of life after about 780 equivalent full cycles at 25 degC) last only about 1.8 years in the Dhaka field model and beat only lead-acid sets that last less than about 11 months (95% range 6-21). The conclusion is therefore conditional on field LFP life.
+- **The fade model failed its absolute external tests.** It under-predicted fade on three other cell types (x1.2, x1.5-1.7 and, under the e-rickshaw protocol of Bharathamani et al. 2025, x2.7-2.8); on the first two a throughput power law was at least as accurate. Absolute LFP life is therefore treated as uncertain.
 - **Scheduled charging:**
   - extends modelled LFP life by a median 23% (11-45%) and lowers LCOS by 10% (3-21%), or 1.5% for nominal cells in the optimised design; against a slower 0.1C on-arrival charger the gains are 18% and 8%;
   - a 20% rest-SOC floor keeps almost all of the gain and protects aged packs from over-discharge;
@@ -88,6 +88,7 @@ The robustness step (`s10_robustness.py`) is the slowest, at about 10-15 minutes
 | `s02d_benchmark_sqrt.py` | Benchmark against the square-root (TUM-type) model form under the same cross-validation |
 | `s02b_external_sadil.py` | External test, without refitting, on the Sadil et al. LiFeYPO4 cells |
 | `s02c_external_bath280.py` | External test, without refitting, on a 280 Ah prismatic LFP cell |
+| `s02e_external_bharathamani.py` | External test, without refitting, on the e-rickshaw cycling test of Bharathamani et al. (2025), from the numbers printed in the paper |
 | `s03_ecm.py`, `check_r0.py` | Thevenin model identification and validation (CALCE A123) |
 | `s03b_pybamm_sei.py` | Physics-based SEI check of the calendar term (optional, PyBaMM) |
 | `s04_duty_cycle.py`, `packsim.py` | Synthetic duty cycle, vehicle model, pack circuit and thermal simulation |

@@ -1,0 +1,211 @@
+{
+  "source": "Bharathamani et al. 2025, doi:10.1016/j.fub.2025.100097 (numbers from the paper)",
+  "Q0": 5.5,
+  "C_rate_raw": 0.13636363636363635,
+  "rows": [
+    {
+      "cell": 1,
+      "mini_cycles": 6,
+      "DoD": 0.563,
+      "cycle_min": 615.0,
+      "C_rate": 0.2,
+      "case": "clipped 0.2C",
+      "mode": "capacity",
+      "N_meas": 1395,
+      "FEC_meas": 785.3849999999999,
+      "days_meas": 595.78125,
+      "N_pred": 8189.013423397073,
+      "N_pred_lo": 5936.205747723843,
+      "N_pred_hi": 9723.961252277615,
+      "FEC_pred": 4610.414557372552,
+      "loss_pred_at_N_meas": 0.0743919231381074,
+      "calendar_share": 0.7113170269768301,
+      "implied_mult": 2.688463902575865
+    },
+    {
+      "cell": 1,
+      "mini_cycles": 6,
+      "DoD": 0.563,
+      "cycle_min": 615.0,
+      "C_rate": 0.13636363636363635,
+      "case": "unclipped",
+      "mode": "capacity",
+      "N_meas": 1395,
+      "FEC_meas": 785.3849999999999,
+      "days_meas": 595.78125,
+      "N_pred": 8311.101314348238,
+      "N_pred_lo": 5957.01209831097,
+      "N_pred_hi": 9839.48049523012,
+      "FEC_pred": 4679.150039978057,
+      "loss_pred_at_N_meas": 0.07391782095556707,
+      "calendar_share": 0.715879349710485,
+      "implied_mult": 2.7057074655951037
+    },
+    {
+      "cell": 2,
+      "mini_cycles": 7,
+      "DoD": 0.657,
+      "cycle_min": 717.5,
+      "C_rate": 0.2,
+      "case": "clipped 0.2C",
+      "mode": "capacity",
+      "N_meas": 1187,
+      "FEC_meas": 779.859,
+      "days_meas": 591.4392361111111,
+      "N_pred": 7289.13655251326,
+      "N_pred_lo": 5390.90939902725,
+      "N_pred_hi": 8580.907847627059,
+      "FEC_pred": 4788.962715001212,
+      "loss_pred_at_N_meas": 0.07235604032083488,
+      "calendar_share": 0.7067405555453528,
+      "implied_mult": 2.7641092452430693
+    },
+    {
+      "cell": 2,
+      "mini_cycles": 7,
+      "DoD": 0.657,
+      "cycle_min": 717.5,
+      "C_rate": 0.13636363636363635,
+      "case": "unclipped",
+      "mode": "capacity",
+      "N_meas": 1187,
+      "FEC_meas": 779.859,
+      "days_meas": 591.4392361111111,
+      "N_pred": 7399.694324249405,
+      "N_pred_lo": 5387.608175816473,
+      "N_pred_hi": 8823.9021301796,
+      "FEC_pred": 4861.599171031859,
+      "loss_pred_at_N_meas": 0.0718876026650311,
+      "calendar_share": 0.7113458543288407,
+      "implied_mult": 2.7821208746092703
+    },
+    {
+      "cell": 3,
+      "mini_cycles": 8,
+      "DoD": 0.752,
+      "cycle_min": 820.0,
+      "C_rate": 0.2,
+      "case": "clipped 0.2C",
+      "mode": "capacity",
+      "N_meas": 1055,
+      "FEC_meas": 793.36,
+      "days_meas": 600.7638888888889,
+      "N_pred": 6630.867464276967,
+      "N_pred_lo": 4819.783839116708,
+      "N_pred_hi": 7942.435323605311,
+      "FEC_pred": 4986.41233313628,
+      "loss_pred_at_N_meas": 0.07119508073928116,
+      "calendar_share": 0.7004246334060642,
+      "implied_mult": 2.8091828525682403
+    },
+    {
+      "cell": 3,
+      "mini_cycles": 8,
+      "DoD": 0.752,
+      "cycle_min": 820.0,
+      "C_rate": 0.13636363636363635,
+      "case": "unclipped",
+      "mode": "capacity",
+      "N_meas": 1055,
+      "FEC_meas": 793.36,
+      "days_meas": 600.7638888888889,
+      "N_pred": 6733.3199290910925,
+      "N_pred_lo": 4848.237503922462,
+      "N_pred_hi": 8176.423108158001,
+      "FEC_pred": 5063.4565866765015,
+      "loss_pred_at_N_meas": 0.07072423235370469,
+      "calendar_share": 0.7050877283154282,
+      "implied_mult": 2.8278850592504674
+    },
+    {
+      "cell": 4,
+      "mini_cycles": 9,
+      "DoD": 0.845,
+      "cycle_min": 922.5,
+      "C_rate": 0.2,
+      "case": "clipped 0.2C",
+      "mode": "power (84 % capacity)",
+      "N_meas": 875,
+      "FEC_meas": 739.375,
+      "days_meas": 560.546875,
+      "N_pred": 6139.7286745641895,
+      "N_pred_lo": 4403.0400548586,
+      "N_pred_hi": 7458.242342156526,
+      "FEC_pred": 5188.07073000674,
+      "loss_pred_at_N_meas": 0.0667665414035796,
+      "calendar_share": 0.6983343550107205,
+      "implied_mult": NaN
+    },
+    {
+      "cell": 4,
+      "mini_cycles": 9,
+      "DoD": 0.845,
+      "cycle_min": 922.5,
+      "C_rate": 0.13636363636363635,
+      "case": "unclipped",
+      "mode": "power (84 % capacity)",
+      "N_meas": 875,
+      "FEC_meas": 739.375,
+      "days_meas": 560.546875,
+      "N_pred": 6236.323043956287,
+      "N_pred_lo": 4357.791154864924,
+      "N_pred_hi": 7660.161084881637,
+      "FEC_pred": 5269.692972143062,
+      "loss_pred_at_N_meas": 0.06632190017158654,
+      "calendar_share": 0.7030161908319456,
+      "implied_mult": NaN
+    }
+  ],
+  "clipped 0.2C": {
+    "implied_mult_cells123": [
+      2.688463902575865,
+      2.7641092452430693,
+      2.8091828525682403
+    ],
+    "implied_mult_mean": 2.753918666795725,
+    "ratio_pred_meas_cycles": [
+      5.87026051856421,
+      6.140805857214204,
+      6.285182430594282,
+      7.0168327709305025
+    ],
+    "FEC_meas": [
+      785.3849999999999,
+      779.859,
+      793.36,
+      739.375
+    ],
+    "FEC_pred": [
+      4610.414557372552,
+      4788.962715001212,
+      4986.41233313628,
+      5188.07073000674
+    ]
+  },
+  "unclipped": {
+    "implied_mult_cells123": [
+      2.7057074655951037,
+      2.7821208746092703,
+      2.8278850592504674
+    ],
+    "implied_mult_mean": 2.7719044664849473,
+    "ratio_pred_meas_cycles": [
+      5.957778719962895,
+      6.233946355728227,
+      6.382293771650325,
+      7.127226335950042
+    ],
+    "FEC_meas": [
+      785.3849999999999,
+      779.859,
+      793.36,
+      739.375
+    ],
+    "FEC_pred": [
+      4679.150039978057,
+      4861.599171031859,
+      5063.4565866765015,
+      5269.692972143062
+    ]
+  }
+}

@@ -13,7 +13,7 @@ here = os.path.dirname(os.path.abspath(__file__))
 MATLAB = os.environ.get("MATLAB") or shutil.which("matlab")
 HAS_PYBAMM = importlib.util.find_spec("pybamm") is not None
 
-STEPS = ["s00_flow_diagram.py", "s01_audit_gmp.py", "s02_fit_fade.py", "s02d_benchmark_sqrt.py", "s02b_external_sadil.py", "s02c_external_bath280.py",
+STEPS = ["s00_flow_diagram.py", "s01_audit_gmp.py", "s02_fit_fade.py", "s02d_benchmark_sqrt.py", "s02b_external_sadil.py", "s02c_external_bath280.py", "s02e_external_bharathamani.py",
          "s03_ecm.py", "check_r0.py", "PYBAMM:s03b_pybamm_sei.py",
          "s04_duty_cycle.py", "MATLAB:s04b_simulink_pack", "s04c_simulink_figure.py",
          "s05_scenarios_opt.py", "s04d_measured_cycle.py", "check_soc_shape.py", "s06_uncertainty.py", "check_mc_corner.py",

@@ -3,8 +3,10 @@
 (a) Break-even map. LFP pack life is set directly (nominal fade, pack replaced every L years for whatever reason), so the
     lead-acid set life at which the two LCOS are equal can be read for any LFP life, without choosing a fade multiplier
     or a lead-acid cycle life. Monte Carlo over all economic and usage inputs.
-(b) The e-rickshaw cycling study (Bharathamani et al. 2025): if 750-800 Ah on 6 Ah cells (125-133 FEC) were the life
-    to end of life, what would the break-even lead-acid set life be?
+(b) The e-rickshaw cycling study (Bharathamani et al. 2025): cells reached 80 % after 740-793 equivalent full cycles
+    (their "Ah turnover", Eq. 1, is already normalised by capacity) at 25 degC. Two readings: (i) that FEC count as the
+    pack life at the base daily throughput; (ii) the loss multiplier implied by the test (s02e) applied to the field
+    model, which adds Dhaka temperatures and overnight rest.
 (c) Charging: gains against a slower (0.1C) on-arrival baseline, and scheduled charging with a minimum rest SOC.
 (d) Calibration domain and heat: C-rate extrapolated below the 0.2C clip; daytime solar heating of the enclosure.
 (e) Demand uncertainty: LFP pack size chosen for minimum worst-case regret across daily demands.
@@ -72,8 +74,11 @@ def be_det(lfp_kw=None, la_kw=None, strategy=1, E_lfp=E_LFP_STD, E_la=E_LA_STD):
 
 # ------------------------------------------------------------------ (a) break-even map: LFP pack life -> lead-acid set life
 fec_day = BASE["E_day"] / 0.985 / E_LFP_STD
-L_bh = 129 / fec_day / 365                                     # 129 FEC, the midpoint of 750/6-800/6 = 125-133
-L_grid = [L_bh, 0.75, 1.0, 1.5, 2.0, 3.0, 4.0, 5.0, 6.0, 8.0, 10.0]
+BHV = load_json("bharathamani_validation.json")
+FEC_BH = [r["FEC_meas"] for r in BHV["rows"] if r["case"] == "clipped 0.2C"]   # 785, 780, 793, 739 FEC to end of life
+L_bh = 780 / fec_day / 365                                     # 780 FEC, the end-of-life turnover stated in the paper
+M_BH = BHV["clipped 0.2C"]["implied_mult_cells123"]            # loss multipliers implied for cells 1-3 (about 2.7-2.8)
+L_grid = sorted([0.5, 0.75, 1.0, 1.5, 2.0, L_bh, 4.0, 5.0, 6.0, 8.0, 10.0])
 bmap = []
 for L in L_grid:
     life, lfp = be_mc(dict(life_cap=L))
@@ -95,11 +100,24 @@ out["lfp_life_needed"] = inv
 
 # ------------------------------------------------------------------ (b) Bharathamani reading
 bh = []
-for fec in (125, 129, 133):
+for fec in (min(FEC_BH), 780, max(FEC_BH)):
     L = fec / fec_day / 365
     bh.append(dict(fec=fec, lfp_life_mo=12 * L, be_det_mo=be_det(dict(life_cap=L)), be_det_uncontrolled_mo=be_det(dict(life_cap=L), strategy=0)))
 life_bh, _ = be_mc(dict(life_cap=L_bh))
-out["bharathamani"] = dict(fec_per_day=fec_day, cases=bh, mc_129=summ(12 * life_bh))
+bh_mult = []
+for m in (min(M_BH), float(np.mean(M_BH)), max(M_BH)):
+    o_s = sim_lfp(E_LFP_STD, 0.9, 1, f_cal=m, f_cyc=m); o_u = sim_lfp(E_LFP_STD, 0.9, 0, f_cal=m, f_cyc=m)
+    bh_mult.append(dict(mult=m, life_S_y=float(o_s["first_life"][0]), life_U_y=float(o_u["first_life"][0]),
+                        be_det_mo=be_det(dict(f_cal=m, f_cyc=m)), be_det_uncontrolled_mo=be_det(dict(f_cal=m, f_cyc=m), strategy=0)))
+m_bh = float(np.mean(M_BH))
+life_bhm, lfp_bhm = be_mc(dict(f_cal=m_bh, f_cyc=m_bh))
+life_bhu, lfp_bhu = be_mc(dict(f_cal=m_bh, f_cyc=m_bh), strategy=0)
+# deterministic range as in Table 8: 6.0 and 5.4 kWh lead-acid sets, lead-acid efficiency 0.78 and 0.876
+det_rng = [be_det(dict(f_cal=m_bh, f_cyc=m_bh), dict(eta_la=eta), E_la=E) for E in (6.0, 5.4) for eta in (0.78, 0.876)]
+out["bharathamani"] = dict(fec_per_day=fec_day, fec_eol=FEC_BH, cases=bh, mc_780=summ(12 * life_bh),
+                           mult_cases=bh_mult, mc_mult=summ(12 * life_bhm), mc_mult_lfp_life_y=summ(lfp_bhm["first_life"]),
+                           mc_mult_uncontrolled=summ(12 * life_bhu), det_range_mo=[min(det_rng), max(det_rng)],
+                           life_det_S_y=float(sim_lfp(E_LFP_STD, 0.9, 1, f_cal=m_bh, f_cyc=m_bh)["first_life"][0]))
 print("Bharathamani:", out["bharathamani"])
 
 # ------------------------------------------------------------------ (c) charging baselines and rest-SOC floor
@@ -308,7 +326,11 @@ for r_ in s11:
     ax.plot(r_["lfp_life_y"]["median"], r_["life_be_mo"]["median"], "o", ms=3.5, color="k")
     ax.annotate(lab, (r_["lfp_life_y"]["median"], r_["life_be_mo"]["median"]), xytext=(3, -8), textcoords="offset points", fontsize=6.3)
 ax.axvline(L_bh, color=C["green"], ls="--", lw=1)
-ax.text(L_bh * 1.08, 110, "129 FEC", fontsize=6.3, color=C["green"], rotation=90, va="top")
+ax.text(L_bh * 1.08, 110, "780 FEC", fontsize=6.3, color=C["green"], rotation=90, va="top")
+_bm = out["bharathamani"]
+ax.plot(_bm["mc_mult_lfp_life_y"]["median"], _bm["mc_mult"]["median"], "s", ms=3.5, color=C["green"])
+ax.annotate(f"e-rickshaw test (x{m_bh:.2f})", (_bm["mc_mult_lfp_life_y"]["median"], _bm["mc_mult"]["median"]),
+            xytext=(3, 3), textcoords="offset points", fontsize=6.3, color=C["green"])
 ax.text(0.14, 12, "reported 8-18", fontsize=6.3, ha="left", transform=ax.get_yaxis_transform())
 ax.set_xscale("log"); ax.set_yscale("log")
 ax.set_xticks([0.5, 1, 2, 4, 8, 12]); ax.set_xticklabels(["0.5", "1", "2", "4", "8", "12"])
