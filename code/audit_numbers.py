@@ -189,8 +189,8 @@ chk("Sec. 3.6", "Scheduled-charging LCOS gain, nominal (%)", "1.5",
 chk("Sec. 3.6", "Scheduled-charging LCOS gain, field (%)", "7.7",
     100 * (1 - sc["opt"]["field_1"]["lcos"] / sc["opt"]["field_0"]["lcos"]), 1)
 chk("Sec. 3.6", "Fine-grid LCOS improvement (%)", "1", 100 * sc["fine"]["nominal_1"]["rel_diff"], 0)
-chk("Abstract; Sec. 3.6", "Station peak, uncontrolled LFP (kW)", "57", max(st["LFP_uncontrolled"]), 0)
-chk("Abstract; Sec. 3.6", "Station peak, scheduled LFP (kW)", "25", max(st["LFP_scheduled"]), 0)
+chk("Sec. 3.6", "Station peak, uncontrolled LFP (kW)", "57", max(st["LFP_uncontrolled"]), 0)
+chk("Sec. 3.6", "Station peak, scheduled LFP (kW)", "25", max(st["LFP_scheduled"]), 0)
 chk("Sec. 3.6", "Station peak, lead-acid (kW)", "28", max(st["LA_uncontrolled"]), 0)
 la_ev = sum(st["LA_uncontrolled"][17:23]) / sum(st["LA_uncontrolled"])
 chk("Sec. 3.6", "Lead-acid energy in 17-23 h peak (%)", "55", 100 * la_ev, 0)
@@ -223,7 +223,7 @@ for (case, strat), pm in {("nominal (x1.00)", "scheduled"): ("58", "28", "158"),
                           ("nominal (x1.00)", "scheduled, r = 0.40"): ("28", "13", "88")}.items():
     rr = BE[(case, strat)]["life_be_mo"]
     for lab_, key, p_ in (("median", "median", pm[0]), ("2.5 %", "lo95", pm[1]), ("97.5 %", "hi95", pm[2])):
-        chk("Abstract; Table 9; Fig. 13", f"Break-even set life, {case}, {strat}, {lab_} (months)", p_, rr[key], 0)
+        chk("Abstract; Table 9; Fig. 14", f"Break-even set life, {case}, {strat}, {lab_} (months)", p_, rr[key], 0)
 chk("Table 9", "Nominal cells: share beyond 15-year window (%)", "8.8", 100 * BE[("nominal (x1.00)", "scheduled")]["share_unresolved"], 1)
 dpw = {x["days"]: x for x in bl["days_per_week"]}
 chk("Sec. 4.10", "Deterministic break-even, survey-anchored, 7 days (months)", "29.5", dpw[7.0]["breakeven_life_mo_field"], 1)
@@ -355,8 +355,8 @@ chk("Sec. 4.5", "x2.75 cells: LFP life, MC 97.5% (y)", "2.3", bh["mc_mult_lfp_li
 _mc = {round(x["mult"], 2): x for x in bh["mult_cases"]}
 chk("Sec. 4.5", "x2.75 cells: LFP life charged on arrival, base (y)", "1.6", _mc[2.75]["life_U_y"], 1)
 chk("Abstract; Sec. 4.5; Concl.", "x2.75 cells: break-even, MC median (months)", "11", bh["mc_mult"]["median"], 0)
-chk("Abstract; Sec. 4.5; Concl.", "x2.75 cells: break-even, MC 2.5% (months)", "6", bh["mc_mult"]["lo95"], 0)
-chk("Abstract; Sec. 4.5; Concl.", "x2.75 cells: break-even, MC 97.5% (months)", "21", bh["mc_mult"]["hi95"], 0)
+chk("Sec. 4.5; Concl.", "x2.75 cells: break-even, MC 2.5% (months)", "6", bh["mc_mult"]["lo95"], 0)
+chk("Sec. 4.5; Concl.", "x2.75 cells: break-even, MC 97.5% (months)", "21", bh["mc_mult"]["hi95"], 0)
 chk("Sec. 4.5", "x2.75 cells: break-even, base, lowest (months)", "11", bh["det_range_mo"][0], 0)
 chk("Sec. 4.5", "x2.75 cells: break-even, base, highest (months)", "13", bh["det_range_mo"][1], 0)
 chk("Sec. 4.5", "x2.75 cells: break-even charged on arrival, MC median (months)", "9", bh["mc_mult_uncontrolled"]["median"], 0)
@@ -381,7 +381,7 @@ chk("Sec. 4.6", "Days to empty reserve at 30 mA", "14", r5["scheduling"]["days_t
 sz = {x["mult"]: x for x in r5["sizing_regret"]}
 i6 = sz[1.0]["sizes"].index(6.0); i55 = sz[1.0]["sizes"].index(5.5)
 chk("Sec. 4.6; Concl. 4", "Max regret 6.0 kWh, nominal (%)", "11", sz[1.0]["max_regret_pct"][i6], 0)
-chk("Abstract; Sec. 4.6; Concl. 4", "Max regret 6.0 kWh, survey (%)", "15", sz[1.76]["max_regret_pct"][i6], 0)
+chk("Sec. 4.6; Concl. 4", "Max regret 6.0 kWh, survey (%)", "15", sz[1.76]["max_regret_pct"][i6], 0)
 chk("Sec. 4.6", "Max regret 5.5 kWh, nominal (%)", "38", sz[1.0]["max_regret_pct"][i55], 0)
 chk("Sec. 4.6", "Max regret 5.5 kWh, survey (%)", "99", sz[1.76]["max_regret_pct"][i55], 0)
 p6 = {x["lfp"]: x for x in r5["pack_6kwh"]}
