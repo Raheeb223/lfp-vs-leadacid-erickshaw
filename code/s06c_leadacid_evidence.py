@@ -1,34 +1,37 @@
-"""Step 6c: what the new lead-acid evidence does to the cost comparison.
+"""Step 6c: what the lead-acid evidence does to the cost comparison.
 
-Two sources, neither used to fit the base model:
-  (1) MIT laboratory cycling of 10 Ah sealed lead-acid batteries (s05c): equivalent N100 at 25 degC, a 25->45 degC
-      acceleration of 1.5-3.2 (doubling interval T2 = 12-34 K, median 25 K, against the base 10 K), round-trip
-      energy efficiency 0.79-0.89.
+Two sources, neither used to fit the cycle-life parameter N100:
+  (1) MIT laboratory cycling of 10 Ah sealed lead-acid batteries (s05c): a 25->45 degC acceleration of 1.5-3.2
+      (doubling interval T2 = 12-34 K, median 25 K; used as the base T2 and its sampled range), round-trip energy
+      efficiency 0.79-0.89.
   (2) Lifetimes reported in Bangladesh (bdnews24.com, 28 Nov 2026, citing sellers, garages and a 2026 Pure Earth
-      report): 8-12 months for 'powder' sets, 12-18 months for flooded 'water' sets, sellers up to 24 months;
-      Pure Earth: five batteries per vehicle. These are reports, not measurements.
+      report): 8-12 months for 'powder' sets, 12-18 months for flooded 'water' sets, sellers up to 24 months; five
+      batteries per vehicle (6.0 kWh). These are reports, not measurements.
 
-Deterministic part: the N100 that reproduces 8/12/18/24-month lives for 4.8, 6.0 and 7.2 kWh packs, with and without
-the temperature acceleration; and LCOS for single changes. Probabilistic part: the s06b Monte Carlo (same seed,
-N = 4000, independent sampling) rerun with the lead-acid inputs replaced as stated per case.
+Deterministic part: the N100 that reproduces 8/12/18/24-month lives for 4.8, 6.0 and 7.2 kWh sets; LCOS for single
+changes; and the break-even set life (the lead-acid set life at which lead-acid and LFP have the same LCOS).
+Probabilistic part: the s06b Monte Carlo (same seed, N = 4000, independent sampling) rerun with the lead-acid life
+anchored, sample by sample, to a set life drawn from the reported range (the five-battery set, scaled with the
+sampled daily demand, at the sample's own temperature and T2), and with several representations of LFP field quality.
 """
 import os, sys
 import numpy as np, pandas as pd
 from scipy.stats import norm
 from common import save_json, load_json, RES, SEED
-from lifesim import sim_lfp, sim_la, BASE
+from lifesim import sim_lfp, sim_la, n100_for_life, BASE, E_LFP_STD, E_LA_STD
 
 sys.stdout.reconfigure(encoding="utf-8")
+pd.set_option("display.width", 220)
 mit = load_json("mit_sla_validation.json")
-sc = {s["scenario"].split()[0]: s for s in load_json("scenarios.json")["scenarios"]}
-T2_MIT = mit["T2_implied_median"]                     # doubling interval implied by the MIT 25/45 degC tests
-T2_LO, T2_HI = mit["T2_implied_range"]
+scj = load_json("scenarios.json")
+E_LA_OPT, LIFE_CAP = scj["E_la_opt"], scj["life_cap_y"]
+ETA_MIT = mit["eta_Wh_median"]
 
 # ---------------------------------------------------------------- implied N100 from reported lives
-Ns = np.arange(100, 3001, 10.0)
+Ns = np.arange(50, 4001, 10.0)
 implied = []
 for E in (4.8, 6.0, 7.2):
-    for T2, lab in ((10.0, "x2 per 10 K (base)"), (T2_MIT, "T2 = %.0f K (MIT median)" % T2_MIT)):
+    for T2, lab in ((BASE["T2_la"], "T2 = 25 K (base, MIT median)"), (10.0, "T2 = 10 K (rule of thumb)")):
         L = sim_la(np.full(Ns.size, E), N100=Ns, T2_la=T2)["first_life"]
         row = dict(E_kWh=E, temp_accel=lab)
         for m in (8, 12, 18, 24):
@@ -36,95 +39,109 @@ for E in (4.8, 6.0, 7.2):
             row[f"N100_{m}mo"] = int(Ns[i]) if L[i] >= m / 12 else None
         row["life_at_400_mo"] = float(12 * sim_la(E, N100=400, T2_la=T2)["first_life"][0])
         implied.append(row)
-implied = pd.DataFrame(implied)
-pd.set_option("display.width", 220); print(implied.to_string(index=False))
+implied = pd.DataFrame(implied); print(implied.to_string(index=False))
 
 # ---------------------------------------------------------------- deterministic one-at-a-time LCOS (Tk/kWh)
-lfp_nom, lfp_field = sc["S2"]["lcos"], sc["S2-f"]["lcos"]
 det = []
 for name, kw in [("Base model", {}),
-                 ("Efficiency 0.876 (MIT median)", dict(eta_la=mit["eta_Wh_median"])),
-                 ("T2 = %.0f K (MIT median)" % T2_MIT, dict(T2_la=T2_MIT)),
-                 ("N100 = 136 (best MIT battery, 25 °C)", dict(N100=max(mit["N100_eq_all25_range"]))),
-                 ("T2 MIT + eta 0.876 + N100 = 1020", dict(T2_la=T2_MIT, eta_la=mit["eta_Wh_median"], N100=1020)),
-                 ("T2 MIT + eta 0.876 + N100 = 1820", dict(T2_la=T2_MIT, eta_la=mit["eta_Wh_median"], N100=1820))]:
+                 ("Efficiency 0.876 (MIT median)", dict(eta_la=ETA_MIT)),
+                 ("T2 = 10 K (rule of thumb)", dict(T2_la=10.0)),
+                 ("N100 = 136 (best MIT battery, 25 degC)", dict(N100=max(mit["N100_eq_all25_range"]))),
+                 ("No rate/efficiency derating", dict(u_la=1.0, eta_dis_la=1.0)),
+                 ("Derating 0.90 only (same 10 % reserve as LFP)", dict(u_la=0.90, eta_dis_la=1.0))]:
     r = dict(case=name)
-    for E in (4.8, 5.6):
+    for E in (4.8, E_LA_STD, E_LA_OPT):
         o = sim_la(E, **kw); r[f"lcos_{E}"] = float(o["lcos"][0]); r[f"life_mo_{E}"] = float(12 * o["first_life"][0])
     det.append(r)
 det = pd.DataFrame(det); print(det.round(1).to_string(index=False))
+
+# ---------------------------------------------------------------- break-even set life (deterministic, base inputs)
+# LFP 5.12 kWh pack, uncontrolled and scheduled charging, with the fade multipliers measured or assumed in the paper,
+# and with the non-fade service-life reading of the field anchor; lead-acid set of 6.0 kWh (reported) or the
+# cost-optimal size, with the base or the MIT-median efficiency.
+be = []
+Nf = np.geomspace(30, 30000, 1200)
+bath_m = load_json("bath280_validation.json")["multiplier_end"]
+lfp_cases = [(1.0, "nominal", {}), (bath_m, "280 Ah cell", {}), (1.61, "Sadil cells", {}), (1.76, "field-anchored", {}),
+             (2.5, "poor", {}), (1.0, "nominal fade, 43.5-month service life", dict(life_cap=LIFE_CAP))]
+la_curves = {}
+for E in (E_LA_STD, E_LA_OPT):
+    for lab, kw in (("eta 0.78 (base)", {}), ("eta 0.876 (MIT)", dict(eta_la=ETA_MIT))):
+        la_curves[(E, lab)] = sim_la(np.full(Nf.size, E), N100=Nf, **kw)
+for mult, tl, extra in lfp_cases:
+    for s, sl in ((0, "uncontrolled"), (1, "scheduled")):
+        f = sim_lfp(E_LFP_STD, 0.9, s, f_cal=mult, f_cyc=mult, **extra)
+        tgt = float(f["lcos"][0])
+        for (E, lab), o in la_curves.items():
+            i = int(np.argmax(o["lcos"] <= tgt))
+            be.append(dict(mult=mult, lfp_case=tl, strategy=sl, lfp_life_y=float(f["first_life"][0]), lcos_lfp=tgt, E_la=E,
+                           la_case=lab, N100_be=float(Nf[i]), life_be_mo=float(12 * o["first_life"][i])))
+be = pd.DataFrame(be); print(be.round(2).to_string(index=False))
 
 # ---------------------------------------------------------------- Monte Carlo cases
 boot = np.load(os.path.join(RES, "fade_bootstrap.npy"))
 RANGES = load_json("uncertainty.json")["ranges"]; names = list(RANGES)
 lo = np.array([v[0] for v in RANGES.values()]); hi = np.array([v[1] for v in RANGES.values()])
 N = 4000
+rng = np.random.default_rng(SEED)
+U = norm.cdf(rng.standard_normal((N, len(names))))
+idx = rng.integers(0, len(boot), N)
+X = lo + (hi - lo) * U
+col = lambda k: U[:, names.index(k)]
+d0 = {k: X[:, i] for i, k in enumerate(names)}
+E_day = d0["wh_km"] * d0["km_day"] / 1000; scale = E_day / BASE["E_day"]
+cm = dict(E_day=E_day, km_day=d0["km_day"], dT_amb=d0["dT_amb"], tariff=d0["tariff"], r=d0["r"])
 
 
-def sample():
-    rng = np.random.default_rng(SEED)
-    U = norm.cdf(rng.standard_normal((N, len(names))))
-    idx = rng.integers(0, len(boot), N)
-    return lo + (hi - lo) * U, idx, U
+def anchored_n100(months_lo, months_hi):
+    """N100 per sample that gives the sampled set its target life (uniform in the reported range)."""
+    target = (months_lo + (months_hi - months_lo) * col("N100")) / 12
+    return n100_for_life(target, E_LA_STD * scale, E_day=E_day, dT_amb=d0["dT_amb"], T2_la=d0["T2_la"], k_la=d0["k_la"]), target
 
 
-def run(X, idx, la_over):
-    d = {k: X[:, i] for i, k in enumerate(names)}
-    d.update(la_over)
-    E_day = d["wh_km"] * d["km_day"] / 1000; scale = E_day / BASE["E_day"]
-    common = dict(E_day=E_day, km_day=d["km_day"], dT_amb=d["dT_amb"], tariff=d["tariff"], r=d["r"])
-    lfp = sim_lfp(5.12 * scale, 0.9, 1, p_cal=boot[idx, :5], p_cyc=boot[idx, 5:], f_cal=d["cell_mult"], f_cyc=d["cell_mult"],
-                  price_lfp=d["price_lfp"], charger_lfp=d["charger_lfp"], **common)
-    la = sim_la(4.8 * scale, price_la=d["price_la"], N100=d["N100"], k_la=d["k_la"], T2_la=d["T2_la"], eta_la=d["eta_la"],
-                scrap_la=d["scrap_la"], **common)
-    return lfp, la
+n100_18, tgt18 = anchored_n100(8, 18)
+n100_24, tgt24 = anchored_n100(8, 24)
+eta_mit = mit["eta_Wh_range"][0] + (mit["eta_Wh_range"][1] - mit["eta_Wh_range"][0]) * col("eta_la")
+mult_field = 1.76 + 0.74 * col("cell_mult")
 
 
-X, idx, U = sample()
-uN, uE = U[:, names.index("N100")], U[:, names.index("eta_la")]
-e_lo, e_hi = mit["eta_Wh_range"]
-T2s = T2_LO + (T2_HI - T2_LO) * U[:, names.index("T2_la")]
-# life anchored to the Bangladeshi reports: target life uniform 8-24 months for the 4.8 kWh set, converted to N100 with
-# the MIT-T2 map; T2 and efficiency sampled over the MIT ranges
-m_rep = implied[(implied.E_kWh == 4.8) & (implied.temp_accel.str.startswith("T2"))].iloc[0]
-months_tab = np.array([8, 12, 18, 24]); n100_tab = np.array([m_rep[f"N100_{m}mo"] for m in months_tab], float)
-n100_18 = np.interp(8 + 10 * uN, months_tab, n100_tab)      # 8-18 months: powder and flooded sets as reported
-n100_24 = np.interp(8 + 16 * uN, months_tab, n100_tab)      # 8-24 months: including sellers' claims
-eta_s = e_lo + (e_hi - e_lo) * uE
-mult_field = 1.76 + 0.74 * U[:, names.index("cell_mult")]
-cases = [("Base ranges (independent)", {}),
-         ("T2 from MIT (12-34 K)", dict(T2_la=T2s)),
-         ("T2 and efficiency from MIT", dict(T2_la=T2s, eta_la=eta_s)),
-         ("As above, life 8-18 months (reports)", dict(T2_la=T2s, eta_la=eta_s, N100=n100_18)),
-         ("As above, life 8-24 months (incl. sellers)", dict(T2_la=T2s, eta_la=eta_s, N100=n100_24)),
-         ("Life 8-18 months, LFP fade x1.76-2.5", dict(T2_la=T2s, eta_la=eta_s, N100=n100_18, cell_mult=mult_field)),
-         ("Life 8-24 months, LFP fade x1.76-2.5", dict(T2_la=T2s, eta_la=eta_s, N100=n100_24, cell_mult=mult_field))]
+def run(over, lfp_extra=None):
+    d = dict(d0); d.update(over)
+    lfp = sim_lfp(E_LFP_STD * scale, 0.9, 1, p_cal=boot[idx, :5], p_cyc=boot[idx, 5:], f_cal=d["cell_mult"], f_cyc=d["cell_mult"],
+                  price_lfp=d["price_lfp"], charger_lfp=d["charger_lfp"], **cm, **(lfp_extra or {}))
+    lfp_u = sim_lfp(E_LFP_STD * scale, 0.9, 0, p_cal=boot[idx, :5], p_cyc=boot[idx, 5:], f_cal=d["cell_mult"], f_cyc=d["cell_mult"],
+                    price_lfp=d["price_lfp"], charger_lfp=d["charger_lfp"], **cm, **(lfp_extra or {}))
+    la = sim_la(E_LA_STD * scale, price_la=d["price_la"], N100=d["N100"], k_la=d["k_la"], T2_la=d["T2_la"], eta_la=d["eta_la"],
+                scrap_la=d["scrap_la"], **cm)
+    return lfp, lfp_u, la
+
+
+ones = np.ones(N)
+cases = [("Model-only: base ranges", {}, None),
+         ("Model-only, MIT efficiency", dict(eta_la=eta_mit), None),
+         ("Set life 8-18 months; LFP multiplier 1.0-2.5", dict(eta_la=eta_mit, N100=n100_18), None),
+         ("Set life 8-24 months; LFP multiplier 1.0-2.5", dict(eta_la=eta_mit, N100=n100_24), None),
+         ("Set life 8-18 months; LFP multiplier 1.76-2.5", dict(eta_la=eta_mit, N100=n100_18, cell_mult=mult_field), None),
+         ("Set life 8-24 months; LFP multiplier 1.76-2.5", dict(eta_la=eta_mit, N100=n100_24, cell_mult=mult_field), None),
+         ("Set life 8-18 months; LFP nominal fade + 43.5-month service life", dict(eta_la=eta_mit, N100=n100_18, cell_mult=ones), dict(life_cap=LIFE_CAP)),
+         ("Set life 8-24 months; LFP nominal fade + 43.5-month service life", dict(eta_la=eta_mit, N100=n100_24, cell_mult=ones), dict(life_cap=LIFE_CAP))]
 mc = []
-for name, over in cases:
-    lfp, la = run(X, idx, over)
+for name, over, extra in cases:
+    lfp, lfp_u, la = run(over, extra)
     mc.append(dict(case=name, p_lfp_cheaper=float(np.mean(lfp["lcos"] < la["lcos"])),
                    lcos_lfp_median=float(np.median(lfp["lcos"])), lcos_la_median=float(np.median(la["lcos"])),
                    life_la_median_mo=float(12 * np.median(la["first_life"])),
-                   life_lfp_median_y=float(np.median(lfp["first_life"]))))
+                   life_lfp_median_y=float(np.median(lfp["first_life"])),
+                   lcos_gain_sched_median=float(np.median(1 - lfp["lcos"] / lfp_u["lcos"])),
+                   life_gain_sched_median=float(np.median(lfp["first_life"] / lfp_u["first_life"] - 1))))
 mc = pd.DataFrame(mc); print(mc.round(3).to_string(index=False))
+anchor_err = dict(max_abs_err_months_18=float(12 * np.max(np.abs(run(dict(N100=n100_18))[2]["first_life"] - tgt18))),
+                  max_abs_err_months_24=float(12 * np.max(np.abs(run(dict(N100=n100_24))[2]["first_life"] - tgt24))),
+                  n100_18_range=[float(np.percentile(n100_18, 2.5)), float(np.percentile(n100_18, 97.5))],
+                  n100_24_range=[float(np.percentile(n100_24, 2.5)), float(np.percentile(n100_24, 97.5))])
+print(anchor_err)
 
-# ---------------------------------------------------------------- break-even lead-acid life (months)
-# the lead-acid set life at which lead-acid LCOS equals LFP LCOS (base inputs otherwise)
-# LFP: S2 design (5.12 kWh, uncontrolled charging) with the fade multipliers measured or assumed in the paper
-be = []
-Nf = np.arange(100, 8001, 10.0)
-bath_m = load_json("bath280_validation.json")["multiplier_end"]
-for mult, tl in ((1.0, "nominal"), (bath_m, "280 Ah cell"), (1.61, "Sadil cells"), (1.76, "field-anchored"), (2.5, "poor")):
-    f = sim_lfp(5.12, 0.9, 0, f_cal=mult, f_cyc=mult)
-    tgt = float(f["lcos"][0])
-    for E in (4.8, 5.6):
-        for T2, lab in ((10.0, "base"), (T2_MIT, "T2 MIT, eta 0.876")):
-            kw = dict(T2_la=T2) if T2 == 10.0 else dict(T2_la=T2, eta_la=mit["eta_Wh_median"])
-            o = sim_la(np.full(Nf.size, E), N100=Nf, **kw)
-            i = int(np.argmax(o["lcos"] <= tgt))
-            be.append(dict(mult=mult, lfp_case=tl, lfp_life_y=float(f["first_life"][0]), lcos_lfp=tgt, E_la=E, la_case=lab,
-                           N100_be=float(Nf[i]), life_be_mo=float(12 * o["first_life"][i])))
-be = pd.DataFrame(be); print(be.round(1).to_string(index=False))
 save_json(dict(implied_N100=implied.to_dict("records"), deterministic=det.to_dict("records"), monte_carlo=mc.to_dict("records"),
-               breakeven_life=be.to_dict("records"), reported_life_months=[8, 24], T2_MIT=T2_MIT, T2_range=[T2_LO, T2_HI],
-               lcos_lfp_nominal=lfp_nom, lcos_lfp_field=lfp_field, N=N), "leadacid_evidence.json")
+               breakeven_life=be.to_dict("records"), reported_life_months=[8, 24], T2_MIT=mit["T2_implied_median"],
+               T2_range=mit["T2_implied_range"], E_la_std=E_LA_STD, E_la_opt=E_LA_OPT, anchor=anchor_err, N=N),
+          "leadacid_evidence.json")

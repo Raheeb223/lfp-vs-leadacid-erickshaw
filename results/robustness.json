@@ -3,164 +3,164 @@
     {
       "case": "model",
       "r": 0.06,
-      "p_lfp_cheaper": 0.884,
+      "p_lfp_cheaper": 0.64575,
       "lcos_lfp_med": 40.08352077697576,
-      "lcos_la_med": 65.70086992139042,
+      "lcos_la_med": 45.266255551884015,
       "life_lfp_med_y": 4.230769230769231,
-      "life_la_med_mo": 9.0
+      "life_la_med_mo": 21.23076923076923
     },
     {
       "case": "model",
       "r": 0.12,
-      "p_lfp_cheaper": 0.86825,
+      "p_lfp_cheaper": 0.6225,
       "lcos_lfp_med": 43.116116430170095,
-      "lcos_la_med": 67.31401434483882,
+      "lcos_la_med": 47.00093204622391,
       "life_lfp_med_y": 4.230769230769231,
-      "life_la_med_mo": 9.0
+      "life_la_med_mo": 21.23076923076923
     },
     {
       "case": "model",
       "r": 0.25,
-      "p_lfp_cheaper": 0.82925,
+      "p_lfp_cheaper": 0.54875,
       "lcos_lfp_med": 49.60354603116383,
-      "lcos_la_med": 70.18895183548395,
+      "lcos_la_med": 50.5550893965128,
       "life_lfp_med_y": 4.230769230769231,
-      "life_la_med_mo": 9.0
+      "life_la_med_mo": 21.23076923076923
     },
     {
       "case": "model",
       "r": 0.4,
-      "p_lfp_cheaper": 0.76225,
+      "p_lfp_cheaper": 0.4585,
       "lcos_lfp_med": 57.7590758386747,
-      "lcos_la_med": 73.37605383772598,
+      "lcos_la_med": 54.543778132251404,
       "life_lfp_med_y": 4.230769230769231,
-      "life_la_med_mo": 9.0
+      "life_la_med_mo": 21.23076923076923
     },
     {
       "case": "model",
       "r": 0.6,
-      "p_lfp_cheaper": 0.65225,
+      "p_lfp_cheaper": 0.34525,
       "lcos_lfp_med": 68.49126226674088,
-      "lcos_la_med": 77.00135469728407,
+      "lcos_la_med": 59.602947935874354,
       "life_lfp_med_y": 4.230769230769231,
-      "life_la_med_mo": 9.0
+      "life_la_med_mo": 21.23076923076923
     },
     {
       "case": "model",
       "r": "U(0.06,0.60)",
-      "p_lfp_cheaper": 0.7805,
+      "p_lfp_cheaper": 0.498,
       "lcos_lfp_med": 54.58074488823559,
-      "lcos_la_med": 71.99650350147347,
+      "lcos_la_med": 53.13785940649154,
       "life_lfp_med_y": 4.230769230769231,
-      "life_la_med_mo": 9.0
+      "life_la_med_mo": 21.23076923076923
     },
     {
       "case": "field18",
       "r": 0.06,
-      "p_lfp_cheaper": 0.578,
+      "p_lfp_cheaper": 0.75775,
       "lcos_lfp_med": 49.779640809897515,
-      "lcos_la_med": 52.38432932111761,
+      "lcos_la_med": 60.89694929617953,
       "life_lfp_med_y": 2.923076923076923,
-      "life_la_med_mo": 12.461538461538463
+      "life_la_med_mo": 13.153846153846155
     },
     {
       "case": "field18",
       "r": 0.12,
-      "p_lfp_cheaper": 0.546,
+      "p_lfp_cheaper": 0.7375,
       "lcos_lfp_med": 52.66030777514152,
-      "lcos_la_med": 53.90559591642614,
+      "lcos_la_med": 62.53922917073447,
       "life_lfp_med_y": 2.923076923076923,
-      "life_la_med_mo": 12.461538461538463
+      "life_la_med_mo": 13.153846153846155
     },
     {
       "case": "field18",
       "r": 0.25,
-      "p_lfp_cheaper": 0.4675,
+      "p_lfp_cheaper": 0.66925,
       "lcos_lfp_med": 58.81730374754187,
-      "lcos_la_med": 56.80954156400096,
+      "lcos_la_med": 65.91729873209252,
       "life_lfp_med_y": 2.923076923076923,
-      "life_la_med_mo": 12.461538461538463
+      "life_la_med_mo": 13.153846153846155
     },
     {
       "case": "field18",
       "r": 0.4,
-      "p_lfp_cheaper": 0.37175,
+      "p_lfp_cheaper": 0.5925,
       "lcos_lfp_med": 66.04920331073845,
-      "lcos_la_med": 59.84360011778226,
+      "lcos_la_med": 69.59227144144833,
       "life_lfp_med_y": 2.923076923076923,
-      "life_la_med_mo": 12.461538461538463
+      "life_la_med_mo": 13.153846153846155
     },
     {
       "case": "field18",
       "r": 0.6,
-      "p_lfp_cheaper": 0.27625,
+      "p_lfp_cheaper": 0.489,
       "lcos_lfp_med": 75.36665820775852,
-      "lcos_la_med": 63.56243342030638,
+      "lcos_la_med": 74.1402116188472,
       "life_lfp_med_y": 2.923076923076923,
-      "life_la_med_mo": 12.461538461538463
+      "life_la_med_mo": 13.153846153846155
     },
     {
       "case": "field18",
       "r": "U(0.06,0.60)",
-      "p_lfp_cheaper": 0.41875,
+      "p_lfp_cheaper": 0.623,
       "lcos_lfp_med": 62.240334644126776,
-      "lcos_la_med": 58.7099805526929,
+      "lcos_la_med": 67.90327477861575,
       "life_lfp_med_y": 2.923076923076923,
-      "life_la_med_mo": 12.461538461538463
+      "life_la_med_mo": 13.153846153846155
     },
     {
       "case": "field24",
       "r": 0.06,
-      "p_lfp_cheaper": 0.412,
+      "p_lfp_cheaper": 0.59175,
       "lcos_lfp_med": 49.779640809897515,
-      "lcos_la_med": 46.12704081754156,
+      "lcos_la_med": 52.95661313720569,
       "life_lfp_med_y": 2.923076923076923,
-      "life_la_med_mo": 15.461538461538463
+      "life_la_med_mo": 15.923076923076923
     },
     {
       "case": "field24",
       "r": 0.12,
-      "p_lfp_cheaper": 0.38675,
+      "p_lfp_cheaper": 0.56425,
       "lcos_lfp_med": 52.66030777514152,
-      "lcos_la_med": 47.59060784335505,
+      "lcos_la_med": 54.64101928783978,
       "life_lfp_med_y": 2.923076923076923,
-      "life_la_med_mo": 15.461538461538463
+      "life_la_med_mo": 15.923076923076923
     },
     {
       "case": "field24",
       "r": 0.25,
-      "p_lfp_cheaper": 0.32325,
+      "p_lfp_cheaper": 0.50325,
       "lcos_lfp_med": 58.81730374754187,
-      "lcos_la_med": 50.55131736176536,
+      "lcos_la_med": 58.077515970616375,
       "life_lfp_med_y": 2.923076923076923,
-      "life_la_med_mo": 15.461538461538463
+      "life_la_med_mo": 15.923076923076923
     },
     {
       "case": "field24",
       "r": 0.4,
-      "p_lfp_cheaper": 0.2565,
+      "p_lfp_cheaper": 0.433,
       "lcos_lfp_med": 66.04920331073845,
-      "lcos_la_med": 53.709015512546614,
+      "lcos_la_med": 61.75144716137248,
       "life_lfp_med_y": 2.923076923076923,
-      "life_la_med_mo": 15.461538461538463
+      "life_la_med_mo": 15.923076923076923
     },
     {
       "case": "field24",
       "r": 0.6,
-      "p_lfp_cheaper": 0.19275,
+      "p_lfp_cheaper": 0.3445,
       "lcos_lfp_med": 75.36665820775852,
-      "lcos_la_med": 57.39188306387449,
+      "lcos_la_med": 66.42156604612168,
       "life_lfp_med_y": 2.923076923076923,
-      "life_la_med_mo": 15.461538461538463
+      "life_la_med_mo": 15.923076923076923
     },
     {
       "case": "field24",
       "r": "U(0.06,0.60)",
-      "p_lfp_cheaper": 0.2935,
+      "p_lfp_cheaper": 0.4655,
       "lcos_lfp_med": 62.240334644126776,
-      "lcos_la_med": 52.49394830109787,
+      "lcos_la_med": 60.361919637775365,
       "life_lfp_med_y": 2.923076923076923,
-      "life_la_med_mo": 15.461538461538463
+      "life_la_med_mo": 15.923076923076923
     }
   ],
   "temperature_mc": [
@@ -168,181 +168,181 @@
       "case": "model",
       "dT_pack": 0.0,
       "Ea_y": "fitted",
-      "p_lfp_cheaper": 0.86675,
+      "p_lfp_cheaper": 0.62,
       "lcos_lfp_med": 43.042832601087476,
-      "lcos_la_med": 67.3500653208874,
+      "lcos_la_med": 47.08328264015847,
       "life_lfp_med_y": 4.230769230769231,
-      "life_la_med_mo": 9.0
+      "life_la_med_mo": 21.23076923076923
     },
     {
       "case": "model",
       "dT_pack": 0.0,
       "Ea_y": "Wang 31.7 kJ/mol",
-      "p_lfp_cheaper": 0.8205,
+      "p_lfp_cheaper": 0.5435,
       "lcos_lfp_med": 46.30553716251744,
-      "lcos_la_med": 67.3500653208874,
+      "lcos_la_med": 47.08328264015847,
       "life_lfp_med_y": 3.5961538461538463,
-      "life_la_med_mo": 9.0
+      "life_la_med_mo": 21.23076923076923
     },
     {
       "case": "model",
       "dT_pack": 5.0,
       "Ea_y": "fitted",
-      "p_lfp_cheaper": 0.85025,
+      "p_lfp_cheaper": 0.571,
       "lcos_lfp_med": 49.12607200329568,
-      "lcos_la_med": 77.66595230547895,
+      "lcos_la_med": 51.27351657645573,
       "life_lfp_med_y": 3.3076923076923075,
-      "life_la_med_mo": 7.615384615384615
+      "life_la_med_mo": 18.461538461538463
     },
     {
       "case": "model",
       "dT_pack": 5.0,
       "Ea_y": "Wang 31.7 kJ/mol",
-      "p_lfp_cheaper": 0.7645,
+      "p_lfp_cheaper": 0.4605,
       "lcos_lfp_med": 56.185898850482474,
-      "lcos_la_med": 77.66595230547895,
+      "lcos_la_med": 51.27351657645573,
       "life_lfp_med_y": 2.5961538461538463,
-      "life_la_med_mo": 7.615384615384615
+      "life_la_med_mo": 18.461538461538463
     },
     {
       "case": "model",
       "dT_pack": 10.0,
       "Ea_y": "fitted",
-      "p_lfp_cheaper": 0.82425,
+      "p_lfp_cheaper": 0.5275,
       "lcos_lfp_med": 57.407088078927885,
-      "lcos_la_med": 91.62117285863746,
+      "lcos_la_med": 56.81849782875567,
       "life_lfp_med_y": 2.5384615384615383,
-      "life_la_med_mo": 6.230769230769232
+      "life_la_med_mo": 15.923076923076923
     },
     {
       "case": "model",
       "dT_pack": 10.0,
       "Ea_y": "Wang 31.7 kJ/mol",
-      "p_lfp_cheaper": 0.709,
+      "p_lfp_cheaper": 0.3785,
       "lcos_lfp_med": 69.74864845160361,
-      "lcos_la_med": 91.62117285863746,
+      "lcos_la_med": 56.81849782875567,
       "life_lfp_med_y": 1.8461538461538463,
-      "life_la_med_mo": 6.230769230769232
+      "life_la_med_mo": 15.923076923076923
     },
     {
       "case": "field18",
       "dT_pack": 0.0,
       "Ea_y": "fitted",
-      "p_lfp_cheaper": 0.5445,
+      "p_lfp_cheaper": 0.7365,
       "lcos_lfp_med": 52.695931676729444,
-      "lcos_la_med": 53.89506669245346,
+      "lcos_la_med": 62.441644877522926,
       "life_lfp_med_y": 2.923076923076923,
-      "life_la_med_mo": 12.461538461538463
+      "life_la_med_mo": 13.153846153846155
     },
     {
       "case": "field18",
       "dT_pack": 0.0,
       "Ea_y": "Wang 31.7 kJ/mol",
-      "p_lfp_cheaper": 0.42275,
+      "p_lfp_cheaper": 0.623,
       "lcos_lfp_med": 57.50620111636215,
-      "lcos_la_med": 53.89506669245346,
+      "lcos_la_med": 62.441644877522926,
       "life_lfp_med_y": 2.5576923076923075,
-      "life_la_med_mo": 12.461538461538463
+      "life_la_med_mo": 13.153846153846155
     },
     {
       "case": "field18",
       "dT_pack": 5.0,
       "Ea_y": "fitted",
-      "p_lfp_cheaper": 0.474,
+      "p_lfp_cheaper": 0.6635,
       "lcos_lfp_med": 61.730835931243206,
-      "lcos_la_med": 59.888415637753226,
+      "lcos_la_med": 69.71373851186036,
       "life_lfp_med_y": 2.326923076923077,
-      "life_la_med_mo": 10.384615384615385
-    },
-    {
-      "case": "field18",
-      "dT_pack": 5.0,
-      "Ea_y": "Wang 31.7 kJ/mol",
-      "p_lfp_cheaper": 0.295,
-      "lcos_lfp_med": 71.74232043560099,
-      "lcos_la_med": 59.888415637753226,
-      "life_lfp_med_y": 1.7884615384615385,
-      "life_la_med_mo": 10.384615384615385
-    },
-    {
-      "case": "field18",
-      "dT_pack": 10.0,
-      "Ea_y": "fitted",
-      "p_lfp_cheaper": 0.401,
-      "lcos_lfp_med": 73.92179309021634,
-      "lcos_la_med": 67.19721284579026,
-      "life_lfp_med_y": 1.7307692307692308,
-      "life_la_med_mo": 8.769230769230768
-    },
-    {
-      "case": "field18",
-      "dT_pack": 10.0,
-      "Ea_y": "Wang 31.7 kJ/mol",
-      "p_lfp_cheaper": 0.2035,
-      "lcos_lfp_med": 91.05330315777428,
-      "lcos_la_med": 67.19721284579026,
-      "life_lfp_med_y": 1.3653846153846154,
-      "life_la_med_mo": 8.769230769230768
-    },
-    {
-      "case": "field24",
-      "dT_pack": 0.0,
-      "Ea_y": "fitted",
-      "p_lfp_cheaper": 0.38575,
-      "lcos_lfp_med": 52.695931676729444,
-      "lcos_la_med": 47.53459202710012,
-      "life_lfp_med_y": 2.923076923076923,
-      "life_la_med_mo": 15.461538461538463
-    },
-    {
-      "case": "field24",
-      "dT_pack": 0.0,
-      "Ea_y": "Wang 31.7 kJ/mol",
-      "p_lfp_cheaper": 0.28725,
-      "lcos_lfp_med": 57.50620111636215,
-      "lcos_la_med": 47.53459202710012,
-      "life_lfp_med_y": 2.5576923076923075,
-      "life_la_med_mo": 15.461538461538463
-    },
-    {
-      "case": "field24",
-      "dT_pack": 5.0,
-      "Ea_y": "fitted",
-      "p_lfp_cheaper": 0.32825,
-      "lcos_lfp_med": 61.730835931243206,
-      "lcos_la_med": 52.42887021055492,
-      "life_lfp_med_y": 2.326923076923077,
-      "life_la_med_mo": 13.384615384615385
-    },
-    {
-      "case": "field24",
-      "dT_pack": 5.0,
-      "Ea_y": "Wang 31.7 kJ/mol",
-      "p_lfp_cheaper": 0.20075,
-      "lcos_lfp_med": 71.74232043560099,
-      "lcos_la_med": 52.42887021055492,
-      "life_lfp_med_y": 1.7884615384615385,
-      "life_la_med_mo": 13.384615384615385
-    },
-    {
-      "case": "field24",
-      "dT_pack": 10.0,
-      "Ea_y": "fitted",
-      "p_lfp_cheaper": 0.2755,
-      "lcos_lfp_med": 73.92179309021634,
-      "lcos_la_med": 58.32404237791506,
-      "life_lfp_med_y": 1.7307692307692308,
       "life_la_med_mo": 10.846153846153847
     },
     {
+      "case": "field18",
+      "dT_pack": 5.0,
+      "Ea_y": "Wang 31.7 kJ/mol",
+      "p_lfp_cheaper": 0.4745,
+      "lcos_lfp_med": 71.74232043560099,
+      "lcos_la_med": 69.71373851186036,
+      "life_lfp_med_y": 1.7884615384615385,
+      "life_la_med_mo": 10.846153846153847
+    },
+    {
+      "case": "field18",
+      "dT_pack": 10.0,
+      "Ea_y": "fitted",
+      "p_lfp_cheaper": 0.585,
+      "lcos_lfp_med": 73.92179309021634,
+      "lcos_la_med": 78.50293636068588,
+      "life_lfp_med_y": 1.7307692307692308,
+      "life_la_med_mo": 9.230769230769232
+    },
+    {
+      "case": "field18",
+      "dT_pack": 10.0,
+      "Ea_y": "Wang 31.7 kJ/mol",
+      "p_lfp_cheaper": 0.34275,
+      "lcos_lfp_med": 91.05330315777428,
+      "lcos_la_med": 78.50293636068588,
+      "life_lfp_med_y": 1.3653846153846154,
+      "life_la_med_mo": 9.230769230769232
+    },
+    {
+      "case": "field24",
+      "dT_pack": 0.0,
+      "Ea_y": "fitted",
+      "p_lfp_cheaper": 0.55975,
+      "lcos_lfp_med": 52.695931676729444,
+      "lcos_la_med": 54.69226341284684,
+      "life_lfp_med_y": 2.923076923076923,
+      "life_la_med_mo": 15.923076923076923
+    },
+    {
+      "case": "field24",
+      "dT_pack": 0.0,
+      "Ea_y": "Wang 31.7 kJ/mol",
+      "p_lfp_cheaper": 0.45275,
+      "lcos_lfp_med": 57.50620111636215,
+      "lcos_la_med": 54.69226341284684,
+      "life_lfp_med_y": 2.5576923076923075,
+      "life_la_med_mo": 15.923076923076923
+    },
+    {
+      "case": "field24",
+      "dT_pack": 5.0,
+      "Ea_y": "fitted",
+      "p_lfp_cheaper": 0.4975,
+      "lcos_lfp_med": 61.730835931243206,
+      "lcos_la_med": 60.72384241821122,
+      "life_lfp_med_y": 2.326923076923077,
+      "life_la_med_mo": 13.615384615384615
+    },
+    {
+      "case": "field24",
+      "dT_pack": 5.0,
+      "Ea_y": "Wang 31.7 kJ/mol",
+      "p_lfp_cheaper": 0.32375,
+      "lcos_lfp_med": 71.74232043560099,
+      "lcos_la_med": 60.72384241821122,
+      "life_lfp_med_y": 1.7884615384615385,
+      "life_la_med_mo": 13.615384615384615
+    },
+    {
+      "case": "field24",
+      "dT_pack": 10.0,
+      "Ea_y": "fitted",
+      "p_lfp_cheaper": 0.42,
+      "lcos_lfp_med": 73.92179309021634,
+      "lcos_la_med": 67.9018725721171,
+      "life_lfp_med_y": 1.7307692307692308,
+      "life_la_med_mo": 11.307692307692307
+    },
+    {
       "case": "field24",
       "dT_pack": 10.0,
       "Ea_y": "Wang 31.7 kJ/mol",
-      "p_lfp_cheaper": 0.13025,
+      "p_lfp_cheaper": 0.231,
       "lcos_lfp_med": 91.05330315777428,
-      "lcos_la_med": 58.32404237791506,
+      "lcos_la_med": 67.9018725721171,
       "life_lfp_med_y": 1.3653846153846154,
-      "life_la_med_mo": 10.846153846153847
+      "life_la_med_mo": 11.307692307692307
     }
   ],
   "temperature_det": [
@@ -354,8 +354,9 @@
       "life_sch": 12.23076923076923,
       "gain_sched": 0.1843575418994412,
       "lcos_lfp_sch": 27.83801532846524,
-      "lcos_la_56": 71.29899695648261,
-      "life_la_56_mo": 10.384615384615385
+      "lcos_gain_sched": 0.014453339551735445,
+      "lcos_la": 61.254308873035164,
+      "life_la_mo": 14.76923076923077
     },
     {
       "mult": 1.0,
@@ -365,8 +366,9 @@
       "life_sch": 10.442307692307692,
       "gain_sched": 0.1753246753246751,
       "lcos_lfp_sch": 28.214961664849554,
-      "lcos_la_56": 71.29899695648261,
-      "life_la_56_mo": 10.384615384615385
+      "lcos_gain_sched": 0.07311740292475077,
+      "lcos_la": 61.254308873035164,
+      "life_la_mo": 14.76923076923077
     },
     {
       "mult": 1.0,
@@ -376,8 +378,9 @@
       "life_sch": 9.557692307692308,
       "gain_sched": 0.2092457420924574,
       "lcos_lfp_sch": 29.516372491544594,
-      "lcos_la_56": 91.27343619471677,
-      "life_la_56_mo": 7.615384615384615
+      "lcos_gain_sched": 0.07466356794926321,
+      "lcos_la": 66.91513932571023,
+      "life_la_mo": 12.923076923076923
     },
     {
       "mult": 1.0,
@@ -387,8 +390,9 @@
       "life_sch": 7.461538461538462,
       "gain_sched": 0.1686746987951806,
       "lcos_lfp_sch": 32.503910703535915,
-      "lcos_la_56": 91.27343619471677,
-      "life_la_56_mo": 7.615384615384615
+      "lcos_gain_sched": 0.04875089412751932,
+      "lcos_la": 66.91513932571023,
+      "life_la_mo": 12.923076923076923
     },
     {
       "mult": 1.0,
@@ -398,8 +402,9 @@
       "life_sch": 7.4423076923076925,
       "gain_sched": 0.22082018927444813,
       "lcos_lfp_sch": 32.62941129657649,
-      "lcos_la_56": 120.40517824000061,
-      "life_la_56_mo": 5.769230769230769
+      "lcos_gain_sched": 0.05945192775215269,
+      "lcos_la": 73.58876202942537,
+      "life_la_mo": 11.076923076923077
     },
     {
       "mult": 1.0,
@@ -409,8 +414,9 @@
       "life_sch": 5.403846153846154,
       "gain_sched": 0.18565400843881874,
       "lcos_lfp_sch": 35.86858564997722,
-      "lcos_la_56": 120.40517824000061,
-      "life_la_56_mo": 5.769230769230769
+      "lcos_gain_sched": 0.0910671166852719,
+      "lcos_la": 73.58876202942537,
+      "life_la_mo": 11.076923076923077
     },
     {
       "mult": 1.76,
@@ -420,8 +426,9 @@
       "life_sch": 4.384615384615385,
       "gain_sched": 0.2127659574468086,
       "lcos_lfp_sch": 40.43094489307098,
-      "lcos_la_56": 71.29899695648261,
-      "life_la_56_mo": 10.384615384615385
+      "lcos_gain_sched": 0.0762669257932238,
+      "lcos_la": 61.254308873035164,
+      "life_la_mo": 14.76923076923077
     },
     {
       "mult": 1.76,
@@ -431,8 +438,9 @@
       "life_sch": 3.769230769230769,
       "gain_sched": 0.15294117647058814,
       "lcos_lfp_sch": 42.981746131240946,
-      "lcos_la_56": 71.29899695648261,
-      "life_la_56_mo": 10.384615384615385
+      "lcos_gain_sched": 0.08842192168249918,
+      "lcos_la": 61.254308873035164,
+      "life_la_mo": 14.76923076923077
     },
     {
       "mult": 1.76,
@@ -442,8 +450,9 @@
       "life_sch": 3.3846153846153846,
       "gain_sched": 0.23943661971830976,
       "lcos_lfp_sch": 45.06249149253329,
-      "lcos_la_56": 91.27343619471677,
-      "life_la_56_mo": 7.615384615384615
+      "lcos_gain_sched": 0.1258024376626794,
+      "lcos_la": 66.91513932571023,
+      "life_la_mo": 12.923076923076923
     },
     {
       "mult": 1.76,
@@ -453,8 +462,9 @@
       "life_sch": 2.6923076923076925,
       "gain_sched": 0.15702479338842967,
       "lcos_lfp_sch": 51.91675475872392,
-      "lcos_la_56": 91.27343619471677,
-      "life_la_56_mo": 7.615384615384615
+      "lcos_gain_sched": 0.11029837827234801,
+      "lcos_la": 66.91513932571023,
+      "life_la_mo": 12.923076923076923
     },
     {
       "mult": 1.76,
@@ -464,8 +474,9 @@
       "life_sch": 2.5576923076923075,
       "gain_sched": 0.2201834862385319,
       "lcos_lfp_sch": 53.309168639209865,
-      "lcos_la_56": 120.40517824000061,
-      "life_la_56_mo": 5.769230769230769
+      "lcos_gain_sched": 0.13284837464119192,
+      "lcos_la": 73.58876202942537,
+      "life_la_mo": 11.076923076923077
     },
     {
       "mult": 1.76,
@@ -475,8 +486,9 @@
       "life_sch": 1.9038461538461537,
       "gain_sched": 0.17857142857142838,
       "lcos_lfp_sch": 65.05696397561911,
-      "lcos_la_56": 120.40517824000061,
-      "life_la_56_mo": 5.769230769230769
+      "lcos_gain_sched": 0.11860580279632171,
+      "lcos_la": 73.58876202942537,
+      "life_la_mo": 11.076923076923077
     }
   ],
   "dod_bootstrap": [
@@ -506,32 +518,33 @@
   "reoptimised": [
     {
       "case": "model",
-      "p_fixed": 0.86675,
-      "p_lfp_reoptimised": 0.87725,
+      "p_fixed": 0.62,
+      "p_lfp_reoptimised": 0.6375,
       "share_lfp_cap90": 1.0,
       "lcos_lfp_best_med": 42.25008903393463,
-      "lcos_la_fixed_med": 67.3500653208874,
-      "p_both_reoptimised": 0.65375,
-      "lcos_la_best_med": 47.93350745158398,
+      "lcos_la_fixed_med": 47.08328264015847,
+      "p_both_reoptimised": 0.627,
+      "lcos_la_best_med": 46.48653626811458,
       "la_size_share": {
         "4.8": 0.0,
-        "5.6": 0.65725,
-        "6.4": 0.073,
-        "7.2": 0.0505,
-        "8.0": 0.0515,
-        "9.6": 0.05625,
-        "12.0": 0.1115
+        "5.4": 0.63575,
+        "6.0": 0.084,
+        "6.6": 0.048,
+        "7.2": 0.0405,
+        "8.4": 0.0405,
+        "9.6": 0.056,
+        "12.0": 0.09525
       },
-      "p_both_reopt_nominal_cells": 0.982,
-      "p_both_reopt_mult_ge_1p76": 0.44216324486730096
+      "p_both_reopt_nominal_cells": 0.97825,
+      "p_both_reopt_mult_ge_1p76": 0.40811216825237856
     },
     {
       "case": "field18",
-      "p_fixed": 0.5445,
-      "p_lfp_reoptimised": 0.57125,
+      "p_fixed": 0.7365,
+      "p_lfp_reoptimised": 0.758,
       "share_lfp_cap90": 1.0,
       "lcos_lfp_best_med": 51.58547756989378,
-      "lcos_la_fixed_med": 53.89506669245346,
+      "lcos_la_fixed_med": 62.441644877522926,
       "p_both_reoptimised": NaN,
       "lcos_la_best_med": NaN,
       "la_size_share": NaN,
@@ -540,11 +553,11 @@
     },
     {
       "case": "field24",
-      "p_fixed": 0.38575,
-      "p_lfp_reoptimised": 0.4125,
+      "p_fixed": 0.55975,
+      "p_lfp_reoptimised": 0.5935,
       "share_lfp_cap90": 1.0,
       "lcos_lfp_best_med": 51.58547756989378,
-      "lcos_la_fixed_med": 47.53459202710012,
+      "lcos_la_fixed_med": 54.69226341284684,
       "p_both_reoptimised": NaN,
       "lcos_la_best_med": NaN,
       "la_size_share": NaN,
@@ -556,92 +569,83 @@
     {
       "case": "model",
       "lead_acid": "derated (base)",
-      "p_lfp_cheaper": 0.86675,
+      "p_lfp_cheaper": 0.62,
       "lcos_lfp_med": 43.042832601087476,
-      "lcos_la_med": 67.3500653208874,
+      "lcos_la_med": 47.08328264015847,
       "life_lfp_med_y": 4.230769230769231,
-      "life_la_med_mo": 9.0
+      "life_la_med_mo": 21.23076923076923
+    },
+    {
+      "case": "model",
+      "lead_acid": "reserve 0.90 only",
+      "p_lfp_cheaper": 0.5715,
+      "lcos_lfp_med": 43.042832601087476,
+      "lcos_la_med": 44.882114306593834,
+      "life_lfp_med_y": 4.230769230769231,
+      "life_la_med_mo": 23.307692307692307
     },
     {
       "case": "model",
       "lead_acid": "no derating",
-      "p_lfp_cheaper": 0.5285,
+      "p_lfp_cheaper": 0.516,
       "lcos_lfp_med": 43.042832601087476,
-      "lcos_la_med": 43.04624121576618,
+      "lcos_la_med": 42.373396116355366,
       "life_lfp_med_y": 4.230769230769231,
-      "life_la_med_mo": 19.615384615384613
-    },
-    {
-      "case": "field18",
-      "lead_acid": "derated (base)",
-      "p_lfp_cheaper": 0.5445,
-      "lcos_lfp_med": 52.695931676729444,
-      "lcos_la_med": 53.89506669245346,
-      "life_lfp_med_y": 2.923076923076923,
-      "life_la_med_mo": 12.461538461538463
-    },
-    {
-      "case": "field18",
-      "lead_acid": "no derating",
-      "p_lfp_cheaper": 0.0675,
-      "lcos_lfp_med": 52.695931676729444,
-      "lcos_la_med": 35.847321011255616,
-      "life_lfp_med_y": 2.923076923076923,
-      "life_la_med_mo": 26.53846153846154
-    },
-    {
-      "case": "field24",
-      "lead_acid": "derated (base)",
-      "p_lfp_cheaper": 0.38575,
-      "lcos_lfp_med": 52.695931676729444,
-      "lcos_la_med": 47.53459202710012,
-      "life_lfp_med_y": 2.923076923076923,
-      "life_la_med_mo": 15.461538461538463
-    },
-    {
-      "case": "field24",
-      "lead_acid": "no derating",
-      "p_lfp_cheaper": 0.0395,
-      "lcos_lfp_med": 52.695931676729444,
-      "lcos_la_med": 32.771152398444684,
-      "life_lfp_med_y": 2.923076923076923,
-      "life_la_med_mo": 32.07692307692307
+      "life_la_med_mo": 26.30769230769231
     },
     {
       "case": "deterministic",
       "lead_acid": "derated (base), 4.8 kWh",
       "p_lfp_cheaper": NaN,
       "lcos_lfp_med": NaN,
-      "lcos_la_med": 108.5189351792586,
+      "lcos_la_med": 89.73165213130547,
       "life_lfp_med_y": NaN,
-      "life_la_med_mo": 5.538461538461538
+      "life_la_med_mo": 6.6923076923076925
     },
     {
       "case": "deterministic",
-      "lead_acid": "derated (base), 5.6 kWh",
+      "lead_acid": "derated (base), 6.0 kWh",
       "p_lfp_cheaper": NaN,
       "lcos_lfp_med": NaN,
-      "lcos_la_med": 71.29899695648261,
+      "lcos_la_med": 61.254308873035164,
       "life_lfp_med_y": NaN,
-      "life_la_med_mo": 10.384615384615385
+      "life_la_med_mo": 14.76923076923077
+    },
+    {
+      "case": "deterministic",
+      "lead_acid": "reserve 0.90 only, 4.8 kWh",
+      "p_lfp_cheaper": NaN,
+      "lcos_lfp_med": NaN,
+      "lcos_la_med": 60.78253496002323,
+      "life_lfp_med_y": NaN,
+      "life_la_med_mo": 11.538461538461538
+    },
+    {
+      "case": "deterministic",
+      "lead_acid": "reserve 0.90 only, 6.0 kWh",
+      "p_lfp_cheaper": NaN,
+      "lcos_lfp_med": NaN,
+      "lcos_la_med": 58.15361859146296,
+      "life_lfp_med_y": NaN,
+      "life_la_med_mo": 15.923076923076923
     },
     {
       "case": "deterministic",
       "lead_acid": "no derating, 4.8 kWh",
       "p_lfp_cheaper": NaN,
       "lcos_lfp_med": NaN,
-      "lcos_la_med": 62.294038383068674,
+      "lcos_la_med": 53.350339481324404,
       "life_lfp_med_y": NaN,
-      "life_la_med_mo": 10.846153846153847
+      "life_la_med_mo": 14.307692307692307
     },
     {
       "case": "deterministic",
-      "lead_acid": "no derating, 5.6 kWh",
+      "lead_acid": "no derating, 6.0 kWh",
       "p_lfp_cheaper": NaN,
       "lcos_lfp_med": NaN,
-      "lcos_la_med": 62.60676058531435,
+      "lcos_la_med": 54.291038677352724,
       "life_lfp_med_y": NaN,
-      "life_la_med_mo": 13.384615384615385
+      "life_la_med_mo": 17.76923076923077
     }
   ]
 }

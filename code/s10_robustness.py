@@ -15,7 +15,7 @@ import os, sys
 import numpy as np, pandas as pd
 from scipy.stats import norm
 from common import save_json, load_json, RES, SEED
-from lifesim import sim_lfp, sim_la, BASE
+from lifesim import sim_lfp, sim_la, BASE, E_LA_STD, n100_for_life
 
 sys.stdout.reconfigure(encoding="utf-8")
 pd.set_option("display.width", 220)
@@ -34,12 +34,20 @@ U = norm.cdf(rng.standard_normal((N, len(names))))
 idx = rng.integers(0, len(boot), N)
 X = lo + (hi - lo) * U
 col = lambda k: U[:, names.index(k)]
-imp = [r for r in ev["implied_N100"] if r["E_kWh"] == 4.8 and r["temp_accel"].startswith("T2")][0]
-months_tab = np.array([8, 12, 18, 24]); n100_tab = np.array([imp[f"N100_{m}mo"] for m in months_tab], float)
-T2_LO, T2_HI = ev["T2_range"]; e_lo, e_hi = mit["eta_Wh_range"]
-LA_MIT = dict(T2_la=T2_LO + (T2_HI - T2_LO) * col("T2_la"), eta_la=e_lo + (e_hi - e_lo) * col("eta_la"))
-FIELD18 = dict(LA_MIT, N100=np.interp(8 + 10 * col("N100"), months_tab, n100_tab), cell_mult=1.76 + 0.74 * col("cell_mult"))
-FIELD24 = dict(LA_MIT, N100=np.interp(8 + 16 * col("N100"), months_tab, n100_tab), cell_mult=1.76 + 0.74 * col("cell_mult"))
+e_lo, e_hi = mit["eta_Wh_range"]
+LA_MIT = dict(eta_la=e_lo + (e_hi - e_lo) * col("eta_la"))
+_d = {k: X[:, i] for i, k in enumerate(names)}
+_Ed = _d["wh_km"] * _d["km_day"] / 1000
+
+
+def _anchor(m_lo, m_hi, dT_extra=0.0):
+    """N100 per sample reproducing a set life drawn from the reported range (five-battery set scaled to demand)."""
+    tgt = (m_lo + (m_hi - m_lo) * col("N100")) / 12
+    return n100_for_life(tgt, E_LA_STD * _Ed / BASE["E_day"], E_day=_Ed, dT_amb=_d["dT_amb"] + dT_extra, T2_la=_d["T2_la"], k_la=_d["k_la"])
+
+
+FIELD18 = dict(LA_MIT, N100=_anchor(8, 18), cell_mult=1.76 + 0.74 * col("cell_mult"))
+FIELD24 = dict(LA_MIT, N100=_anchor(8, 24), cell_mult=1.76 + 0.74 * col("cell_mult"))
 
 
 def inputs(over):
@@ -48,7 +56,7 @@ def inputs(over):
     return d
 
 
-def run(over, E_lfp=5.12, dod=0.9, E_la=4.8, pcyc=None):
+def run(over, E_lfp=5.12, dod=0.9, E_la=E_LA_STD, pcyc=None):
     d = inputs(over)
     E_day = d["wh_km"] * d["km_day"] / 1000; s = E_day / BASE["E_day"]
     cm = dict(E_day=E_day, km_day=d["km_day"], dT_amb=d["dT_amb"], tariff=d["tariff"], r=d["r"])
@@ -93,10 +101,11 @@ for mult in (1.0, 1.76):
             py = P_CYC0.copy(); py[1] = ea
             u = sim_lfp(5.12, 0.9, 0, p_cyc=py, f_cal=mult, f_cyc=mult, dT_amb=dT)
             s = sim_lfp(5.12, 0.9, 1, p_cyc=py, f_cal=mult, f_cyc=mult, dT_amb=dT)
-            la = sim_la(5.6, dT_amb=dT)
+            la = sim_la(E_LA_STD, dT_amb=dT)
             det.append(dict(mult=mult, dT_pack=dT, Ea_y=ea_lab, life_unc=float(u["first_life"][0]), life_sch=float(s["first_life"][0]),
                             gain_sched=float(s["first_life"][0] / u["first_life"][0] - 1), lcos_lfp_sch=float(s["lcos"][0]),
-                            lcos_la_56=float(la["lcos"][0]), life_la_56_mo=float(12 * la["first_life"][0])))
+                            lcos_gain_sched=float(1 - s["lcos"][0] / u["lcos"][0]),
+                            lcos_la=float(la["lcos"][0]), life_la_mo=float(12 * la["first_life"][0])))
 det = pd.DataFrame(det); print(det.round(3).to_string(index=False)); out["temperature_det"] = det.to_dict("records")
 
 # ---------------------------------------------------------------- (c) DoD optimum per bootstrap parameter set
@@ -126,7 +135,7 @@ dodopt = pd.DataFrame(dodopt); print(dodopt.round(4).to_string(index=False)); ou
 # ---------------------------------------------------------------- (d) design re-optimised per Monte Carlo sample
 reopt = []
 lfp_designs = [(c, f) for c in (0.7, 0.8, 0.9) for f in (0.95, 1.0, 1.1, 1.25, 1.5)]
-la_sizes = (4.8, 5.6, 6.4, 7.2, 8.0, 9.6, 12.0)
+la_sizes = (4.8, 5.4, 6.0, 6.6, 7.2, 8.4, 9.6, 12.0)
 # In the model-only case lead-acid life follows from the cycle-life model, so the lead-acid set size can be optimised
 # too. In the field-anchored cases the set life is the life reported for the sets actually in use, so resizing the
 # lead-acid set would be inconsistent with the anchor: only the LFP design is re-optimised there.
@@ -157,10 +166,12 @@ reopt = pd.DataFrame(reopt); print(reopt.to_string(index=False)); out["reoptimis
 # ---------------------------------------------------------------- (e) lead-acid derating symmetry
 sym = []
 for cname, over in CASES.items():
-    for lab, o2 in (("derated (base)", {}), ("no derating", dict(u_la=1.0, eta_dis_la=1.0))):
+    if cname != "model":
+        continue   # field-anchored lead-acid lives already include whatever derating the real sets have
+    for lab, o2 in (("derated (base)", {}), ("reserve 0.90 only", dict(eta_dis_la=1.0)), ("no derating", dict(u_la=1.0, eta_dis_la=1.0))):
         sym.append(dict(case=cname, lead_acid=lab, **summ(*run(dict(over, **o2)))))
-for lab, kw in (("derated (base)", {}), ("no derating", dict(u_la=1.0, eta_dis_la=1.0))):
-    for E in (4.8, 5.6):
+for lab, kw in (("derated (base)", {}), ("reserve 0.90 only", dict(eta_dis_la=1.0)), ("no derating", dict(u_la=1.0, eta_dis_la=1.0))):
+    for E in (4.8, E_LA_STD):
         o = sim_la(E, **kw)
         sym.append(dict(case="deterministic", lead_acid=f"{lab}, {E} kWh", lcos_la_med=float(o["lcos"][0]), life_la_med_mo=float(12 * o["first_life"][0])))
 sym = pd.DataFrame(sym); print(sym.round(3).to_string(index=False)); out["leadacid_symmetry"] = sym.to_dict("records")

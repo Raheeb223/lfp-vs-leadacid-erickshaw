@@ -16,7 +16,7 @@ from lifesim import sim_lfp, sim_la, BASE
 V_SYS, V_LO, V_HI = 48.0, 44.0, 52.0
 I_OFF = 0.85            # A: at or below this the motor is off (threshold used in the log itself)
 HOURS = 8.0
-E_LFP_STD, E_LA_STD = 5.12, 4.8
+from lifesim import E_LFP_STD, E_LA_STD
 
 # ---------------- load Normal Operation columns (cols 0-3); IEMS columns (5-8) are ignored
 path = os.path.join(RAW, "own_rickshaw", "test_run_data.csv")

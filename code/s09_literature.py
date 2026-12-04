@@ -127,8 +127,9 @@ DEG = [
  dict(key="bharathamani2025", who="Bharathamani et al.", year=2025, doi="10.1016/j.fub.2025.100097", chem="LFP (6~Ah cylindrical)", app="E-rickshaw",
       model="Experimental, bi-linear decay", cal="N", cyc="Y", T="N", dodsoc="DoD",
       data="E-rickshaw-like cycling protocol", valid="--", vclass="NONE",
-      find="750--800~Ah turnover independent of DoD; bi-linear capacity decay (SEI, then active-material isolation)",
-      lim="No life model or cost analysis; one cell format", basis="A"),
+      find="750--800~Ah turnover independent of DoD (about 125--135 equivalent full cycles of the 6~Ah cell); bi-linear capacity decay "
+           "(SEI, then active-material isolation); the abstract does not state the end-of-test capacity or criterion",
+      lim="No life model or cost analysis; one cell format; full text not accessible to the authors", basis="A"),
  dict(key="schiffer2007", who="Schiffer et al.", year=2007, doi="10.1016/j.jpowsour.2006.11.092", chem="Lead-acid", app="Renewable systems",
       model="Weighted Ah-throughput model with corrosion and active-mass terms", cal="Y", cyc="Y", T="Y", dodsoc="SOC",
       data="Field and laboratory data", valid="Comparison with field data", vclass="EXP-HO",
@@ -250,8 +251,8 @@ EXCLUDED = [  # DOI verified on Crossref but abstract not retrievable -> no find
  ("Torregrosa et al. 2024", "10.1016/j.est.2023.110388 (abstract truncated)")]
 
 # ---------------------------------------------------------------------------------------------------------------- outputs
-deg = pd.DataFrame(DEG + [THIS_DEG]); deg.insert(0, "table", "T1 degradation")
-app = pd.DataFrame(APP + [THIS_APP]); app.insert(0, "table", "T2 application")
+deg = pd.DataFrame(DEG); deg.insert(0, "table", "T1 degradation")
+app = pd.DataFrame([{k: v for k, v in r.items() if k != "beyond"} for r in APP]); app.insert(0, "table", "T2 application")
 db = pd.concat([deg, app], ignore_index=True)
 db.to_csv(os.path.join(RES, "literature_db.csv"), index=False, encoding="utf-8")
 
@@ -273,14 +274,14 @@ with open(os.path.join(REV, "literature_database.md"), "w", encoding="utf-8") as
     cols = ["who", "year", "chem", "app", "model", "cal", "cyc", "T", "dodsoc", "data", "valid", "vclass", "find", "lim", "basis", "doi"]
     f.write("| " + " | ".join(["Reference", "Year", "Chemistry", "Application", "Mechanism / model", "Cal.", "Cyc.", "Temp.", "DoD/SOC",
                                "Data", "Validation", "Class", "Major findings", "Limitations", "Basis", "DOI"]) + " |\n" + "|---" * len(cols) + "|\n")
-    for r in DEG + [THIS_DEG]:
+    for r in DEG:
         f.write("| " + " | ".join(md(r[c]) if c != "doi" or not r[c] else f"[{r[c]}](https://doi.org/{r[c]})" for c in cols) + " |\n")
     f.write("\n## Table 2: e-rickshaw, three-wheeler and techno-economic studies\n\n")
-    cols = ["who", "year", "country", "chem", "life", "sizing", "charging", "degecon", "unc", "platform", "find", "lim", "beyond", "basis", "doi"]
+    cols = ["who", "year", "country", "chem", "life", "sizing", "charging", "degecon", "unc", "platform", "find", "lim", "basis", "doi"]
     f.write("| " + " | ".join(["Reference", "Year", "Country / application", "Chemistry", "Lifetime modelling", "Sizing / optimisation",
                                "Charging strategy", "Degradation-aware economics", "Uncertainty", "Platform / method", "Main findings",
-                               "Limitations", "Present work goes beyond by", "Basis", "DOI"]) + " |\n" + "|---" * len(cols) + "|\n")
-    for r in APP + [THIS_APP]:
+                               "Limitations", "Basis", "DOI"]) + " |\n" + "|---" * len(cols) + "|\n")
+    for r in APP:
         f.write("| " + " | ".join(md(r[c]) if c != "doi" or not r[c] else f"[{r[c]}](https://doi.org/{r[c]})" for c in cols) + " |\n")
     f.write("\n## Verified but not used for findings (abstract not retrievable)\n\n" + "".join(f"- {a}: https://doi.org/{d.split(' ')[0]}{d[len(d.split(' ')[0]):]}\n" for a, d in EXCLUDED))
 
@@ -298,58 +299,86 @@ sel1 = ["wang2011", "schmalstieg2014", "schimpe2018", "naumann2018", "naumann202
         "wieczorek2023", "mayavan2026"]
 rows = [r for r in DEG if r["key"] in sel1]
 rows.sort(key=lambda r: (r["chem"].startswith("Lead"), r["year"]))
+# plain-language columns of the condensed main-text table: battery and use, ageing effects modelled, how checked, finding
+PLAIN = {
+    "wang2011": ("LFP, EV", "Cycling, temp., DoD", "Fitting data only", "Loss is a power law of charge throughput, faster when hot; DoD matters little next to temperature and current"),
+    "schmalstieg2014": ("NMC, EV", "All five", "Unseen data", "Storage and cycling losses modelled separately and joined through a ``virtual time'' when conditions change"),
+    "schimpe2018": ("LFP, grid storage", "All five", "Unseen data", "End-of-test error below 1\\% of capacity; largest relative error below 21\\%"),
+    "naumann2018": ("LFP, grid storage", "Storage, temp., SOC", "Fitting data only", "Our re-analysis: loss grows with time$^{0.48}$ (about $\\sqrt{t}$); activation energy 28~kJ~mol$^{-1}$; more loss at high SOC"),
+    "wikner2018": ("NMC/LMO, EV", "Storage, cycling, SOC", "Fitting data only", "Charging only to 50\\% SOC extended life by 44--130\\%; parking at 15\\% SOC strongly cut storage ageing"),
+    "naumann2020": ("LFP, grid storage", "Cycling, temp., DoD", "Fitting data only", "Our re-analysis: per full cycle, DoD of 40--100\\% has no measurable effect; sudden fade (``knee'') after about 7000 cycles at 2C"),
+    "simolka2020": ("LFP, commercial cells", "Cycling, temp., DoD", "Not reported", "At 55~$^\\circ$C, smaller DoD gave more fade (50\\% DoD worst); loss of lithium and of active material"),
+    "gasper2021": ("LFP, general", "Storage, temp., SOC", "Cross-validation", "Machine-found models beat expert-chosen ones; statistical validation is rarely done"),
+    "sadil2022": ("LiFeYPO$_4$, car drive cycle", "Storage, cycling, temp., DoD", "Fitting data only", "At 25~$^\\circ$C, throughput and storage time, not current waveform, set the fade; error 0.10--0.93\\%"),
+    "najera2023": ("LFP and NMC, general", "All five", "Other models only", "Within 3\\% of manufacturer data; within 5\\% of an NMC laboratory test"),
+    "bharathamani2025": ("LFP (6~Ah), e-rickshaw", "Cycling, DoD", "Not reported", "750--800~Ah turnover (about 125--135 equivalent full cycles) whatever the DoD; fade in two straight-line stages; end criterion not stated in the abstract"),
+    "ezennaya2026": ("LFP, grid balancing", "Storage, cycling, SOC, DoD", "Other models only", "At 25~$^\\circ$C, cycling dominates for storage of $\\le$3~h, calendar ageing for $\\ge$6~h"),
+    "schiffer2007": ("Lead-acid, renewables", "Storage, cycling, temp., SOC", "Unseen data", "Ageing depends on charging history, time at low SOC and acid layering, not just cycles"),
+    "wieczorek2023": ("Lead-acid gel, off-grid solar", "Cycling, SOC", "Not reported", "Incomplete recharging strongly speeds up ageing; proposes an LFP--lead-acid hybrid"),
+    "mayavan2026": ("Lead-acid, e-rickshaw", "Cycling", "Not reported", "Running time peaked near 162~min (cycles 110--150), then collapsed after cycle 164 (137 to 6~min)"),
+}
 with open(os.path.join(PAPER, "tab_lit_deg.tex"), "w", encoding="utf-8") as f:
-    f.write("\\begin{table}[!htbp]\n\\centering\n\\caption{Degradation and life-modelling studies most relevant to this work (condensed; the full "
-            "13-column version with mechanisms, data sets and limitations is Table~S1 of the Supplementary Material). Cal./Cyc./$T$: "
-            "calendar ageing, cycle ageing and temperature included ($\\bullet$). Validation class: EXP-OWN = compared with the tests used "
-            "for fitting; EXP-HO = compared with measurements not used for fitting; CV = cross-validation; NUM = compared with other models "
-            "or manufacturer data only; -- = none reported. Basis: A = abstract, D = our re-analysis of the public data, K = canonical result.}\n"
-            "\\label{tab:lit_deg}\n\\scriptsize\n\\setlength{\\tabcolsep}{3pt}\n"
-            "\\renewcommand{\\arraystretch}{0.92}\n\\begin{tabular}{L{2.3cm}L{1.5cm}L{1.5cm}cccL{0.75cm}L{1.25cm}L{5.0cm}c}\n\\toprule\n"
-            "Study & Chemistry & Application & Cal. & Cyc. & $T$ & DoD/ SOC & Validation & Main finding & Basis \\\\\n\\midrule\n")
-    for r in rows + [THIS_DEG]:
-        if r is THIS_DEG:
-            f.write("\\midrule\n")
-        vc = r["vclass"] if r["vclass"] != "NONE" else "--"
-        brk = lambda s: s.replace("/", "/\\allowbreak ")
-        f.write(f"{cite(r)} & {brk(r['chem'])} & {brk(r['app'])} & {YES[r['cal']]} & {YES[r['cyc']]} & {YES[r['T']]} & {YES.get(r['dodsoc'], r['dodsoc'])} & "
-                f"{vc} & {r['find']} & {r['basis']} \\\\\n")
+    f.write("\\begin{table}[!p]\n\\centering\n\\caption{Battery ageing studies most relevant to this work, in brief (full version: Table~S1 of the "
+            "Supplementary Material). \\emph{Ageing effects}: storage (calendar) ageing, cycling, temperature (temp.), state of charge (SOC), "
+            "depth of discharge (DoD). \\emph{How checked}, weakest to strongest: not reported; other models only; fitting data only (same tests "
+            "used for fitting); unseen data or cross-validation. ``Our re-analysis'' = our own analysis of the published data; other findings "
+            "are from the abstract (full text for Wang, Schmalstieg, Schiffer). EV = electric vehicle.}\n\\label{tab:lit_deg}\n\\footnotesize\n"
+            "\\setlength{\\tabcolsep}{3pt}\\renewcommand{\\arraystretch}{0.9}\n\\begin{tabular}{L{2.5cm}L{2.2cm}L{2.3cm}L{1.9cm}L{6.8cm}}\n\\toprule\n"
+            "Study & Battery, use & Ageing effects modelled & How checked & Main finding \\\\\n\\midrule\n"
+            "\\multicolumn{5}{l}{\\textit{Lithium-ion cells (mostly LFP)}} \\\\\n")
+    lead_started = False
+    for r in rows:
+        if r["chem"].startswith("Lead") and not lead_started:
+            f.write("\\midrule\n\\multicolumn{5}{l}{\\textit{Lead-acid batteries}} \\\\\n"); lead_started = True
+        b, e, h, fi = PLAIN[r["key"]]
+        f.write(f"{cite(r)} & {b} & {e} & {h} & {fi} \\\\\n")
     f.write("\\bottomrule\n\\end{tabular}\n\\end{table}\n")
 
 sel2 = ["rana2013", "lairenlakpam2017", "dhundhara2018", "hasan2020", "podder2021", "jin2024", "das2026", "agravatt2026", "hossain2026", "kheirkhah2026"]
 rows = [r for r in APP if r["key"] in sel2]
 with open(os.path.join(PAPER, "tab_lit_app.tex"), "w", encoding="utf-8") as f:
     f.write("\\begin{table}[!htbp]\n\\centering\n\\caption{E-rickshaw, three-wheeler and degradation-aware techno-economic studies (condensed; "
-            "full version with limitations in Table~S2 of the Supplementary Material). The last column states what the present work adds "
-            "relative to each study; it does not imply that the earlier study intended to address it.}\n\\label{tab:lit_app}\n\\scriptsize\n"
-            "\\setlength{\\tabcolsep}{3pt}\n\\begin{tabular}{L{2.2cm}L{2.0cm}L{1.5cm}L{1.8cm}L{1.5cm}L{3.4cm}L{2.3cm}}\n\\toprule\n"
-            "Study & Setting & Chemistry & Battery life & Charging & Main finding & Present work adds \\\\\n\\midrule\n")
-    for r in rows + [THIS_APP]:
-        if r is THIS_APP:
-            f.write("\\midrule\n")
-        f.write(f"{cite(r)} & {r['country']} & {r['chem']} & {r['life']} & {r['charging']} & {r['find']} & {r['beyond']} \\\\\n")
+            "full version with limitations in Table~S2 of the Supplementary Material). Findings are taken from the published abstracts.}\n"
+            "\\label{tab:lit_app}\n\\scriptsize\n"
+            "\\setlength{\\tabcolsep}{3pt}\n\\begin{tabular}{L{2.4cm}L{2.4cm}L{1.7cm}L{2.0cm}L{1.6cm}L{5.0cm}}\n\\toprule\n"
+            "Study & Setting & Chemistry & Battery life & Charging & Main finding \\\\\n\\midrule\n")
+    for r in rows:
+        f.write(f"{cite(r)} & {r['country']} & {r['chem']} & {r['life']} & {r['charging']} & {r['find']} \\\\\n")
     f.write("\\bottomrule\n\\end{tabular}\n\\end{table}\n")
 
-# full supplementary tables -------------------------------------------------------------------------------------------
+# full supplementary tables: each split into (a) classification and (b) findings, so that no table needs 14 columns -----
 with open(os.path.join(PAPER, "supplementary_tables.tex"), "w", encoding="utf-8") as f:
-    f.write("\\begin{landscape}\n\\scriptsize\n\\setlength{\\tabcolsep}{2pt}\n\\renewcommand{\\arraystretch}{1.15}\n")
-    f.write("\\begin{longtable}{L{1.9cm}L{0.6cm}L{1.9cm}L{1.8cm}L{2.3cm}ccccL{2.0cm}L{2.2cm}L{3.3cm}L{2.4cm}c}\n"
-            "\\caption{Degradation and modelling studies (full). Basis: A = abstract, D = re-analysis of public data, K = canonical result. "
-            "Validation class in brackets: EXP-OWN, EXP-HO, CV, NUM (see main text, Section~2).}\\\\\n\\toprule\n"
-            "Reference & Year & Chemistry & Application & Mechanism / model & Cal. & Cyc. & $T$ & DoD/SOC & Data & Validation & Major findings & Limitations & Basis \\\\\n"
+    f.write("\\footnotesize\n\\setlength{\\tabcolsep}{3pt}\n\\renewcommand{\\arraystretch}{1.15}\n")
+    f.write("\\begin{longtable}{L{2.6cm}L{2.0cm}L{2.0cm}L{2.8cm}ccccL{3.3cm}}\n"
+            "\\caption{Degradation and modelling studies (a): what was modelled and how it was checked. Cal./Cyc./$T$: calendar ageing, cycle "
+            "ageing and temperature included ($\\bullet$). Validation class in brackets: EXP-OWN = tests used for fitting; EXP-HO = measurements "
+            "not used for fitting; CV = cross-validation; NUM = other models or manufacturer data only; NONE = not reported.}\\\\\n\\toprule\n"
+            "Reference (year) & Chemistry & Application & Mechanism / model & Cal. & Cyc. & $T$ & DoD/SOC & Validation \\\\\n"
             "\\midrule\n\\endhead\n")
-    for r in DEG + [THIS_DEG]:
-        f.write(f"{cite(r)} & {r['year']} & {brk(r['chem'])} & {brk(r['app'])} & {r['model']} & {YES[r['cal']]} & {YES[r['cyc']]} & {YES[r['T']]} & "
-                f"{YES.get(r['dodsoc'], r['dodsoc'])} & {r['data']} & {r['valid']} [{r['vclass']}] & {r['find']} & {r['lim']} & {r['basis']} \\\\\n")
+    for r in DEG:
+        f.write(f"{cite(r)} ({r['year']}) & {brk(r['chem'])} & {brk(r['app'])} & {r['model']} & {YES[r['cal']]} & {YES[r['cyc']]} & {YES[r['T']]} & "
+                f"{YES.get(r['dodsoc'], r['dodsoc'])} & {r['valid']} [{r['vclass']}] \\\\\n")
     f.write("\\bottomrule\n\\end{longtable}\n\n")
-    f.write("\\begin{longtable}{L{1.9cm}L{0.6cm}L{2.0cm}L{1.4cm}L{1.6cm}L{1.3cm}L{1.4cm}L{1.3cm}L{1.4cm}L{1.6cm}L{3.0cm}L{1.9cm}L{1.9cm}c}\n"
-            "\\caption{E-rickshaw, three-wheeler and techno-economic studies (full).}\\\\\n\\toprule\n"
-            "Reference & Year & Country / application & Chemistry & Lifetime modelling & Sizing / optim. & Charging strategy & Degr.-aware economics & "
-            "Uncertainty & Platform / method & Main findings & Limitations & Present work beyond it & Basis \\\\\n\\midrule\n\\endhead\n")
-    for r in APP + [THIS_APP]:
-        f.write(f"{cite(r)} & {r['year']} & {brk(r['country'])} & {brk(r['chem'])} & {r['life']} & {r['sizing']} & {r['charging']} & {r['degecon']} & "
-                f"{r['unc']} & {r['platform']} & {r['find']} & {r['lim']} & {r['beyond']} & {r['basis']} \\\\\n")
-    f.write("\\bottomrule\n\\end{longtable}\n\\end{landscape}\n\n\\normalsize\n\\noindent\\textbf{DOI verified but no finding used (abstract not retrievable):} "
+    f.write("\\begin{longtable}{L{3.0cm}L{3.2cm}L{5.5cm}L{4.0cm}c}\n"
+            "\\caption{Degradation and modelling studies (b): data, findings and limitations. Basis: A = published abstract, D = our re-analysis "
+            "of the public data, K = canonical result of a widely cited paper. A study's limitations are stated relative to its own aims.}\\\\\n"
+            "\\toprule\nReference & Data & Major findings & Limitations & Basis \\\\\n\\midrule\n\\endhead\n")
+    for r in DEG:
+        f.write(f"{cite(r)} & {r['data']} & {r['find']} & {r['lim']} & {r['basis']} \\\\\n")
+    f.write("\\bottomrule\n\\end{longtable}\n\n")
+    f.write("\\begin{longtable}{L{3.0cm}L{2.8cm}L{2.0cm}L{2.4cm}L{1.9cm}L{2.0cm}L{2.2cm}}\n"
+            "\\caption{E-rickshaw, three-wheeler and techno-economic studies (a): scope and method.}\\\\\n\\toprule\n"
+            "Reference (year) & Country / application & Chemistry & Lifetime modelling & Sizing / optimisation & Charging strategy & Uncertainty \\\\\n"
+            "\\midrule\n\\endhead\n")
+    for r in APP:
+        f.write(f"{cite(r)} ({r['year']}) & {brk(r['country'])} & {brk(r['chem'])} & {r['life']} & {r['sizing']} & {r['charging']} & {r['unc']} \\\\\n")
+    f.write("\\bottomrule\n\\end{longtable}\n\n")
+    f.write("\\begin{longtable}{L{3.0cm}L{2.6cm}L{2.2cm}L{5.1cm}L{2.6cm}c}\n"
+            "\\caption{E-rickshaw, three-wheeler and techno-economic studies (b): findings and limitations (basis as in Table~S2).}\\\\\n"
+            "\\toprule\nReference & Platform / method & Degradation-aware economics & Main findings & Limitations & Basis \\\\\n\\midrule\n\\endhead\n")
+    for r in APP:
+        f.write(f"{cite(r)} & {r['platform']} & {r['degecon']} & {r['find']} & {r['lim']} & {r['basis']} \\\\\n")
+    f.write("\\bottomrule\n\\end{longtable}\n\n\\normalsize\n\\noindent\\textbf{DOI verified but no finding used (abstract not retrievable):} "
             + "; ".join(f"{a} (\\url{{https://doi.org/{d.split(' ')[0]}}})" for a, d in EXCLUDED) + ".\n")
 
 # ---------------------------------------------------------------------------------------------------------------- coverage chart
@@ -385,11 +414,10 @@ def feats(r, t):
     return [lfp, la, cal, cyc, T, ds, val, veh, sa, ch, cost, sz, unc]
 
 
-this = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
 rows1 = [(md(f"{r['who']} ({r['year']})"), feats(r, 1)) for r in DEG]
 rows2 = [(md(f"{r['who']} ({r['year']})"), feats(r, 2)) for r in APP]
-labels = [a for a, _ in rows1] + [a for a, _ in rows2] + ["This study"]
-M = np.array([b for _, b in rows1] + [b for _, b in rows2] + [this], float)
+labels = [a for a, _ in rows1] + [a for a, _ in rows2]
+M = np.array([b for _, b in rows1] + [b for _, b in rows2], float)
 pd.DataFrame(M, index=labels, columns=[f.replace("\n", " ") for f in FEAT]).to_csv(os.path.join(RES, "literature_coverage.csv"))
 
 fig, ax = plt.subplots(figsize=(7.2, 9.4))
@@ -401,14 +429,12 @@ ax.set_yticks(range(len(labels))); ax.set_yticklabels(labels, fontsize=6.3)
 ax.set_xticks(np.arange(-.5, len(FEAT)), minor=True); ax.set_yticks(np.arange(-.5, len(labels)), minor=True)
 ax.grid(which="minor", color="white", lw=0.8); ax.grid(which="major", visible=False); ax.tick_params(which="minor", length=0)
 n1 = len(rows1)
-for y in (n1 - 0.5, len(labels) - 1.5):
-    ax.axhline(y, color="k", lw=0.9)
-ax.text(len(FEAT) - 0.4, n1 / 2, "Degradation and\nmodelling (Table 1)", rotation=270, va="center", ha="left", fontsize=6.5)
-ax.text(len(FEAT) - 0.4, n1 + len(rows2) / 2, "Application and\neconomics (Table 2)", rotation=270, va="center", ha="left", fontsize=6.5)
-ax.get_yticklabels()[-1].set_fontweight("bold")
+ax.axhline(n1 - 0.5, color="k", lw=0.9)
+ax.text(len(FEAT) - 0.4, n1 / 2, "Degradation and\nmodelling (Tables S1-S2)", rotation=270, va="center", ha="left", fontsize=6.5)
+ax.text(len(FEAT) - 0.4, n1 + len(rows2) / 2, "Application and\neconomics (Tables S3-S4)", rotation=270, va="center", ha="left", fontsize=6.5)
 from matplotlib.patches import Patch
-ax.legend(handles=[Patch(color=cmap(1.0), label="addressed"), Patch(color=cmap(0.5), label="partly (or generic Li-ion)"),
-                   Patch(color=cmap(0.0), label="not addressed (per abstract)")], loc="upper center", bbox_to_anchor=(0.45, -0.13),
+ax.legend(handles=[Patch(color=cmap(1.0), label="stated in abstract"), Patch(color=cmap(0.5), label="partly (or generic Li-ion)"),
+                   Patch(color=cmap(0.0), label="not mentioned in abstract")], loc="upper center", bbox_to_anchor=(0.45, -0.13),
           ncol=3, frameon=False, fontsize=6.5)
 fig.tight_layout(); savefig(fig, "fig12_literature_coverage")
-print(f"Table 1: {len(DEG)} studies + this; Table 2: {len(APP)} studies + this; excluded {len(EXCLUDED)}")
+print(f"Tables S1-S2: {len(DEG)} studies; Tables S3-S4: {len(APP)} studies; excluded {len(EXCLUDED)}")

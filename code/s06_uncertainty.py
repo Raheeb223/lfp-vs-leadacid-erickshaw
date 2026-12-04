@@ -4,17 +4,19 @@ import numpy as np, pandas as pd
 from SALib.sample import sobol as sobol_sample
 from SALib.analyze import sobol as sobol_analyze
 from common import save_json, load_json, savefig, plt, C, SEED, RES
-from lifesim import sim_lfp, sim_la, BASE
+from lifesim import sim_lfp, sim_la, BASE, E_LFP_STD, E_LA_STD
 
 rng = np.random.default_rng(SEED)
 boot = np.load(os.path.join(RES, "fade_bootstrap.npy"))
 m_field = load_json("scenarios.json")["m_field"]
-E_LFP_STD, E_LA_STD, E_DAY0 = 5.12, 4.8, BASE["E_day"]
+E_DAY0 = BASE["E_day"]
+_mit = load_json("mit_sla_validation.json")
+T2_RANGE = (round(_mit["T2_implied_range"][0]), round(_mit["T2_implied_range"][1]))   # 12-34 K measured (MIT)
 
 RANGES = dict(  # name: (low, high)  -- uniform unless noted
     price_lfp=(16000, 32000), price_la=(8000, 15000), tariff=(9.6, 14.0), r=(0.06, 0.18),
     wh_km=(30, 50), km_day=(80, 130), dT_amb=(-1.0, 2.0), cell_mult=(1.0, 2.5),
-    N100=(210, 1020), k_la=(0.8, 1.3), T2_la=(8, 30), eta_la=(0.70, 0.85), scrap_la=(0.0, 0.25), charger_lfp=(0, 12000),
+    N100=(210, 1020), k_la=(0.8, 1.3), T2_la=T2_RANGE, eta_la=(0.70, 0.85), scrap_la=(0.0, 0.25), charger_lfp=(0, 12000),
 )
 LABELS = dict(price_lfp="LFP price", price_la="Lead-acid price", tariff="Electricity tariff", r="Discount rate",
               wh_km="Specific energy (Wh/km)", km_day="Daily distance", dT_amb="Ambient temperature offset",
@@ -23,7 +25,7 @@ LABELS = dict(price_lfp="LFP price", price_la="Lead-acid price", tariff="Electri
               scrap_la="Lead-acid scrap credit", charger_lfp="LFP charger cost")
 
 
-def run(X, p_cal=None, p_cyc=None, mult_cal=None, mult_cyc=None):
+def run(X, p_cal=None, p_cyc=None, mult_cal=None, mult_cyc=None, two_stage=False):
     d = {k: X[:, i] for i, k in enumerate(RANGES)}
     E_day = d["wh_km"] * d["km_day"] / 1000
     scale = E_day / E_DAY0                     # packs sized to the demand so that DoD is unchanged
@@ -34,6 +36,10 @@ def run(X, p_cal=None, p_cyc=None, mult_cal=None, mult_cyc=None):
                     price_lfp=d["price_lfp"], charger_lfp=d["charger_lfp"], **common)
     lfp_u = sim_lfp(E_LFP_STD * scale, 0.9, 0, p_cal=p_cal, p_cyc=p_cyc, f_cal=mc, f_cyc=my,
                     price_lfp=d["price_lfp"], charger_lfp=d["charger_lfp"], **common)
+    if two_stage:
+        lfp_2 = sim_lfp(E_LFP_STD * scale, 0.9, 2, p_cal=p_cal, p_cyc=p_cyc, f_cal=mc, f_cyc=my,
+                        price_lfp=d["price_lfp"], charger_lfp=d["charger_lfp"], **common)
+        return lfp_s, lfp_u, lfp_2
     la = sim_la(E_LA_STD * scale, price_la=d["price_la"], N100=d["N100"], k_la=d["k_la"], T2_la=d["T2_la"],
                 eta_la=d["eta_la"], scrap_la=d["scrap_la"], **common)
     return lfp_s, lfp_u, la
@@ -47,6 +53,7 @@ idx = rng.integers(0, len(boot), N)
 lfp_s, lfp_u, la = run(X, p_cal=boot[idx, :5], p_cyc=boot[idx, 5:])
 # nominal-cell MC (cell_mult = 1) to isolate parameter uncertainty in the fitted fade model
 lfp_s1, lfp_u1, _ = run(X, p_cal=boot[idx, :5], p_cyc=boot[idx, 5:], mult_cal=np.ones(N), mult_cyc=np.ones(N))
+_, _, lfp_2 = run(X, p_cal=boot[idx, :5], p_cyc=boot[idx, 5:], two_stage=True)
 
 
 def summ(a):
@@ -64,6 +71,11 @@ mc = dict(
     p_lfp_cheaper=float(np.mean(lfp_s["lcos"] < la["lcos"])),
     p_sched_better=float(np.mean(lfp_s["lcos"] <= lfp_u["lcos"])),
     life_gain_sched=summ(lfp_s["first_life"] / lfp_u["first_life"] - 1),
+    lcos_gain_sched=summ(1 - lfp_s["lcos"] / lfp_u["lcos"]),
+    life_gain_two_stage=summ(lfp_2["first_life"] / lfp_u["first_life"] - 1),
+    lcos_gain_two_stage=summ(1 - lfp_2["lcos"] / lfp_u["lcos"]),
+    life_gain_sched_nominal=summ(lfp_s1["first_life"] / lfp_u1["first_life"] - 1),
+    lcos_gain_sched_nominal=summ(1 - lfp_s1["lcos"] / np.where(np.isfinite(lfp_u1["lcos"]), lfp_u1["lcos"], np.nan)),
     frac_life_capped15=float(np.mean(lfp_s1["first_life"] >= 15)),
     N=N,
 )

@@ -17,7 +17,7 @@ STEPS = ["s00_flow_diagram.py", "s01_audit_gmp.py", "s02_fit_fade.py", "s02d_ben
          "s03_ecm.py", "check_r0.py", "PYBAMM:s03b_pybamm_sei.py",
          "s04_duty_cycle.py", "MATLAB:s04b_simulink_pack", "s04c_simulink_figure.py",
          "s05_scenarios_opt.py", "s04d_measured_cycle.py", "check_soc_shape.py", "s06_uncertainty.py", "check_mc_corner.py",
-         "s06b_correlation.py", "s05c_leadacid_mit.py", "s06c_leadacid_evidence.py", "s10_robustness.py", "s08_breakeven_charging.py", "s09_literature.py", "s07_summary.py", "audit_numbers.py"]
+         "s06b_correlation.py", "s05c_leadacid_mit.py", "s06c_leadacid_evidence.py", "s10_robustness.py", "s11_breakeven_life_sobol.py", "s08_breakeven_charging.py", "s09_literature.py", "s07_summary.py", "audit_numbers.py"]
 for s in STEPS:
     t = time.time()
     print(f"=== {s}", flush=True)

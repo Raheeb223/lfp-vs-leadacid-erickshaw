@@ -6,10 +6,10 @@
       "rho_pq": 0.0,
       "rho_la": 0.0,
       "spearman_price_mult": -0.015852167303260455,
-      "p_lfp_cheaper": 0.86675,
+      "p_lfp_cheaper": 0.62,
       "lcos_lfp_median": 43.042832601087476,
       "lcos_lfp_p975": 72.97019534161967,
-      "lcos_la_median": 67.3500653208874,
+      "lcos_la_median": 47.08328264015847,
       "life_lfp_median": 4.230769230769231
     },
     {
@@ -17,10 +17,10 @@
       "rho_pq": -0.5,
       "rho_la": 0.0,
       "spearman_price_mult": -0.49837845752365356,
-      "p_lfp_cheaper": 0.898,
+      "p_lfp_cheaper": 0.62725,
       "lcos_lfp_median": 42.950926953924494,
       "lcos_lfp_p975": 65.93814004842096,
-      "lcos_la_median": 67.3500653208874,
+      "lcos_la_median": 47.08328264015847,
       "life_lfp_median": 4.1923076923076925
     },
     {
@@ -28,10 +28,10 @@
       "rho_pq": -0.8,
       "rho_la": 0.0,
       "spearman_price_mult": -0.7949895395618461,
-      "p_lfp_cheaper": 0.921,
+      "p_lfp_cheaper": 0.6305,
       "lcos_lfp_median": 43.08016158973214,
       "lcos_lfp_p975": 58.87302100116378,
-      "lcos_la_median": 67.3500653208874,
+      "lcos_la_median": 47.08328264015847,
       "life_lfp_median": 4.230769230769231
     },
     {
@@ -39,10 +39,10 @@
       "rho_pq": 0.0,
       "rho_la": 0.5,
       "spearman_price_mult": -0.015852167303260455,
-      "p_lfp_cheaper": 0.8935,
+      "p_lfp_cheaper": 0.6295,
       "lcos_lfp_median": 43.042832601087476,
       "lcos_lfp_p975": 72.97019534161967,
-      "lcos_la_median": 68.09137843818183,
+      "lcos_la_median": 47.1726862263461,
       "life_lfp_median": 4.230769230769231
     },
     {
@@ -50,10 +50,10 @@
       "rho_pq": -0.8,
       "rho_la": 0.5,
       "spearman_price_mult": -0.7949895395618461,
-      "p_lfp_cheaper": 0.95075,
+      "p_lfp_cheaper": 0.664,
       "lcos_lfp_median": 43.08016158973214,
       "lcos_lfp_p975": 58.87302100116378,
-      "lcos_la_median": 68.09137843818183,
+      "lcos_la_median": 47.1726862263461,
       "life_lfp_median": 4.230769230769231
     }
   ]

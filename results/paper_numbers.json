@@ -20,10 +20,10 @@
     "ecmFUii": "7.6",
     "lfpLifeU": "10.3",
     "lfpLifeS": "12.2",
-    "laLife": "0.46",
-    "laLifeMonths": "5.5",
+    "laLife": "1.23",
+    "laLifeMonths": "14.8",
     "mField": "1.76",
-    "pCheaper": "0.88",
+    "pCheaper": "0.62",
     "extRatioLo": "1.48",
     "extRatioHi": "1.71",
     "extMult": "1.61",
@@ -45,39 +45,49 @@
     "measEdayLo": "3.70",
     "measEdayHi": "4.38",
     "measLifeLFP": "10.4",
-    "measLCOSratio": "0.26",
+    "measLCOSratio": "0.46",
     "measSchedGain": "19",
     "slkRMSEdrive": "0.016",
     "slkRMSEall": "65",
     "slkSOCmax": "0.64",
-    "corIndep": "0.867",
-    "corBoth": "0.951",
-    "bePriceNom": "94127",
-    "bePriceField": "49901",
-    "bePricePoor": "29971",
-    "beMinLife400": "1.63",
+    "corIndep": "0.620",
+    "corBoth": "0.664",
+    "bePriceNom": "76835",
+    "bePriceField": "40734",
+    "bePricePoor": "24465",
+    "beMinLife400": "2.08",
     "chgStationSched": "25.2",
     "chgMargin": "2.20"
   },
   "scenarios": [
     {
-      "scenario": "S1 Lead-acid, current practice",
+      "scenario": "S1 Lead-acid, five-battery set (reported practice)",
+      "chem": "LA",
+      "E_nom": 6.0,
+      "first_life_y": 1.2307692307692308,
+      "n_repl_10y": 8,
+      "lcos": 61.254308873035164,
+      "cost_per_km": 2.0850024366398507,
+      "note": ""
+    },
+    {
+      "scenario": "S1-4 Lead-acid, four-battery set",
       "chem": "LA",
       "E_nom": 4.8,
-      "first_life_y": 0.46153846153846156,
-      "n_repl_10y": 22,
-      "lcos": 108.5189351792586,
-      "cost_per_km": 3.693817601293995,
+      "first_life_y": 0.5576923076923077,
+      "n_repl_10y": 17,
+      "lcos": 89.73165213130547,
+      "cost_per_km": 3.0543273898540515,
       "note": ""
     },
     {
       "scenario": "S1b Lead-acid, cost-optimal size",
       "chem": "LA",
-      "E_nom": 5.6,
-      "first_life_y": 0.8653846153846154,
-      "n_repl_10y": 11,
-      "lcos": 71.29899695648261,
-      "cost_per_km": 2.42690816563412,
+      "E_nom": 5.4,
+      "first_life_y": 1.1153846153846154,
+      "n_repl_10y": 9,
+      "lcos": 60.47704589347771,
+      "cost_per_km": 2.0585456006049143,
       "note": ""
     },
     {
@@ -101,14 +111,24 @@
       "note": ""
     },
     {
-      "scenario": "S3 LFP, optimised size + DoD cap + scheduled charging",
+      "scenario": "S2'' LFP, two-stage charging",
+      "chem": "LFP",
+      "E_nom": 5.12,
+      "first_life_y": 11.73076923076923,
+      "n_repl_10y": 0,
+      "lcos": 27.912357539977357,
+      "cost_per_km": 0.9500937085723062,
+      "note": ""
+    },
+    {
+      "scenario": "S3 LFP, optimised (size, DoD limit, SOC bound, strategy)",
       "chem": "LFP",
       "E_nom": 5.0,
       "first_life_y": 12.25,
       "n_repl_10y": 0,
       "lcos": 27.50049888325769,
       "cost_per_km": 0.9360746735262714,
-      "note": "DoD cap 0.90"
+      "note": "DoD limit 0.90; SOC max 1.00; scheduled"
     },
     {
       "scenario": "S2-f LFP, same duty, field-anchored fade",
@@ -121,6 +141,16 @@
       "note": "fade x1.76"
     },
     {
+      "scenario": "S2'-f LFP, scheduled, field-anchored fade",
+      "chem": "LFP",
+      "E_nom": 5.12,
+      "first_life_y": 4.384615384615385,
+      "n_repl_10y": 2,
+      "lcos": 40.43083998589918,
+      "cost_per_km": 1.3762035918277222,
+      "note": "fade x1.76"
+    },
+    {
       "scenario": "S3-f LFP, optimised, field-anchored fade",
       "chem": "LFP",
       "E_nom": 5.0,
@@ -128,7 +158,27 @@
       "n_repl_10y": 2,
       "lcos": 39.71103116979111,
       "cost_per_km": 1.351702407125582,
-      "note": "DoD cap 0.90; fade x1.76"
+      "note": "DoD limit 0.90; SOC max 1.00; scheduled; fade x1.76"
+    },
+    {
+      "scenario": "S2-c LFP, nominal fade + non-fade service life 43.5 months, uncontrolled",
+      "chem": "LFP",
+      "E_nom": 5.12,
+      "first_life_y": 3.6346153846153846,
+      "n_repl_10y": 2,
+      "lcos": 42.017018979448444,
+      "cost_per_km": 1.4301946844927644,
+      "note": "life cap"
+    },
+    {
+      "scenario": "S2'-c LFP, nominal fade + non-fade service life 43.5 months, scheduled",
+      "chem": "LFP",
+      "E_nom": 5.12,
+      "first_life_y": 3.6346153846153846,
+      "n_repl_10y": 2,
+      "lcos": 41.81171093139635,
+      "cost_per_km": 1.4232063143956066,
+      "note": "life cap"
     }
   ],
   "mc": {
@@ -145,10 +195,10 @@
       "mean": 50.8297548799904
     },
     "lcos_la": {
-      "median": 67.87452371663724,
-      "lo95": 41.23941588439895,
-      "hi95": 154.94988725508065,
-      "mean": 76.980074351291
+      "median": 47.29459355960032,
+      "lo95": 31.745881203740364,
+      "hi95": 95.24314826487199,
+      "mean": 52.04671826277659
     },
     "life_lfp_sched": {
       "median": 4.269230769230769,
@@ -163,10 +213,10 @@
       "mean": 4.070307692307693
     },
     "life_la": {
-      "median": 0.75,
-      "lo95": 0.3269230769230769,
-      "hi95": 1.3461538461538463,
-      "mean": 0.7891682692307693
+      "median": 1.7692307692307692,
+      "lo95": 0.6730769230769231,
+      "hi95": 3.019230769230769,
+      "mean": 1.8014278846153848
     },
     "life_lfp_sched_nominal": {
       "median": 11.5,
@@ -193,24 +243,54 @@
       "mean": 1.7953537530650423
     },
     "cpk_la": {
-      "median": 2.734887811708881,
-      "lo95": 1.4917399310129837,
-      "hi95": 6.496969274858243,
-      "mean": 3.0728630672949158
+      "median": 1.9053296027513964,
+      "lo95": 1.1246287817035578,
+      "hi95": 4.014262730356282,
+      "mean": 2.077443756167516
     },
     "ratio_la_over_lfp": {
-      "median": 1.6201184365467722,
-      "lo95": 0.7565451512184871,
-      "hi95": 4.114352802602545,
-      "mean": 1.8349087303904026
+      "median": 1.1308016805310483,
+      "lo95": 0.569145993264929,
+      "hi95": 2.573592941064447,
+      "mean": 1.2399067172062859
     },
-    "p_lfp_cheaper": 0.8795,
+    "p_lfp_cheaper": 0.62375,
     "p_sched_better": 1.0,
     "life_gain_sched": {
       "median": 0.22525629077353226,
       "lo95": 0.10661492777584414,
       "hi95": 0.4456950800915333,
       "mean": 0.2408478409749327
+    },
+    "lcos_gain_sched": {
+      "median": 0.09923186554364222,
+      "lo95": 0.03299597375275824,
+      "hi95": 0.20893839780640605,
+      "mean": 0.1050124226650482
+    },
+    "life_gain_two_stage": {
+      "median": 0.17592592592592582,
+      "lo95": 0.08049446638909652,
+      "hi95": 0.4143131868131868,
+      "mean": 0.1935835379198578
+    },
+    "lcos_gain_two_stage": {
+      "median": 0.08038669755307964,
+      "lo95": 0.02615992042507282,
+      "hi95": 0.1932207817643132,
+      "mean": 0.08806401453162735
+    },
+    "life_gain_sched_nominal": {
+      "median": 0.20699562134480776,
+      "lo95": 0.0976987680193052,
+      "hi95": 0.406018383918973,
+      "mean": 0.2201659562990088
+    },
+    "lcos_gain_sched_nominal": {
+      "median": 0.050159398186965964,
+      "lo95": 0.007290514197048031,
+      "hi95": 0.13642216065683205,
+      "mean": 0.054786629199515574
     },
     "frac_life_capped15": 0.00425,
     "N": 4000

@@ -2,16 +2,7 @@
   "implied_N100": [
     {
       "E_kWh": 4.8,
-      "temp_accel": "x2 per 10 K (base)",
-      "N100_8mo": 610,
-      "N100_12mo": 900,
-      "N100_18mo": 1340,
-      "N100_24mo": 1820,
-      "life_at_400_mo": 5.538461538461538
-    },
-    {
-      "E_kWh": 4.8,
-      "temp_accel": "T2 = 25 K (MIT median)",
+      "temp_accel": "T2 = 25 K (base, MIT median)",
       "N100_8mo": 480,
       "N100_12mo": 720,
       "N100_18mo": 1070,
@@ -19,8 +10,26 @@
       "life_at_400_mo": 6.6923076923076925
     },
     {
+      "E_kWh": 4.8,
+      "temp_accel": "T2 = 10 K (rule of thumb)",
+      "N100_8mo": 610,
+      "N100_12mo": 900,
+      "N100_18mo": 1340,
+      "N100_24mo": 1820,
+      "life_at_400_mo": 5.538461538461538
+    },
+    {
       "E_kWh": 6.0,
-      "temp_accel": "x2 per 10 K (base)",
+      "temp_accel": "T2 = 25 K (base, MIT median)",
+      "N100_8mo": 220,
+      "N100_12mo": 330,
+      "N100_18mo": 490,
+      "N100_24mo": 660,
+      "life_at_400_mo": 14.76923076923077
+    },
+    {
+      "E_kWh": 6.0,
+      "temp_accel": "T2 = 10 K (rule of thumb)",
       "N100_8mo": 280,
       "N100_12mo": 420,
       "N100_18mo": 620,
@@ -28,335 +37,690 @@
       "life_at_400_mo": 11.307692307692307
     },
     {
-      "E_kWh": 6.0,
-      "temp_accel": "T2 = 25 K (MIT median)",
-      "N100_8mo": 220,
-      "N100_12mo": 330,
-      "N100_18mo": 500,
-      "N100_24mo": 670,
-      "life_at_400_mo": 14.76923076923077
+      "E_kWh": 7.2,
+      "temp_accel": "T2 = 25 K (base, MIT median)",
+      "N100_8mo": 190,
+      "N100_12mo": 280,
+      "N100_18mo": 410,
+      "N100_24mo": 550,
+      "life_at_400_mo": 17.538461538461537
     },
     {
       "E_kWh": 7.2,
-      "temp_accel": "x2 per 10 K (base)",
+      "temp_accel": "T2 = 10 K (rule of thumb)",
       "N100_8mo": 240,
       "N100_12mo": 350,
       "N100_18mo": 520,
       "N100_24mo": 700,
       "life_at_400_mo": 14.538461538461537
-    },
-    {
-      "E_kWh": 7.2,
-      "temp_accel": "T2 = 25 K (MIT median)",
-      "N100_8mo": 190,
-      "N100_12mo": 280,
-      "N100_18mo": 410,
-      "N100_24mo": 560,
-      "life_at_400_mo": 17.538461538461537
     }
   ],
   "deterministic": [
     {
       "case": "Base model",
-      "lcos_4.8": 108.5189351792586,
-      "life_mo_4.8": 5.538461538461538,
-      "lcos_5.6": 71.29899695648261,
-      "life_mo_5.6": 10.384615384615385
+      "lcos_4.8": 89.73165213130547,
+      "life_mo_4.8": 6.6923076923076925,
+      "lcos_6.0": 61.254308873035164,
+      "life_mo_6.0": 14.76923076923077,
+      "lcos_5.4": 60.47704589347771,
+      "life_mo_5.4": 13.384615384615385
     },
     {
       "case": "Efficiency 0.876 (MIT median)",
-      "lcos_4.8": 106.75250729776542,
-      "life_mo_4.8": 5.538461538461538,
-      "lcos_5.6": 69.53256907498931,
-      "life_mo_5.6": 10.384615384615385
-    },
-    {
-      "case": "T2 = 25 K (MIT median)",
-      "lcos_4.8": 89.8246178666546,
+      "lcos_4.8": 87.96522424981224,
       "life_mo_4.8": 6.6923076923076925,
-      "lcos_5.6": 61.21404258934358,
-      "life_mo_5.6": 13.846153846153845
+      "lcos_6.0": 59.487880991541864,
+      "life_mo_6.0": 14.76923076923077,
+      "lcos_5.4": 58.710618011984415,
+      "life_mo_5.4": 13.384615384615385
     },
     {
-      "case": "N100 = 136 (best MIT battery, 25 \u00b0C)",
-      "lcos_4.8": 299.0767364623294,
-      "life_mo_4.8": 2.307692307692308,
-      "lcos_5.6": 183.66219764117324,
-      "life_mo_5.6": 3.9230769230769234
+      "case": "T2 = 10 K (rule of thumb)",
+      "lcos_4.8": 108.5189351792586,
+      "life_mo_4.8": 5.538461538461538,
+      "lcos_6.0": 71.8501342656481,
+      "life_mo_6.0": 11.307692307692307,
+      "lcos_5.4": 71.65152908729218,
+      "life_mo_5.4": 9.923076923076923
     },
     {
-      "case": "T2 MIT + eta 0.876 + N100 = 1020",
-      "lcos_4.8": 45.64286451137551,
-      "life_mo_4.8": 17.076923076923077,
-      "lcos_5.6": 34.35483456194594,
-      "life_mo_5.6": 34.15384615384615
+      "case": "N100 = 136 (best MIT battery, 25 degC)",
+      "lcos_4.8": 238.62610342722752,
+      "life_mo_4.8": 2.5384615384615383,
+      "lcos_6.0": 151.76175677475752,
+      "life_mo_6.0": 4.846153846153847,
+      "lcos_5.4": 150.08723244779134,
+      "life_mo_5.4": 4.384615384615384
     },
     {
-      "case": "T2 MIT + eta 0.876 + N100 = 1820",
-      "lcos_4.8": 32.44843223381685,
-      "life_mo_4.8": 30.23076923076923,
-      "lcos_5.6": 27.39018240181688,
-      "life_mo_5.6": 61.38461538461538
+      "case": "No rate/efficiency derating",
+      "lcos_4.8": 53.350339481324404,
+      "life_mo_4.8": 14.307692307692307,
+      "lcos_6.0": 54.291038677352724,
+      "life_mo_6.0": 17.76923076923077,
+      "lcos_5.4": 53.95649035055028,
+      "life_mo_5.4": 15.923076923076923
+    },
+    {
+      "case": "Derating 0.90 only (same 10 % reserve as LFP)",
+      "lcos_4.8": 60.78253496002323,
+      "life_mo_4.8": 11.538461538461538,
+      "lcos_6.0": 58.15361859146296,
+      "life_mo_6.0": 15.923076923076923,
+      "lcos_5.4": 57.53457334222257,
+      "life_mo_5.4": 14.538461538461537
     }
   ],
   "monte_carlo": [
     {
-      "case": "Base ranges (independent)",
-      "p_lfp_cheaper": 0.86675,
+      "case": "Model-only: base ranges",
+      "p_lfp_cheaper": 0.62,
       "lcos_lfp_median": 43.042832601087476,
-      "lcos_la_median": 67.3500653208874,
-      "life_la_median_mo": 9.0,
-      "life_lfp_median_y": 4.230769230769231
+      "lcos_la_median": 47.08328264015847,
+      "life_la_median_mo": 21.23076923076923,
+      "life_lfp_median_y": 4.230769230769231,
+      "lcos_gain_sched_median": 0.10033858210103891,
+      "life_gain_sched_median": 0.22608695652173916
     },
     {
-      "case": "T2 from MIT (12-34 K)",
-      "p_lfp_cheaper": 0.8535,
+      "case": "Model-only, MIT efficiency",
+      "p_lfp_cheaper": 0.58975,
       "lcos_lfp_median": 43.042832601087476,
-      "lcos_la_median": 64.81006272361549,
-      "life_la_median_mo": 9.692307692307693,
-      "life_lfp_median_y": 4.230769230769231
+      "lcos_la_median": 45.742825013597106,
+      "life_la_median_mo": 21.23076923076923,
+      "life_lfp_median_y": 4.230769230769231,
+      "lcos_gain_sched_median": 0.10033858210103891,
+      "life_gain_sched_median": 0.22608695652173916
     },
     {
-      "case": "T2 and efficiency from MIT",
-      "p_lfp_cheaper": 0.8405,
+      "case": "Set life 8-18 months; LFP multiplier 1.0-2.5",
+      "p_lfp_cheaper": 0.85725,
       "lcos_lfp_median": 43.042832601087476,
-      "lcos_la_median": 63.46142824838449,
-      "life_la_median_mo": 9.692307692307693,
-      "life_lfp_median_y": 4.230769230769231
+      "lcos_la_median": 62.441644877522926,
+      "life_la_median_mo": 13.153846153846155,
+      "life_lfp_median_y": 4.230769230769231,
+      "lcos_gain_sched_median": 0.10033858210103891,
+      "life_gain_sched_median": 0.22608695652173916
     },
     {
-      "case": "As above, life 8-18 months (reports)",
-      "p_lfp_cheaper": 0.74225,
+      "case": "Set life 8-24 months; LFP multiplier 1.0-2.5",
+      "p_lfp_cheaper": 0.75575,
       "lcos_lfp_median": 43.042832601087476,
-      "lcos_la_median": 53.89506669245346,
-      "life_la_median_mo": 12.461538461538463,
-      "life_lfp_median_y": 4.230769230769231
+      "lcos_la_median": 54.69226341284684,
+      "life_la_median_mo": 15.923076923076923,
+      "life_lfp_median_y": 4.230769230769231,
+      "lcos_gain_sched_median": 0.10033858210103891,
+      "life_gain_sched_median": 0.22608695652173916
     },
     {
-      "case": "As above, life 8-24 months (incl. sellers)",
-      "p_lfp_cheaper": 0.6195,
-      "lcos_lfp_median": 43.042832601087476,
-      "lcos_la_median": 47.53459202710012,
-      "life_la_median_mo": 15.461538461538463,
-      "life_lfp_median_y": 4.230769230769231
-    },
-    {
-      "case": "Life 8-18 months, LFP fade x1.76-2.5",
-      "p_lfp_cheaper": 0.5445,
+      "case": "Set life 8-18 months; LFP multiplier 1.76-2.5",
+      "p_lfp_cheaper": 0.7365,
       "lcos_lfp_median": 52.695931676729444,
-      "lcos_la_median": 53.89506669245346,
-      "life_la_median_mo": 12.461538461538463,
-      "life_lfp_median_y": 2.923076923076923
+      "lcos_la_median": 62.441644877522926,
+      "life_la_median_mo": 13.153846153846155,
+      "life_lfp_median_y": 2.923076923076923,
+      "lcos_gain_sched_median": 0.12392514868424304,
+      "life_gain_sched_median": 0.23473824312333635
     },
     {
-      "case": "Life 8-24 months, LFP fade x1.76-2.5",
-      "p_lfp_cheaper": 0.38575,
+      "case": "Set life 8-24 months; LFP multiplier 1.76-2.5",
+      "p_lfp_cheaper": 0.55975,
       "lcos_lfp_median": 52.695931676729444,
-      "lcos_la_median": 47.53459202710012,
-      "life_la_median_mo": 15.461538461538463,
-      "life_lfp_median_y": 2.923076923076923
+      "lcos_la_median": 54.69226341284684,
+      "life_la_median_mo": 15.923076923076923,
+      "life_lfp_median_y": 2.923076923076923,
+      "lcos_gain_sched_median": 0.12392514868424304,
+      "life_gain_sched_median": 0.23473824312333635
+    },
+    {
+      "case": "Set life 8-18 months; LFP nominal fade + 43.5-month service life",
+      "p_lfp_cheaper": 0.92275,
+      "lcos_lfp_median": 44.75758464863104,
+      "lcos_la_median": 62.441644877522926,
+      "life_la_median_mo": 13.153846153846155,
+      "life_lfp_median_y": 3.6346153846153846,
+      "lcos_gain_sched_median": 0.005818629862570979,
+      "life_gain_sched_median": 0.0
+    },
+    {
+      "case": "Set life 8-24 months; LFP nominal fade + 43.5-month service life",
+      "p_lfp_cheaper": 0.78325,
+      "lcos_lfp_median": 44.75758464863104,
+      "lcos_la_median": 54.69226341284684,
+      "life_la_median_mo": 15.923076923076923,
+      "life_lfp_median_y": 3.6346153846153846,
+      "lcos_gain_sched_median": 0.005818629862570979,
+      "life_gain_sched_median": 0.0
     }
   ],
   "breakeven_life": [
     {
       "mult": 1.0,
       "lfp_case": "nominal",
+      "strategy": "uncontrolled",
       "lfp_life_y": 10.326923076923077,
       "lcos_lfp": 28.246268234325342,
-      "E_la": 4.8,
-      "la_case": "base",
-      "N100_be": 3940.0,
-      "life_be_mo": 52.38461538461538
+      "E_la": 6.0,
+      "la_case": "eta 0.78 (base)",
+      "N100_be": 2106.9781750909688,
+      "life_be_mo": 76.38461538461539
     },
     {
       "mult": 1.0,
       "lfp_case": "nominal",
+      "strategy": "uncontrolled",
       "lfp_life_y": 10.326923076923077,
       "lcos_lfp": 28.246268234325342,
-      "E_la": 4.8,
-      "la_case": "T2 MIT, eta 0.876",
-      "N100_be": 2510.0,
-      "life_be_mo": 41.769230769230774
+      "E_la": 6.0,
+      "la_case": "eta 0.876 (MIT)",
+      "N100_be": 1712.3201781812288,
+      "life_be_mo": 62.07692307692308
     },
     {
       "mult": 1.0,
       "lfp_case": "nominal",
+      "strategy": "uncontrolled",
       "lfp_life_y": 10.326923076923077,
       "lcos_lfp": 28.246268234325342,
-      "E_la": 5.6,
-      "la_case": "base",
-      "N100_be": 2560.0,
+      "E_la": 5.4,
+      "la_case": "eta 0.78 (base)",
+      "N100_be": 2000.51250935824,
+      "life_be_mo": 65.07692307692308
+    },
+    {
+      "mult": 1.0,
+      "lfp_case": "nominal",
+      "strategy": "uncontrolled",
+      "lfp_life_y": 10.326923076923077,
+      "lcos_lfp": 28.246268234325342,
+      "E_la": 5.4,
+      "la_case": "eta 0.876 (MIT)",
+      "N100_be": 1616.456879078846,
+      "life_be_mo": 52.846153846153854
+    },
+    {
+      "mult": 1.0,
+      "lfp_case": "nominal",
+      "strategy": "scheduled",
+      "lfp_life_y": 12.23076923076923,
+      "lcos_lfp": 27.83801532846524,
+      "E_la": 6.0,
+      "la_case": "eta 0.78 (base)",
+      "N100_be": 2231.9316344842287,
+      "life_be_mo": 80.53846153846155
+    },
+    {
+      "mult": 1.0,
+      "lfp_case": "nominal",
+      "strategy": "scheduled",
+      "lfp_life_y": 12.23076923076923,
+      "lcos_lfp": 27.83801532846524,
+      "E_la": 6.0,
+      "la_case": "eta 0.876 (MIT)",
+      "N100_be": 1793.0882103490674,
+      "life_be_mo": 64.84615384615385
+    },
+    {
+      "mult": 1.0,
+      "lfp_case": "nominal",
+      "strategy": "scheduled",
+      "lfp_life_y": 12.23076923076923,
+      "lcos_lfp": 27.83801532846524,
+      "E_la": 5.4,
+      "la_case": "eta 0.78 (base)",
+      "N100_be": 2106.9781750909688,
       "life_be_mo": 68.3076923076923
     },
     {
       "mult": 1.0,
       "lfp_case": "nominal",
-      "lfp_life_y": 10.326923076923077,
-      "lcos_lfp": 28.246268234325342,
-      "E_la": 5.6,
-      "la_case": "T2 MIT, eta 0.876",
-      "N100_be": 1630.0,
-      "life_be_mo": 54.92307692307692
+      "strategy": "scheduled",
+      "lfp_life_y": 12.23076923076923,
+      "lcos_lfp": 27.83801532846524,
+      "E_la": 5.4,
+      "la_case": "eta 0.876 (MIT)",
+      "N100_be": 1682.9790865552525,
+      "life_be_mo": 54.69230769230769
     },
     {
       "mult": 1.1862507891701126,
       "lfp_case": "280 Ah cell",
+      "strategy": "uncontrolled",
       "lfp_life_y": 7.538461538461538,
       "lcos_lfp": 32.423690784507684,
-      "E_la": 4.8,
-      "la_case": "base",
-      "N100_be": 2710.0,
-      "life_be_mo": 35.53846153846154
+      "E_la": 6.0,
+      "la_case": "eta 0.78 (base)",
+      "N100_be": 1359.8830845005773,
+      "life_be_mo": 49.38461538461538
     },
     {
       "mult": 1.1862507891701126,
       "lfp_case": "280 Ah cell",
+      "strategy": "uncontrolled",
       "lfp_life_y": 7.538461538461538,
       "lcos_lfp": 32.423690784507684,
-      "E_la": 4.8,
-      "la_case": "T2 MIT, eta 0.876",
-      "N100_be": 1830.0,
-      "life_be_mo": 30.46153846153846
+      "E_la": 6.0,
+      "la_case": "eta 0.876 (MIT)",
+      "N100_be": 1184.2721872458642,
+      "life_be_mo": 42.92307692307693
     },
     {
       "mult": 1.1862507891701126,
       "lfp_case": "280 Ah cell",
+      "strategy": "uncontrolled",
       "lfp_life_y": 7.538461538461538,
       "lcos_lfp": 32.423690784507684,
-      "E_la": 5.6,
-      "la_case": "base",
-      "N100_be": 1680.0,
-      "life_be_mo": 44.769230769230774
+      "E_la": 5.4,
+      "la_case": "eta 0.78 (base)",
+      "N100_be": 1321.2686979907035,
+      "life_be_mo": 42.92307692307693
     },
     {
       "mult": 1.1862507891701126,
       "lfp_case": "280 Ah cell",
+      "strategy": "uncontrolled",
       "lfp_life_y": 7.538461538461538,
       "lcos_lfp": 32.423690784507684,
-      "E_la": 5.6,
-      "la_case": "T2 MIT, eta 0.876",
-      "N100_be": 1150.0,
-      "life_be_mo": 39.0
+      "E_la": 5.4,
+      "la_case": "eta 0.876 (MIT)",
+      "N100_be": 1144.03423156245,
+      "life_be_mo": 37.38461538461539
+    },
+    {
+      "mult": 1.1862507891701126,
+      "lfp_case": "280 Ah cell",
+      "strategy": "scheduled",
+      "lfp_life_y": 8.923076923076923,
+      "lcos_lfp": 30.43698240950835,
+      "E_la": 6.0,
+      "la_case": "eta 0.78 (base)",
+      "N100_be": 1597.9381065476489,
+      "life_be_mo": 57.46153846153846
+    },
+    {
+      "mult": 1.1862507891701126,
+      "lfp_case": "280 Ah cell",
+      "strategy": "scheduled",
+      "lfp_life_y": 8.923076923076923,
+      "lcos_lfp": 30.43698240950835,
+      "E_la": 6.0,
+      "la_case": "eta 0.876 (MIT)",
+      "N100_be": 1383.5913138551161,
+      "life_be_mo": 50.30769230769231
+    },
+    {
+      "mult": 1.1862507891701126,
+      "lfp_case": "280 Ah cell",
+      "strategy": "scheduled",
+      "lfp_life_y": 8.923076923076923,
+      "lcos_lfp": 30.43698240950835,
+      "E_la": 5.4,
+      "la_case": "eta 0.78 (base)",
+      "N100_be": 1552.5640590516869,
+      "life_be_mo": 50.769230769230774
+    },
+    {
+      "mult": 1.1862507891701126,
+      "lfp_case": "280 Ah cell",
+      "strategy": "scheduled",
+      "lfp_life_y": 8.923076923076923,
+      "lcos_lfp": 30.43698240950835,
+      "E_la": 5.4,
+      "la_case": "eta 0.876 (MIT)",
+      "N100_be": 1344.303723345433,
+      "life_be_mo": 43.61538461538461
     },
     {
       "mult": 1.61,
       "lfp_case": "Sadil cells",
+      "strategy": "uncontrolled",
       "lfp_life_y": 4.326923076923077,
       "lcos_lfp": 40.713637828606785,
-      "E_la": 4.8,
-      "la_case": "base",
-      "N100_be": 1660.0,
-      "life_be_mo": 21.461538461538463
+      "E_la": 6.0,
+      "la_case": "eta 0.78 (base)",
+      "N100_be": 795.8068261616478,
+      "life_be_mo": 29.076923076923073
     },
     {
       "mult": 1.61,
       "lfp_case": "Sadil cells",
+      "strategy": "uncontrolled",
       "lfp_life_y": 4.326923076923077,
       "lcos_lfp": 40.713637828606785,
-      "E_la": 4.8,
-      "la_case": "T2 MIT, eta 0.876",
-      "N100_be": 1210.0,
-      "life_be_mo": 20.076923076923077
+      "E_la": 6.0,
+      "la_case": "eta 0.876 (MIT)",
+      "N100_be": 738.381070095433,
+      "life_be_mo": 27.0
     },
     {
       "mult": 1.61,
       "lfp_case": "Sadil cells",
+      "strategy": "uncontrolled",
       "lfp_life_y": 4.326923076923077,
       "lcos_lfp": 40.713637828606785,
-      "E_la": 5.6,
-      "la_case": "base",
-      "N100_be": 1000.0,
+      "E_la": 5.4,
+      "la_case": "eta 0.78 (base)",
+      "N100_be": 791.2351550605915,
+      "life_be_mo": 26.076923076923073
+    },
+    {
+      "mult": 1.61,
+      "lfp_case": "Sadil cells",
+      "strategy": "uncontrolled",
+      "lfp_life_y": 4.326923076923077,
+      "lcos_lfp": 40.713637828606785,
+      "E_la": 5.4,
+      "la_case": "eta 0.876 (MIT)",
+      "N100_be": 721.5596078292562,
+      "life_be_mo": 23.538461538461537
+    },
+    {
+      "mult": 1.61,
+      "lfp_case": "Sadil cells",
+      "strategy": "scheduled",
+      "lfp_life_y": 5.173076923076923,
+      "lcos_lfp": 36.31647633233764,
+      "E_la": 6.0,
+      "la_case": "eta 0.78 (base)",
+      "N100_be": 1019.5236816892101,
+      "life_be_mo": 36.92307692307693
+    },
+    {
+      "mult": 1.61,
+      "lfp_case": "Sadil cells",
+      "strategy": "scheduled",
+      "lfp_life_y": 5.173076923076923,
+      "lcos_lfp": 36.31647633233764,
+      "E_la": 6.0,
+      "la_case": "eta 0.876 (MIT)",
+      "N100_be": 924.4041188745425,
+      "life_be_mo": 33.230769230769226
+    },
+    {
+      "mult": 1.61,
+      "lfp_case": "Sadil cells",
+      "strategy": "scheduled",
+      "lfp_life_y": 5.173076923076923,
+      "lcos_lfp": 36.31647633233764,
+      "E_la": 5.4,
+      "la_case": "eta 0.78 (base)",
+      "N100_be": 1002.0538544101381,
+      "life_be_mo": 32.53846153846154
+    },
+    {
+      "mult": 1.61,
+      "lfp_case": "Sadil cells",
+      "strategy": "scheduled",
+      "lfp_life_y": 5.173076923076923,
+      "lcos_lfp": 36.31647633233764,
+      "E_la": 5.4,
+      "la_case": "eta 0.876 (MIT)",
+      "N100_be": 892.9956872914778,
+      "life_be_mo": 29.30769230769231
+    },
+    {
+      "mult": 1.76,
+      "lfp_case": "field-anchored",
+      "strategy": "uncontrolled",
+      "lfp_life_y": 3.6153846153846154,
+      "lcos_lfp": 43.769077910076625,
+      "E_la": 6.0,
+      "la_case": "eta 0.78 (base)",
+      "N100_be": 701.070654106543,
+      "life_be_mo": 25.615384615384613
+    },
+    {
+      "mult": 1.76,
+      "lfp_case": "field-anchored",
+      "strategy": "uncontrolled",
+      "lfp_life_y": 3.6153846153846154,
+      "lcos_lfp": 43.769077910076625,
+      "E_la": 6.0,
+      "la_case": "eta 0.876 (MIT)",
+      "N100_be": 646.7442816829924,
+      "life_be_mo": 23.307692307692307
+    },
+    {
+      "mult": 1.76,
+      "lfp_case": "field-anchored",
+      "strategy": "uncontrolled",
+      "lfp_life_y": 3.6153846153846154,
+      "lcos_lfp": 43.769077910076625,
+      "E_la": 5.4,
+      "la_case": "eta 0.78 (base)",
+      "N100_be": 689.0576097235287,
+      "life_be_mo": 22.384615384615387
+    },
+    {
+      "mult": 1.76,
+      "lfp_case": "field-anchored",
+      "strategy": "uncontrolled",
+      "lfp_life_y": 3.6153846153846154,
+      "lcos_lfp": 43.769077910076625,
+      "E_la": 5.4,
+      "la_case": "eta 0.876 (MIT)",
+      "N100_be": 643.0289301112996,
+      "life_be_mo": 20.76923076923077
+    },
+    {
+      "mult": 1.76,
+      "lfp_case": "field-anchored",
+      "strategy": "scheduled",
+      "lfp_life_y": 4.384615384615385,
+      "lcos_lfp": 40.43094489307098,
+      "E_la": 6.0,
+      "la_case": "eta 0.78 (base)",
+      "N100_be": 809.680938555271,
+      "life_be_mo": 29.53846153846154
+    },
+    {
+      "mult": 1.76,
+      "lfp_case": "field-anchored",
+      "strategy": "scheduled",
+      "lfp_life_y": 4.384615384615385,
+      "lcos_lfp": 40.43094489307098,
+      "E_la": 6.0,
+      "la_case": "eta 0.876 (MIT)",
+      "N100_be": 751.2540206897861,
       "life_be_mo": 27.46153846153846
     },
     {
-      "mult": 1.61,
-      "lfp_case": "Sadil cells",
-      "lfp_life_y": 4.326923076923077,
-      "lcos_lfp": 40.713637828606785,
-      "E_la": 5.6,
-      "la_case": "T2 MIT, eta 0.876",
-      "N100_be": 740.0,
-      "life_be_mo": 25.153846153846153
+      "mult": 1.76,
+      "lfp_case": "field-anchored",
+      "strategy": "scheduled",
+      "lfp_life_y": 4.384615384615385,
+      "lcos_lfp": 40.43094489307098,
+      "E_la": 5.4,
+      "la_case": "eta 0.78 (base)",
+      "N100_be": 800.4049118835948,
+      "life_be_mo": 26.30769230769231
     },
     {
       "mult": 1.76,
       "lfp_case": "field-anchored",
-      "lfp_life_y": 3.6153846153846154,
-      "lcos_lfp": 43.769077910076625,
-      "E_la": 4.8,
-      "la_case": "base",
-      "N100_be": 1470.0,
-      "life_be_mo": 19.384615384615387
-    },
-    {
-      "mult": 1.76,
-      "lfp_case": "field-anchored",
-      "lfp_life_y": 3.6153846153846154,
-      "lcos_lfp": 43.769077910076625,
-      "E_la": 4.8,
-      "la_case": "T2 MIT, eta 0.876",
-      "N100_be": 1070.0,
-      "life_be_mo": 18.0
-    },
-    {
-      "mult": 1.76,
-      "lfp_case": "field-anchored",
-      "lfp_life_y": 3.6153846153846154,
-      "lcos_lfp": 43.769077910076625,
-      "E_la": 5.6,
-      "la_case": "base",
-      "N100_be": 870.0,
-      "life_be_mo": 23.076923076923077
-    },
-    {
-      "mult": 1.76,
-      "lfp_case": "field-anchored",
-      "lfp_life_y": 3.6153846153846154,
-      "lcos_lfp": 43.769077910076625,
-      "E_la": 5.6,
-      "la_case": "T2 MIT, eta 0.876",
-      "N100_be": 650.0,
-      "life_be_mo": 21.692307692307693
+      "strategy": "scheduled",
+      "lfp_life_y": 4.384615384615385,
+      "lcos_lfp": 40.43094489307098,
+      "E_la": 5.4,
+      "la_case": "eta 0.876 (MIT)",
+      "N100_be": 742.6473560132571,
+      "life_be_mo": 24.23076923076923
     },
     {
       "mult": 2.5,
       "lfp_case": "poor",
+      "strategy": "uncontrolled",
       "lfp_life_y": 1.8461538461538463,
       "lcos_lfp": 66.4045964794248,
-      "E_la": 4.8,
-      "la_case": "base",
-      "N100_be": 750.0,
-      "life_be_mo": 9.692307692307693
+      "E_la": 6.0,
+      "la_case": "eta 0.78 (base)",
+      "N100_be": 355.23500120848826,
+      "life_be_mo": 13.153846153846155
     },
     {
       "mult": 2.5,
       "lfp_case": "poor",
+      "strategy": "uncontrolled",
       "lfp_life_y": 1.8461538461538463,
       "lcos_lfp": 66.4045964794248,
-      "E_la": 4.8,
-      "la_case": "T2 MIT, eta 0.876",
-      "N100_be": 590.0,
-      "life_be_mo": 9.692307692307693
+      "E_la": 6.0,
+      "la_case": "eta 0.876 (MIT)",
+      "N100_be": 345.1479710844705,
+      "life_be_mo": 12.692307692307693
     },
     {
       "mult": 2.5,
       "lfp_case": "poor",
+      "strategy": "uncontrolled",
       "lfp_life_y": 1.8461538461538463,
       "lcos_lfp": 66.4045964794248,
-      "E_la": 5.6,
-      "la_case": "base",
-      "N100_be": 450.0,
-      "life_be_mo": 12.23076923076923
+      "E_la": 5.4,
+      "la_case": "eta 0.78 (base)",
+      "N100_be": 355.23500120848826,
+      "life_be_mo": 11.538461538461538
     },
     {
       "mult": 2.5,
       "lfp_case": "poor",
+      "strategy": "uncontrolled",
       "lfp_life_y": 1.8461538461538463,
       "lcos_lfp": 66.4045964794248,
-      "E_la": 5.6,
-      "la_case": "T2 MIT, eta 0.876",
-      "N100_be": 350.0,
-      "life_be_mo": 11.769230769230768
+      "E_la": 5.4,
+      "la_case": "eta 0.876 (MIT)",
+      "N100_be": 339.2337627645838,
+      "life_be_mo": 11.076923076923077
+    },
+    {
+      "mult": 2.5,
+      "lfp_case": "poor",
+      "strategy": "scheduled",
+      "lfp_life_y": 2.326923076923077,
+      "lcos_lfp": 58.24535359129451,
+      "E_la": 6.0,
+      "la_case": "eta 0.78 (base)",
+      "N100_be": 432.1023642310321,
+      "life_be_mo": 15.923076923076923
+    },
+    {
+      "mult": 2.5,
+      "lfp_case": "poor",
+      "strategy": "scheduled",
+      "lfp_life_y": 2.326923076923077,
+      "lcos_lfp": 58.24535359129451,
+      "E_la": 6.0,
+      "la_case": "eta 0.876 (MIT)",
+      "N100_be": 415.0228869196075,
+      "life_be_mo": 15.461538461538463
+    },
+    {
+      "mult": 2.5,
+      "lfp_case": "poor",
+      "strategy": "scheduled",
+      "lfp_life_y": 2.326923076923077,
+      "lcos_lfp": 58.24535359129451,
+      "E_la": 5.4,
+      "la_case": "eta 0.78 (base)",
+      "N100_be": 429.6200659818689,
+      "life_be_mo": 14.307692307692307
+    },
+    {
+      "mult": 2.5,
+      "lfp_case": "poor",
+      "strategy": "scheduled",
+      "lfp_life_y": 2.326923076923077,
+      "lcos_lfp": 58.24535359129451,
+      "E_la": 5.4,
+      "la_case": "eta 0.876 (MIT)",
+      "N100_be": 410.2682197598595,
+      "life_be_mo": 13.615384615384615
+    },
+    {
+      "mult": 1.0,
+      "lfp_case": "nominal fade, 43.5-month service life",
+      "strategy": "uncontrolled",
+      "lfp_life_y": 3.6346153846153846,
+      "lcos_lfp": 42.017018979448444,
+      "E_la": 6.0,
+      "la_case": "eta 0.78 (base)",
+      "N100_be": 755.5946851230757,
+      "life_be_mo": 27.69230769230769
+    },
+    {
+      "mult": 1.0,
+      "lfp_case": "nominal fade, 43.5-month service life",
+      "strategy": "uncontrolled",
+      "lfp_life_y": 3.6346153846153846,
+      "lcos_lfp": 42.017018979448444,
+      "E_la": 6.0,
+      "la_case": "eta 0.876 (MIT)",
+      "N100_be": 701.070654106543,
+      "life_be_mo": 25.615384615384613
+    },
+    {
+      "mult": 1.0,
+      "lfp_case": "nominal fade, 43.5-month service life",
+      "strategy": "uncontrolled",
+      "lfp_life_y": 3.6346153846153846,
+      "lcos_lfp": 42.017018979448444,
+      "E_la": 5.4,
+      "la_case": "eta 0.78 (base)",
+      "N100_be": 746.9382920694309,
+      "life_be_mo": 24.46153846153846
+    },
+    {
+      "mult": 1.0,
+      "lfp_case": "nominal fade, 43.5-month service life",
+      "strategy": "uncontrolled",
+      "lfp_life_y": 3.6346153846153846,
+      "lcos_lfp": 42.017018979448444,
+      "E_la": 5.4,
+      "la_case": "eta 0.876 (MIT)",
+      "N100_be": 689.0576097235287,
+      "life_be_mo": 22.384615384615387
+    },
+    {
+      "mult": 1.0,
+      "lfp_case": "nominal fade, 43.5-month service life",
+      "strategy": "scheduled",
+      "lfp_life_y": 3.6346153846153846,
+      "lcos_lfp": 41.81171093139635,
+      "E_la": 6.0,
+      "la_case": "eta 0.78 (base)",
+      "N100_be": 764.3513985666314,
+      "life_be_mo": 27.923076923076927
+    },
+    {
+      "mult": 1.0,
+      "lfp_case": "nominal fade, 43.5-month service life",
+      "strategy": "scheduled",
+      "lfp_life_y": 3.6346153846153846,
+      "lcos_lfp": 41.81171093139635,
+      "E_la": 6.0,
+      "la_case": "eta 0.876 (MIT)",
+      "N100_be": 705.1213644783945,
+      "life_be_mo": 25.846153846153847
+    },
+    {
+      "mult": 1.0,
+      "lfp_case": "nominal fade, 43.5-month service life",
+      "strategy": "scheduled",
+      "lfp_life_y": 3.6346153846153846,
+      "lcos_lfp": 41.81171093139635,
+      "E_la": 5.4,
+      "la_case": "eta 0.78 (base)",
+      "N100_be": 755.5946851230757,
+      "life_be_mo": 24.69230769230769
+    },
+    {
+      "mult": 1.0,
+      "lfp_case": "nominal fade, 43.5-month service life",
+      "strategy": "scheduled",
+      "lfp_life_y": 3.6346153846153846,
+      "lcos_lfp": 41.81171093139635,
+      "E_la": 5.4,
+      "la_case": "eta 0.876 (MIT)",
+      "N100_be": 689.0576097235287,
+      "life_be_mo": 22.384615384615387
     }
   ],
   "reported_life_months": [
@@ -368,7 +732,19 @@
     12.014613080426049,
     33.95657519515763
   ],
-  "lcos_lfp_nominal": 28.246268234325342,
-  "lcos_lfp_field": 43.76890457456487,
+  "E_la_std": 6.0,
+  "E_la_opt": 5.4,
+  "anchor": {
+    "max_abs_err_months_18": 0.2307555492201896,
+    "max_abs_err_months_24": 0.23051770234059532,
+    "n100_18_range": [
+      230.08058346259165,
+      525.3402742564866
+    ],
+    "n100_24_range": [
+      238.29309656207855,
+      711.9826599596742
+    ]
+  },
   "N": 4000
 }

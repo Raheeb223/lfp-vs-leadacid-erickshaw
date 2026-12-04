@@ -4,7 +4,7 @@ from common import RES, SEED, load_json
 import importlib.util, sys
 spec = importlib.util.spec_from_file_location("unc", os.path.join(os.path.dirname(__file__), "s06_uncertainty.py"))
 # re-create the same Monte Carlo draws as s06 (same seed and order) without re-running Sobol
-from lifesim import sim_lfp, sim_la, BASE
+from lifesim import sim_lfp, sim_la, BASE, E_LA_STD
 rng = np.random.default_rng(SEED)
 boot = np.load(os.path.join(RES, "fade_bootstrap.npy"))
 RANGES = load_json("uncertainty.json")["ranges"]
@@ -18,7 +18,7 @@ E_day = d["wh_km"] * d["km_day"] / 1000; scale = E_day / BASE["E_day"]
 common = dict(E_day=E_day, km_day=d["km_day"], dT_amb=d["dT_amb"], tariff=d["tariff"], r=d["r"])
 lfp = sim_lfp(5.12 * scale, 0.9, 1, p_cal=boot[idx, :5], p_cyc=boot[idx, 5:], f_cal=d["cell_mult"], f_cyc=d["cell_mult"],
               price_lfp=d["price_lfp"], charger_lfp=d["charger_lfp"], **common)
-la = sim_la(4.8 * scale, price_la=d["price_la"], N100=d["N100"], k_la=d["k_la"], T2_la=d["T2_la"], eta_la=d["eta_la"], scrap_la=d["scrap_la"], **common)
+la = sim_la(E_LA_STD * scale, price_la=d["price_la"], N100=d["N100"], k_la=d["k_la"], T2_la=d["T2_la"], eta_la=d["eta_la"], scrap_la=d["scrap_la"], **common)
 worse = lfp["lcos"] > la["lcos"]
 print("P(LFP cheaper)", 1 - worse.mean())
 for k in ("N100", "cell_mult", "price_lfp", "price_la", "T2_la"):

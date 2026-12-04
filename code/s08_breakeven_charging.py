@@ -19,7 +19,8 @@ from lifesim import sim_lfp, sim_la, BASE
 sc = load_json("scenarios.json"); m_field = sc["m_field"]; ext = load_json("sadil_validation.json")
 m_ext = ext["implied_multiplier_in_domain"]
 E_LFP, DOD, STRAT = 5.0, 0.9, 1           # S3: cost-optimal LFP design (scheduled charging)
-E_LA_OPT, E_LA_STD = sc["E_la_opt"], 4.8  # S1b and S1
+from lifesim import E_LA_STD
+E_LA_OPT = sc["E_la_opt"]                 # S1b; S1 = E_LA_STD (five-battery set)
 
 
 def lfp_lcos(price, m=1.0, **kw):
