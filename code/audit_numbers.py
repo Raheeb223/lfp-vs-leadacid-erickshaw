@@ -296,9 +296,11 @@ _cal = load_calendar()
 _g = _cal[_cal.T_C == 40].sort_values("t_h").groupby("SOC").q_rel.last().mul(-1).add(1).mul(100)
 chk("Sec. 4.1", "40 degC/100 % SOC loss after 29 months (%)", "13.6", _g.loc[1.0], 1)
 chk("Sec. 4.1", "40 degC/0 % SOC loss after 29 months (%)", "3.5", _g.loc[0.0], 1)
-manual("Introduction", "Hasan: lead-acid life under a year, sometimes 4-6 months; >1 million rickshaws; 8-10 h charging", "",
-       "full text not accessible in this revision", "Cannot verify",
-       "Authors must check against the full text of [hasan2020] before submission")
+manual("Introduction; Sec. 3", "Hasan: lead-acid life under a year, sometimes 4-6 months; >1 million rickshaws; 4-5 batteries, 4.8-6 kWh; 8-10 h charging; 13 km/h; ~1700 cycles at 60 % DoD (N100 ~ 1020)", "",
+       "checked against full text (Energies 13, 6119, pp. 2-3, 11, 16)", "Correct", "")
+manual("Introduction; Sec. 4.5; Tables 2, S-lit", "Das & Nezamuddin: n = 325; lead-acid 0.5-2 y (mean 1), Li-ion 2-4 y (mean 2.5, median 2); prices 30,000/78,000, scrap 12,000/30,000; LCC 3.97/3.99 INR/km", "",
+       "checked against full text (Transp. Res. Today 1, 100008, Tables 1 and 3)", "Correct", "")
+chk("Sec. 4.5", "Das net-of-scrap price ratio (78000-30000)/(30000-12000)", "2.7", (78000 - 30000) / (30000 - 12000), 1)
 manual("Sec. 2.1; Sec. 4.3", "Bharathamani 2025 inputs (Table 1 protocol, 5.5 Ah measured, 875-1395 cycles to end of life)", "",
        "full text, open access", "Correct", "Their Eq. (1) 'Ah turnover' is already in equivalent full cycles (about 780)")
 # ---------------------------------------------------------------- external test 3 (s02e_external_bharathamani.py)
