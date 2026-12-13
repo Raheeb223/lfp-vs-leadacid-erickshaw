@@ -66,17 +66,17 @@ chk("Sec. 3.2; Table 6", "Calendar fit R2", "0.959", fit["r2_cal"], 3)
 chk("Sec. 3.2; Table 6", "Cycle fit RMSE (pp)", "1.61", 100 * fit["rmse_cyc_fit"], 2)
 chk("Sec. 3.2; Table 6", "Cycle fit R2", "0.950", fit["r2_cyc"], 3)
 chk("Sec. 2.2", "Usable bootstrap resamples", "351", fit["n_boot"], 0)
-chk("Table 5", "E_a,c (kJ/mol)", "28.4", fit["p_cal"][1] / 1000, 1)
-chk("Table 5", "z_c", "0.482", fit["p_cal"][4], 3)
-chk("Table 5", "s1", "2.37", fit["p_cal"][2], 2)
-chk("Table 5", "s2", "0.70", fit["p_cal"][3], 2)
-chk("Table 5", "ln b0", "-8.33", fit["p_cyc"][0], 2)
-chk("Table 5", "E_a,y (kJ/mol)", "2.5", fit["p_cyc"][1] / 1000, 1)
-chk("Table 5", "b1", "-0.08", fit["p_cyc"][2], 2)
-chk("Table 5", "b2", "0.35", fit["p_cyc"][3], 2)
-chk("Table 5", "z_y", "0.713", fit["p_cyc"][4], 3)
-chk("Table 5", "z_c bootstrap lower", "0.437", fit["boot_lo"][4], 3)
-chk("Table 5", "z_c bootstrap upper", "0.564", fit["boot_hi"][4], 3)
+chk("Table S9", "E_a,c (kJ/mol)", "28.4", fit["p_cal"][1] / 1000, 1)
+chk("Table S9", "z_c", "0.482", fit["p_cal"][4], 3)
+chk("Table S9", "s1", "2.37", fit["p_cal"][2], 2)
+chk("Table S9", "s2", "0.70", fit["p_cal"][3], 2)
+chk("Table S9", "ln b0", "-8.33", fit["p_cyc"][0], 2)
+chk("Table S9", "E_a,y (kJ/mol)", "2.5", fit["p_cyc"][1] / 1000, 1)
+chk("Table S9", "b1", "-0.08", fit["p_cyc"][2], 2)
+chk("Table S9", "b2", "0.35", fit["p_cyc"][3], 2)
+chk("Table S9", "z_y", "0.713", fit["p_cyc"][4], 3)
+chk("Table S9", "z_c bootstrap lower", "0.437", fit["boot_lo"][4], 3)
+chk("Table S9", "z_c bootstrap upper", "0.564", fit["boot_hi"][4], 3)
 cvc = pd.DataFrame(fit["cv_cal"]); inner = cvc[(cvc.T_C <= 40) & ~((cvc.T_C == 25) & (cvc.SOC == 1.0))]
 manual("Sec. 3.2", "Calendar CV: all 0-40 degC TPs <= 1.0 pp except 25 degC/100 % SOC", "<= 1.0 pp",
        f"max {100 * inner.rmse.max():.2f} pp ({inner.loc[inner.rmse.idxmax(), 'tp']})",
@@ -200,9 +200,9 @@ chk("Sec. 4.7", "Station peaks reduction (%)", "56", 100 * (1 - max(st["LFP_sche
 chk("Sec. 4.7", "Two-stage station peak (kW)", "57", sc["station"]["LFP_two_stage"]["peak_kW"], 0)
 for (smax, strat), pr in {((1.0, "scheduled"), "27.5"), ((0.8, "uncontrolled"), "30.8"), ((0.8, "scheduled"), "30.4")}:
     v = [x for x in sc["soc_cap"] if x["mult"] == "nominal" and x["strategy"] == strat and abs(x["soc_max"] - smax) < 1e-9][0]
-    chk("Table 10", f"Best LCOS, nominal, SOC cap {smax}, {strat}", pr, v["lcos"], 1)
+    chk("Table S11", f"Best LCOS, nominal, SOC cap {smax}, {strat}", pr, v["lcos"], 1)
 v = [x for x in sc["soc_cap"] if x["mult"] == "field" and x["strategy"] == "scheduled" and abs(x["soc_max"] - 1.0) < 1e-9][0]
-chk("Table 10", "Best LCOS, survey-anchored, no cap, scheduled", "39.7", v["lcos"], 1)
+chk("Table S11", "Best LCOS, survey-anchored, no cap, scheduled", "39.7", v["lcos"], 1)
 chk("Sec. 4.7", "Two-stage life gain median (%)", "18", 100 * mc["life_gain_two_stage"]["median"], 0)
 chk("Sec. 4.7", "Two-stage LCOS gain median (%)", "8", 100 * mc["lcos_gain_two_stage"]["median"], 0)
 chk("Sec. 4.7", "Scheduled LCOS gain median (%)", "10", 100 * mc["lcos_gain_sched"]["median"], 0)
@@ -223,12 +223,12 @@ for (case, strat), pm in {("nominal (x1.00)", "scheduled"): ("58", "28", "158"),
                           ("nominal (x1.00)", "scheduled, r = 0.40"): ("28", "13", "88")}.items():
     rr = BE[(case, strat)]["life_be_mo"]
     for lab_, key, p_ in (("median", "median", pm[0]), ("2.5 %", "lo95", pm[1]), ("97.5 %", "hi95", pm[2])):
-        chk("Abstract; Table 9; Fig. 14", f"Break-even set life, {case}, {strat}, {lab_} (months)", p_, rr[key], 0)
-chk("Table 9", "Nominal cells: share beyond 15-year window (%)", "8.8", 100 * BE[("nominal (x1.00)", "scheduled")]["share_unresolved"], 1)
+        chk("Abstract; Table 8; Fig. S12", f"Break-even set life, {case}, {strat}, {lab_} (months)", p_, rr[key], 0)
+chk("Table 8", "Nominal cells: share beyond 15-year window (%)", "8.8", 100 * BE[("nominal (x1.00)", "scheduled")]["share_unresolved"], 1)
 dpw = {x["days"]: x for x in bl["days_per_week"]}
-chk("Sec. 4.10", "Deterministic break-even, survey-anchored, 7 days (months)", "29.5", dpw[7.0]["breakeven_life_mo_field"], 1)
-chk("Sec. 4.10", "Deterministic break-even, survey-anchored, 6 days (months)", "28.8", dpw[6.0]["breakeven_life_mo_field"], 1)
-chk("Sec. 4.10", "Lead-acid life at 6 days/week (months)", "17", 12 * dpw[6.0]["S1 lead-acid 6.0 kWh"]["life_y"], 0)
+chk("Supp. S10", "Deterministic break-even, survey-anchored, 7 days (months)", "29.5", dpw[7.0]["breakeven_life_mo_field"], 1)
+chk("Supp. S10", "Deterministic break-even, survey-anchored, 6 days (months)", "28.8", dpw[6.0]["breakeven_life_mo_field"], 1)
+chk("Supp. S10", "Lead-acid life at 6 days/week (months)", "17", 12 * dpw[6.0]["S1 lead-acid 6.0 kWh"]["life_y"], 0)
 thr = {x["mult"]: x for x in bl["dod_b1_threshold"]}
 chk("Sec. 4.7", "b1 at which a lower DoD limit becomes optimal, survey-anchored", "5", thr[1.76]["b1_threshold"], 0)
 chk("Sec. 4.7", "b1 bootstrap upper 95 %", "0.84", thr[1.76]["b1_boot_hi95"], 2)
@@ -238,22 +238,22 @@ sfl = {x["index"]: x for x in bl["sobol_field_life"]}
 for nm, pr in (("la_life_mo", "0.45"), ("cell_mult", "0.28"), ("price_la", "0.17"), ("price_lfp", "0.10")):
     chk("Sec. 4.9", f"S_T (set-life parameterisation) {nm}", pr, sfl[nm]["ST"], 2)
 # ---------------------------------------------------------------- Monte Carlo and Sobol
-chk("Table 8", "Lead-acid life median (months)", "21", 12 * mc["life_la"]["median"], 0)
-chk("Table 8", "Lead-acid life 2.5 % (months)", "8", 12 * mc["life_la"]["lo95"], 0)
-chk("Table 8", "Lead-acid life 97.5 % (months)", "36", 12 * mc["life_la"]["hi95"], 0)
-chk("Abstract; Table 8", "LFP life (scheduled) median (y)", "4.3", mc["life_lfp_sched"]["median"], 1)
-chk("Abstract; Table 8", "LFP life (scheduled) 2.5 %", "2.2", mc["life_lfp_sched"]["lo95"], 1)
-chk("Abstract; Table 8", "LFP life (scheduled) 97.5 %", "10.9", mc["life_lfp_sched"]["hi95"], 1)
-chk("Table 8", "LFP life (uncontrolled) median (y)", "3.4", mc["life_lfp_unc"]["median"], 1)
-chk("Table 8", "LFP life nominal cells (y)", "11.5", mc["life_lfp_sched_nominal"]["median"], 1)
-chk("Table 8", "Lead-acid LCOS median", "47.3", mc["lcos_la"]["median"], 1)
-chk("Table 8", "LFP LCOS median (scheduled)", "42.9", mc["lcos_lfp_sched"]["median"], 1)
-chk("Table 8", "Cost per km LA median", "1.91", mc["cpk_la"]["median"], 2)
-chk("Table 8", "Cost per km LFP median", "1.69", mc["cpk_lfp_sched"]["median"], 2)
-chk("Sec. 4.9; Table 11", "Share of samples with LFP cheaper (model-only)", "0.62", mc["p_lfp_cheaper"], 2)
-chk("Abstract; Table 8", "Scheduled life gain median (%)", "23", 100 * mc["life_gain_sched"]["median"], 0)
-chk("Abstract; Table 8", "Scheduled life gain 2.5 % (%)", "11", 100 * mc["life_gain_sched"]["lo95"], 0)
-chk("Abstract; Table 8", "Scheduled life gain 97.5 % (%)", "45", 100 * mc["life_gain_sched"]["hi95"], 0)
+chk("Table 10", "Lead-acid life median (months)", "21", 12 * mc["life_la"]["median"], 0)
+chk("Table 10", "Lead-acid life 2.5 % (months)", "8", 12 * mc["life_la"]["lo95"], 0)
+chk("Table 10", "Lead-acid life 97.5 % (months)", "36", 12 * mc["life_la"]["hi95"], 0)
+chk("Abstract; Table 10", "LFP life (scheduled) median (y)", "4.3", mc["life_lfp_sched"]["median"], 1)
+chk("Abstract; Table 10", "LFP life (scheduled) 2.5 %", "2.2", mc["life_lfp_sched"]["lo95"], 1)
+chk("Abstract; Table 10", "LFP life (scheduled) 97.5 %", "10.9", mc["life_lfp_sched"]["hi95"], 1)
+chk("Table 10", "LFP life (uncontrolled) median (y)", "3.4", mc["life_lfp_unc"]["median"], 1)
+chk("Table 10", "LFP life nominal cells (y)", "11.5", mc["life_lfp_sched_nominal"]["median"], 1)
+chk("Table 10", "Lead-acid LCOS median", "47.3", mc["lcos_la"]["median"], 1)
+chk("Table 10", "LFP LCOS median (scheduled)", "42.9", mc["lcos_lfp_sched"]["median"], 1)
+chk("Table 10", "Cost per km LA median", "1.91", mc["cpk_la"]["median"], 2)
+chk("Table 10", "Cost per km LFP median", "1.69", mc["cpk_lfp_sched"]["median"], 2)
+chk("Sec. 4.9; Table S13", "Share of samples with LFP cheaper (model-only)", "0.62", mc["p_lfp_cheaper"], 2)
+chk("Abstract; Table 10", "Scheduled life gain median (%)", "23", 100 * mc["life_gain_sched"]["median"], 0)
+chk("Abstract; Table 10", "Scheduled life gain 2.5 % (%)", "11", 100 * mc["life_gain_sched"]["lo95"], 0)
+chk("Abstract; Table 10", "Scheduled life gain 97.5 % (%)", "45", 100 * mc["life_gain_sched"]["hi95"], 0)
 chk("Sec. 3.7", "Sobol model runs", "16384", unc["n_sobol"], 0)
 sob = {k: {r_["index"]: r_ for r_ in v} for k, v in unc["sobol"].items()}
 for nm, pr in (("N100", "0.55"), ("cell_mult", "0.24"), ("price_la", "0.11"), ("price_lfp", "0.09")):
@@ -262,12 +262,12 @@ rob = load_json("robustness.json")
 dsc = {(x["case"], round(x["r"], 2)): x["p_lfp_cheaper"] for x in rob["discount"] if isinstance(x.get("r"), (int, float))}
 for (cs, rr), pr in {("model", 0.25): "0.55", ("model", 0.4): "0.46", ("model", 0.6): "0.35"}.items():
     if (cs, rr) in dsc:
-        chk("Table 11", f"Share LFP cheaper, {cs}, r = {rr}", pr, dsc[(cs, rr)], 2)
+        chk("Table S13", f"Share LFP cheaper, {cs}, r = {rr}", pr, dsc[(cs, rr)], 2)
 sym = {x["lead_acid"]: x for x in rob["leadacid_symmetry"] if x["case"] == "model"}
-chk("Table 11", "Share LFP cheaper, lead-acid reserve 0.90 only", "0.57", sym["reserve 0.90 only"]["p_lfp_cheaper"], 2)
+chk("Table S13", "Share LFP cheaper, lead-acid reserve 0.90 only", "0.57", sym["reserve 0.90 only"]["p_lfp_cheaper"], 2)
 reo = {x["case"]: x for x in rob["reoptimised"]}
-chk("Table 11", "Share LFP cheaper, both designs re-optimised", "0.63", reo["model"]["p_both_reoptimised"], 2)
-chk("Table 11", "Share LFP cheaper, LFP design re-optimised", "0.64", reo["model"]["p_lfp_reoptimised"], 2)
+chk("Table S13", "Share LFP cheaper, both designs re-optimised", "0.63", reo["model"]["p_both_reoptimised"], 2)
+chk("Table S13", "Share LFP cheaper, LFP design re-optimised", "0.64", reo["model"]["p_lfp_reoptimised"], 2)
 dodb = {x["mult"]: x for x in rob["dod_bootstrap"]}
 chk("Sec. 4.7", "DoD 80 % penalty, nominal, median (%)", "6.3", 100 * dodb[1.0]["cost_penalty_cap80_vs90_median"], 1)
 chk("Sec. 4.7", "DoD 80 % penalty, survey-anchored, median (%)", "9.3", 100 * dodb[1.76]["cost_penalty_cap80_vs90_median"], 1)
@@ -275,17 +275,17 @@ la_ev = load_json("leadacid_evidence.json")
 imp = {(x["E_kWh"], x["temp_accel"][:7]): x for x in la_ev["implied_N100"]}
 r6 = imp[(6.0, "T2 = 25")]
 for mo, pr in ((8, "220"), (12, "330"), (18, "490"), (24, "660")):
-    chk("Table 13", f"Implied N100, 6.0 kWh, {mo} months", pr, r6[f"N100_{mo}mo"], 0)
+    chk("Table 9", f"Implied N100, 6.0 kWh, {mo} months", pr, r6[f"N100_{mo}mo"], 0)
 mcl = {x["case"]: x for x in la_ev["monte_carlo"]}
-chk("Table 11", "Share, field 8-18 months, LFP 1.76-2.5", "0.74", mcl["Set life 8-18 months; LFP multiplier 1.76-2.5"]["p_lfp_cheaper"], 2)
-chk("Table 11", "Share, field 8-24 months, LFP 1.76-2.5", "0.56", mcl["Set life 8-24 months; LFP multiplier 1.76-2.5"]["p_lfp_cheaper"], 2)
-chk("Table 11", "Share, field 8-18 months, LFP 1.0-2.5", "0.86", mcl["Set life 8-18 months; LFP multiplier 1.0-2.5"]["p_lfp_cheaper"], 2)
-chk("Table 11", "Share, field 8-18 months, LFP service-life cap", "0.92",
+chk("Table S13", "Share, field 8-18 months, LFP 1.76-2.5", "0.74", mcl["Set life 8-18 months; LFP multiplier 1.76-2.5"]["p_lfp_cheaper"], 2)
+chk("Table S13", "Share, field 8-24 months, LFP 1.76-2.5", "0.56", mcl["Set life 8-24 months; LFP multiplier 1.76-2.5"]["p_lfp_cheaper"], 2)
+chk("Table S13", "Share, field 8-18 months, LFP 1.0-2.5", "0.86", mcl["Set life 8-18 months; LFP multiplier 1.0-2.5"]["p_lfp_cheaper"], 2)
+chk("Table S13", "Share, field 8-18 months, LFP service-life cap", "0.92",
     mcl["Set life 8-18 months; LFP nominal fade + 43.5-month service life"]["p_lfp_cheaper"], 2)
 det = {x["case"]: x for x in la_ev["deterministic"]}
-chk("Sec. 4.10", "Lead-acid 6.0 kWh life without derating (months)", "17.8", det["No rate/efficiency derating"]["life_mo_6.0"], 1)
-chk("Sec. 4.10", "Lead-acid 6.0 kWh life, reserve only (months)", "15.9", det["Derating 0.90 only (same 10 % reserve as LFP)"]["life_mo_6.0"], 1)
-chk("Sec. 4.10", "Lead-acid 4.8 kWh life without derating (months)", "14.3", det["No rate/efficiency derating"]["life_mo_4.8"], 1)
+chk("Supp. S10", "Lead-acid 6.0 kWh life without derating (months)", "17.8", det["No rate/efficiency derating"]["life_mo_6.0"], 1)
+chk("Supp. S10", "Lead-acid 6.0 kWh life, reserve only (months)", "15.9", det["Derating 0.90 only (same 10 % reserve as LFP)"]["life_mo_6.0"], 1)
+chk("Supp. S10", "Lead-acid 4.8 kWh life without derating (months)", "14.3", det["No rate/efficiency derating"]["life_mo_4.8"], 1)
 # ---------------------------------------------------------------- GMP audit (Supplementary Material, Section S2)
 chk("Supp. S2", "corr(cell sum, pack V)", "-0.003", gmp["corr_cellsum_packV"], 3)
 chk("Supp. S2", "KS p (current)", "0.35", gmp["current_ks_uniform_p"], 2)
@@ -387,54 +387,57 @@ chk("Sec. 4.6", "Max regret 5.5 kWh, survey (%)", "99", sz[1.76]["max_regret_pct
 p6 = {x["lfp"]: x for x in r5["pack_6kwh"]}
 chk("Sec. 4.6", "6.0 vs 5.0 kWh LCOS penalty, nominal (%)", "10", p6["nominal"]["penalty_pct"], 0)
 chk("Sec. 4.6", "6.0 vs 5.0 kWh LCOS penalty, survey (%)", "15", p6["survey-anchored"]["penalty_pct"], 0)
-chk("Sec. 4.6; Table 15", "Break-even vs 6.0 kWh, survey (months)", "23.5", p6["survey-anchored"]["be_6_mo"], 1)
+chk("Sec. 4.6; Table S14", "Break-even vs 6.0 kWh, survey (months)", "23.5", p6["survey-anchored"]["be_6_mo"], 1)
 chk("Sec. 4.6", "Break-even vs 6.0 kWh, 280 Ah (months)", "45", p6["280 Ah"]["be_6_mo"], 0)
-chk("Table 16", "Break-even vs 6.0 kWh, nominal (months)", "58", p6["nominal"]["be_6_mo"], 0)
-chk("Table 16", "6.0 kWh, 90% capacity, survey (months)", "23.8", p6["survey-anchored"]["be_6_cap90_mo"], 1)
-chk("Table 16", "6.0 kWh, 80% capacity, survey (months)", "18.5", p6["survey-anchored"]["be_6_cap80_mo"], 1)
-chk("Table 16", "6.0 kWh, 90% capacity, nominal (months)", "58", p6["nominal"]["be_6_cap90_mo"], 0)
-chk("Table 16", "6.0 kWh, 80% capacity, nominal (months)", "47", p6["nominal"]["be_6_cap80_mo"], 0)
+chk("Table S14", "Break-even vs 6.0 kWh, nominal (months)", "58", p6["nominal"]["be_6_mo"], 0)
+chk("Table S14", "6.0 kWh, 90% capacity, survey (months)", "23.8", p6["survey-anchored"]["be_6_cap90_mo"], 1)
+chk("Table S14", "6.0 kWh, 80% capacity, survey (months)", "18.5", p6["survey-anchored"]["be_6_cap80_mo"], 1)
+chk("Table S14", "6.0 kWh, 90% capacity, nominal (months)", "58", p6["nominal"]["be_6_cap90_mo"], 0)
+chk("Table S14", "6.0 kWh, 80% capacity, nominal (months)", "47", p6["nominal"]["be_6_cap80_mo"], 0)
 op = {x["case"][:10]: x for x in r5["operating_intensity"]}
 for k, la_p, sv_p, nm_p in (("365 d, 8 h", "14.8", "29.5", "81"), ("300 d, 8 h", "17.8", "28.8", "75"), ("365 d, 6 h", "19.4", "27.2", "72"),
                             ("300 d, 6 h", "23.5", "27.2", "69")):
-    chk("Table 16", f"{k}: lead-acid life (months)", la_p, op[k]["la_life_mo"], 1)
-    chk("Table 16", f"{k}: break-even, survey (months)", sv_p, op[k]["be_svy_mo"], 1)
-    chk("Table 16", f"{k}: break-even, nominal (months)", nm_p, op[k]["be_nom_mo"], 0)
+    chk("Table S14", f"{k}: lead-acid life (months)", la_p, op[k]["la_life_mo"], 1)
+    chk("Table S14", f"{k}: break-even, survey (months)", sv_p, op[k]["be_svy_mo"], 1)
+    chk("Table S14", f"{k}: break-even, nominal (months)", nm_p, op[k]["be_nom_mo"], 0)
 dm = {x["case"]: x for x in r5["domain_solar"]}
 for k, la_p, sv_p, nm_p in (("C-rate unclipped (b2 extrapolated)", "14.8", "29.8", "81"), ("solar +10 K peak", "12.9", "25.4", "76"), ("solar +15 K peak", "11.8", "22.2", "62")):
-    chk("Table 16", f"{k}: lead-acid life (months)", la_p, dm[k]["la_life_mo"], 1)
-    chk("Table 16", f"{k}: break-even, survey (months)", sv_p, dm[k]["be_svy_mo"], 1)
-    chk("Table 16", f"{k}: break-even, nominal (months)", nm_p, dm[k]["be_nom_mo"], 0)
+    chk("Table S14", f"{k}: lead-acid life (months)", la_p, dm[k]["la_life_mo"], 1)
+    chk("Table S14", f"{k}: break-even, survey (months)", sv_p, dm[k]["be_svy_mo"], 1)
+    chk("Table S14", f"{k}: break-even, nominal (months)", nm_p, dm[k]["be_nom_mo"], 0)
 k = "solar +15 K and dT_amb +2 K"
-chk("Table 16", "solar 15 K + amb 2 K: lead-acid life", "11.1", dm[k]["la_life_mo"], 1)
-chk("Table 16", "solar 15 K + amb 2 K: break-even, survey", "19.8", dm[k]["be_svy_mo"], 1)
-chk("Table 16", "solar 15 K + amb 2 K: break-even, nominal", "54", dm[k]["be_nom_mo"], 0)
+chk("Table S14", "solar 15 K + amb 2 K: lead-acid life", "11.1", dm[k]["la_life_mo"], 1)
+chk("Table S14", "solar 15 K + amb 2 K: break-even, survey", "19.8", dm[k]["be_svy_mo"], 1)
+chk("Table S14", "solar 15 K + amb 2 K: break-even, nominal", "54", dm[k]["be_nom_mo"], 0)
 s15 = dm["solar +15 K peak"]
-chk("Sec. 4.10", "Solar 15 K: scheduled nominal life (y)", "9.3", s15["life_S_nom"], 1)
-chk("Sec. 4.10", "Solar 15 K: scheduled survey life (y)", "3.3", s15["life_S_svy"], 1)
+chk("Supp. S10", "Solar 15 K: scheduled nominal life (y)", "9.3", s15["life_S_nom"], 1)
+chk("Supp. S10", "Solar 15 K: scheduled survey life (y)", "3.3", s15["life_S_svy"], 1)
 gains = [dm[kk][g] for kk in dm if kk != "base" and not kk.startswith("C-rate") for g in ("gain_nom_pct", "gain_svy_pct")]
-chk("Sec. 4.10", "Solar cases: lowest scheduling life gain (%)", "16", min(gains), 0)
-chk("Sec. 4.10", "Solar cases: highest scheduling life gain (%)", "20", max(gains), 0)
-chk("Sec. 4.10", "C-rate unclipped: change in nominal U life (%)", "1", 100 * (dm["C-rate unclipped (b2 extrapolated)"]["life_U_nom"] / dm["base"]["life_U_nom"] - 1), 0)
+chk("Supp. S10", "Solar cases: lowest scheduling life gain (%)", "16", min(gains), 0)
+chk("Supp. S10", "Solar cases: highest scheduling life gain (%)", "20", max(gains), 0)
+chk("Supp. S10", "C-rate unclipped: change in nominal U life (%)", "1", 100 * (dm["C-rate unclipped (b2 extrapolated)"]["life_U_nom"] / dm["base"]["life_U_nom"] - 1), 0)
 prc = {x["price_lfp"]: x for x in r5["lfp_price"]}
 for p_, sv, nm in ((12000, "76", None), (16000, "46", None), (32000, "18.5", "43"), (40000, "14.5", "31")):
-    chk("Table 16; Sec. 4.10", f"LFP price {p_}: break-even, survey (months)", sv, prc[p_]["be_svy_mo"], 1 if "." in sv else 0)
+    chk("Table S14; Supp. S10", f"LFP price {p_}: break-even, survey (months)", sv, prc[p_]["be_svy_mo"], 1 if "." in sv else 0)
     if nm:
-        chk("Table 16", f"LFP price {p_}: break-even, nominal (months)", nm, prc[p_]["be_nom_mo"], 0)
+        chk("Table S14", f"LFP price {p_}: break-even, nominal (months)", nm, prc[p_]["be_nom_mo"], 0)
     else:
-        manual("Table 16", f"LFP price {p_}: break-even, nominal", ">180", "NaN (beyond 15-year window)", "Correct", "")
+        manual("Table S14", f"LFP price {p_}: break-even, nominal", ">180", "NaN (beyond 15-year window)", "Correct", "")
 rl = {x["cap_true"]: x for x in r5["relabelled"]}
-chk("Table 16", "Real capacity 90%: break-even, survey (months)", "15.5", rl[0.9]["be_svy_mo"], 1)
-chk("Table 16", "Real capacity 80%: break-even, survey (months)", "1.2", rl[0.8]["be_svy_mo"], 1)
-chk("Table 16", "Real capacity 90%: break-even, nominal (months)", "45", rl[0.9]["be_nom_mo"], 0)
-chk("Table 16", "Real capacity 80%: break-even, nominal (months)", "2.1", rl[0.8]["be_nom_mo"], 1)
-chk("Sec. 4.10", "Real capacity 90%: survey life (y)", "2.1", rl[0.9]["life_svy"], 1)
+chk("Table S14", "Real capacity 90%: break-even, survey (months)", "15.5", rl[0.9]["be_svy_mo"], 1)
+chk("Table S14", "Real capacity 80%: break-even, survey (months)", "1.2", rl[0.8]["be_svy_mo"], 1)
+chk("Table S14", "Real capacity 90%: break-even, nominal (months)", "45", rl[0.9]["be_nom_mo"], 0)
+chk("Table S14", "Real capacity 80%: break-even, nominal (months)", "2.1", rl[0.8]["be_nom_mo"], 1)
+chk("Supp. S10", "Real capacity 90%: survey life (y)", "2.1", rl[0.9]["life_svy"], 1)
 ex = {(x["la_life_mo"], x["lfp"]): x["extra_tk_per_year"] / 1000 for x in r5["extra_cost_breakeven"]}
 for mo, sv, nm in ((12, "38", "55"), (18, "17", "33"), (24, "6", "22")):
     chk("Sec. 4.5", f"LFP-only cost allowance vs {mo}-month sets, survey (kTk/y)", sv, ex[(mo, "survey-anchored")], 0)
     chk("Sec. 4.5", f"LFP-only cost allowance vs {mo}-month sets, nominal (kTk/y)", nm, ex[(mo, "nominal")], 0)
 dc = r5["driver_cash"]; cr = {(x["la_life_mo"], x["lfp_finance"]): x for x in dc["rows"]}
 chk("Sec. 4.5; Sec. 5", "LFP pack + charger (kTk)", "118.6", dc["lfp_pack_and_charger"] / 1000, 1)
+chk("Abstract; Sec. 4.5; Concl. 1", "Up-front cost ratio, LFP pack + charger / lead-acid set", "1.65", dc["lfp_pack_and_charger"] / dc["la_set"], 2)
+chk("Abstract; Table 5; Sec. 4.5", "Lowest listed LFP price per kWh (Tk 85,000 / 5.12 kWh)", "16600", 85000 / 5.12, -2)
+chk("Abstract; Table 5; Sec. 4.5", "Highest listed LFP price per kWh (Tk 110,000 / 4.8 kWh)", "22900", 110000 / 4.8, -2)
 chk("Sec. 4.5", "Cash crossover vs 12-month sets (month)", "12", cr[(12, "cash")]["crossover_month"], 0)
 chk("Sec. 4.5", "Cash crossover vs 18-month sets (month)", "18", cr[(18, "cash")]["crossover_month"], 0)
 chk("Sec. 4.5", "10-y saving vs 18-month sets (kTk)", "159", cr[(18, "cash")]["saving_10y"] / 1000, 0)

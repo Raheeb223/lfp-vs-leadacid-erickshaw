@@ -1,6 +1,6 @@
 """Step 3: equivalent-circuit (Thevenin) model of an LFP/graphite cell, identified on the
 CALCE A123 APR18650M1A data. OCV from the C/20 test; R0-R1C1 (and R0-2RC for
-comparison) fitted on the DST profile and validated on held-out US06 and FUDS profiles.
+comparison) fitted on the DST profile and tested on held-out US06 and FUDS profiles.
 """
 import os, glob
 import numpy as np, pandas as pd

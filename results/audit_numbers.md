@@ -19,17 +19,17 @@
 | Sec. 3.2; Table 6 | Cycle fit RMSE (pp) | 1.61 | 1.6141 | -0.0041 | Correct |  |
 | Sec. 3.2; Table 6 | Cycle fit R2 | 0.950 | 0.95037 | -0.00037 | Correct |  |
 | Sec. 2.2 | Usable bootstrap resamples | 351 | 351.00 | +0.00 | Correct |  |
-| Table 5 | E_a,c (kJ/mol) | 28.4 | 28.411 | -0.011 | Correct |  |
-| Table 5 | z_c | 0.482 | 0.48167 | +0.00033 | Correct |  |
-| Table 5 | s1 | 2.37 | 2.3708 | -0.0008 | Correct |  |
-| Table 5 | s2 | 0.70 | 0.7004 | -0.0004 | Correct |  |
-| Table 5 | ln b0 | -8.33 | -8.3322 | +0.0022 | Correct |  |
-| Table 5 | E_a,y (kJ/mol) | 2.5 | 2.480 | +0.020 | Correct |  |
-| Table 5 | b1 | -0.08 | -0.0754 | -0.0046 | Correct |  |
-| Table 5 | b2 | 0.35 | 0.3508 | -0.0008 | Correct |  |
-| Table 5 | z_y | 0.713 | 0.71320 | -0.00020 | Correct |  |
-| Table 5 | z_c bootstrap lower | 0.437 | 0.43742 | -0.00042 | Correct |  |
-| Table 5 | z_c bootstrap upper | 0.564 | 0.56408 | -0.00008 | Correct |  |
+| Table S9 | E_a,c (kJ/mol) | 28.4 | 28.411 | -0.011 | Correct |  |
+| Table S9 | z_c | 0.482 | 0.48167 | +0.00033 | Correct |  |
+| Table S9 | s1 | 2.37 | 2.3708 | -0.0008 | Correct |  |
+| Table S9 | s2 | 0.70 | 0.7004 | -0.0004 | Correct |  |
+| Table S9 | ln b0 | -8.33 | -8.3322 | +0.0022 | Correct |  |
+| Table S9 | E_a,y (kJ/mol) | 2.5 | 2.480 | +0.020 | Correct |  |
+| Table S9 | b1 | -0.08 | -0.0754 | -0.0046 | Correct |  |
+| Table S9 | b2 | 0.35 | 0.3508 | -0.0008 | Correct |  |
+| Table S9 | z_y | 0.713 | 0.71320 | -0.00020 | Correct |  |
+| Table S9 | z_c bootstrap lower | 0.437 | 0.43742 | -0.00042 | Correct |  |
+| Table S9 | z_c bootstrap upper | 0.564 | 0.56408 | -0.00008 | Correct |  |
 | Sec. 3.2 | Calendar CV: all 0-40 degC TPs <= 1.0 pp except 25 degC/100 % SOC | <= 1.0 pp | max 0.99 pp (TP_40°C,0%SOC) |  | Correct |  |
 | Sec. 3.2 | Cycle CV: TPs within 1.2 pp (count of 10) | 8 | 8.00 | +0.00 | Correct |  |
 | Sec. 3.2; Table 6 | Cycle CV, 40 % DoD TP RMSE (pp) | 6.3 | 6.329 | -0.029 | Correct |  |
@@ -126,10 +126,10 @@
 | Sec. 3.6 | Daily station energy, lead-acid (kWh) | 252 | 252.14 | -0.14 | Correct |  |
 | Sec. 4.7 | Station peaks reduction (%) | 56 | 55.68 | +0.32 | Correct |  |
 | Sec. 4.7 | Two-stage station peak (kW) | 57 | 56.89 | +0.11 | Correct |  |
-| Table 10 | Best LCOS, nominal, SOC cap 0.8, uncontrolled | 30.8 | 30.831 | -0.031 | Correct |  |
-| Table 10 | Best LCOS, nominal, SOC cap 0.8, scheduled | 30.4 | 30.382 | +0.018 | Correct |  |
-| Table 10 | Best LCOS, nominal, SOC cap 1.0, scheduled | 27.5 | 27.500 | -0.000 | Correct |  |
-| Table 10 | Best LCOS, survey-anchored, no cap, scheduled | 39.7 | 39.711 | -0.011 | Correct |  |
+| Table S11 | Best LCOS, nominal, SOC cap 0.8, scheduled | 30.4 | 30.382 | +0.018 | Correct |  |
+| Table S11 | Best LCOS, nominal, SOC cap 1.0, scheduled | 27.5 | 27.500 | -0.000 | Correct |  |
+| Table S11 | Best LCOS, nominal, SOC cap 0.8, uncontrolled | 30.8 | 30.831 | -0.031 | Correct |  |
+| Table S11 | Best LCOS, survey-anchored, no cap, scheduled | 39.7 | 39.711 | -0.011 | Correct |  |
 | Sec. 4.7 | Two-stage life gain median (%) | 18 | 17.59 | +0.41 | Correct |  |
 | Sec. 4.7 | Two-stage LCOS gain median (%) | 8 | 8.04 | -0.04 | Correct |  |
 | Sec. 4.7 | Scheduled LCOS gain median (%) | 10 | 9.92 | +0.08 | Correct |  |
@@ -138,40 +138,40 @@
 | Sec. 4.7 | Scheduled life gain, nominal cells (%) | 21 | 20.70 | +0.30 | Correct |  |
 | Sec. 4.7 | Scheduled LCOS gain, nominal cells (%) | 5 | 5.02 | -0.02 | Correct |  |
 | Sec. 4.7 | Share of samples where scheduled is no worse | 1.00 | 1.0000 | +0.0000 | Correct |  |
-| Abstract; Table 9; Fig. 14 | Break-even set life, nominal (x1.00), scheduled, median (months) | 58 | 58.15 | -0.15 | Correct |  |
-| Abstract; Table 9; Fig. 14 | Break-even set life, nominal (x1.00), scheduled, 2.5 % (months) | 28 | 27.69 | +0.31 | Correct |  |
-| Abstract; Table 9; Fig. 14 | Break-even set life, nominal (x1.00), scheduled, 97.5 % (months) | 158 | 158.27 | -0.27 | Correct |  |
-| Abstract; Table 9; Fig. 14 | Break-even set life, 280 Ah cell (x1.19), scheduled, median (months) | 46 | 45.69 | +0.31 | Correct |  |
-| Abstract; Table 9; Fig. 14 | Break-even set life, 280 Ah cell (x1.19), scheduled, 2.5 % (months) | 22 | 21.69 | +0.31 | Correct |  |
-| Abstract; Table 9; Fig. 14 | Break-even set life, 280 Ah cell (x1.19), scheduled, 97.5 % (months) | 116 | 115.85 | +0.15 | Correct |  |
-| Abstract; Table 9; Fig. 14 | Break-even set life, Sadil cells (x1.61), scheduled, median (months) | 29 | 28.62 | +0.38 | Correct |  |
-| Abstract; Table 9; Fig. 14 | Break-even set life, Sadil cells (x1.61), scheduled, 2.5 % (months) | 15 | 14.77 | +0.23 | Correct |  |
-| Abstract; Table 9; Fig. 14 | Break-even set life, Sadil cells (x1.61), scheduled, 97.5 % (months) | 66 | 65.78 | +0.22 | Correct |  |
-| Abstract; Table 9; Fig. 14 | Break-even set life, field-anchored (x1.76), scheduled, median (months) | 24 | 24.23 | -0.23 | Correct |  |
-| Abstract; Table 9; Fig. 14 | Break-even set life, field-anchored (x1.76), scheduled, 2.5 % (months) | 13 | 12.69 | +0.31 | Correct |  |
-| Abstract; Table 9; Fig. 14 | Break-even set life, field-anchored (x1.76), scheduled, 97.5 % (months) | 52 | 51.69 | +0.31 | Correct |  |
-| Abstract; Table 9; Fig. 14 | Break-even set life, poor (x2.50), scheduled, median (months) | 13 | 12.92 | +0.08 | Correct |  |
-| Abstract; Table 9; Fig. 14 | Break-even set life, poor (x2.50), scheduled, 2.5 % (months) | 7 | 6.92 | +0.08 | Correct |  |
-| Abstract; Table 9; Fig. 14 | Break-even set life, poor (x2.50), scheduled, 97.5 % (months) | 26 | 25.62 | +0.38 | Correct |  |
-| Abstract; Table 9; Fig. 14 | Break-even set life, nominal fade, 43.5-month service life, scheduled, median (months) | 23 | 22.85 | +0.15 | Correct |  |
-| Abstract; Table 9; Fig. 14 | Break-even set life, nominal fade, 43.5-month service life, scheduled, 2.5 % (months) | 13 | 12.69 | +0.31 | Correct |  |
-| Abstract; Table 9; Fig. 14 | Break-even set life, nominal fade, 43.5-month service life, scheduled, 97.5 % (months) | 48 | 48.47 | -0.47 | Correct |  |
-| Abstract; Table 9; Fig. 14 | Break-even set life, field-anchored (x1.76), uncontrolled, median (months) | 19 | 19.38 | -0.38 | Correct |  |
-| Abstract; Table 9; Fig. 14 | Break-even set life, field-anchored (x1.76), uncontrolled, 2.5 % (months) | 10 | 9.92 | +0.08 | Correct |  |
-| Abstract; Table 9; Fig. 14 | Break-even set life, field-anchored (x1.76), uncontrolled, 97.5 % (months) | 42 | 42.24 | -0.24 | Correct |  |
-| Abstract; Table 9; Fig. 14 | Break-even set life, nominal (x1.00), uncontrolled, median (months) | 51 | 51.46 | -0.46 | Correct |  |
-| Abstract; Table 9; Fig. 14 | Break-even set life, nominal (x1.00), uncontrolled, 2.5 % (months) | 23 | 23.08 | -0.08 | Correct |  |
-| Abstract; Table 9; Fig. 14 | Break-even set life, nominal (x1.00), uncontrolled, 97.5 % (months) | 144 | 144.00 | +0.00 | Correct |  |
-| Abstract; Table 9; Fig. 14 | Break-even set life, field-anchored (x1.76), scheduled, r = 0.40, median (months) | 19 | 18.69 | +0.31 | Correct |  |
-| Abstract; Table 9; Fig. 14 | Break-even set life, field-anchored (x1.76), scheduled, r = 0.40, 2.5 % (months) | 9 | 9.23 | -0.23 | Correct |  |
-| Abstract; Table 9; Fig. 14 | Break-even set life, field-anchored (x1.76), scheduled, r = 0.40, 97.5 % (months) | 50 | 50.08 | -0.08 | Correct |  |
-| Abstract; Table 9; Fig. 14 | Break-even set life, nominal (x1.00), scheduled, r = 0.40, median (months) | 28 | 27.69 | +0.31 | Correct |  |
-| Abstract; Table 9; Fig. 14 | Break-even set life, nominal (x1.00), scheduled, r = 0.40, 2.5 % (months) | 13 | 13.38 | -0.38 | Correct |  |
-| Abstract; Table 9; Fig. 14 | Break-even set life, nominal (x1.00), scheduled, r = 0.40, 97.5 % (months) | 88 | 87.90 | +0.10 | Correct |  |
-| Table 9 | Nominal cells: share beyond 15-year window (%) | 8.8 | 8.800 | +0.000 | Correct |  |
-| Sec. 4.10 | Deterministic break-even, survey-anchored, 7 days (months) | 29.5 | 29.538 | -0.038 | Correct |  |
-| Sec. 4.10 | Deterministic break-even, survey-anchored, 6 days (months) | 28.8 | 28.846 | -0.046 | Correct |  |
-| Sec. 4.10 | Lead-acid life at 6 days/week (months) | 17 | 17.08 | -0.08 | Correct |  |
+| Abstract; Table 8; Fig. S12 | Break-even set life, nominal (x1.00), scheduled, median (months) | 58 | 58.15 | -0.15 | Correct |  |
+| Abstract; Table 8; Fig. S12 | Break-even set life, nominal (x1.00), scheduled, 2.5 % (months) | 28 | 27.69 | +0.31 | Correct |  |
+| Abstract; Table 8; Fig. S12 | Break-even set life, nominal (x1.00), scheduled, 97.5 % (months) | 158 | 158.27 | -0.27 | Correct |  |
+| Abstract; Table 8; Fig. S12 | Break-even set life, 280 Ah cell (x1.19), scheduled, median (months) | 46 | 45.69 | +0.31 | Correct |  |
+| Abstract; Table 8; Fig. S12 | Break-even set life, 280 Ah cell (x1.19), scheduled, 2.5 % (months) | 22 | 21.69 | +0.31 | Correct |  |
+| Abstract; Table 8; Fig. S12 | Break-even set life, 280 Ah cell (x1.19), scheduled, 97.5 % (months) | 116 | 115.85 | +0.15 | Correct |  |
+| Abstract; Table 8; Fig. S12 | Break-even set life, Sadil cells (x1.61), scheduled, median (months) | 29 | 28.62 | +0.38 | Correct |  |
+| Abstract; Table 8; Fig. S12 | Break-even set life, Sadil cells (x1.61), scheduled, 2.5 % (months) | 15 | 14.77 | +0.23 | Correct |  |
+| Abstract; Table 8; Fig. S12 | Break-even set life, Sadil cells (x1.61), scheduled, 97.5 % (months) | 66 | 65.78 | +0.22 | Correct |  |
+| Abstract; Table 8; Fig. S12 | Break-even set life, field-anchored (x1.76), scheduled, median (months) | 24 | 24.23 | -0.23 | Correct |  |
+| Abstract; Table 8; Fig. S12 | Break-even set life, field-anchored (x1.76), scheduled, 2.5 % (months) | 13 | 12.69 | +0.31 | Correct |  |
+| Abstract; Table 8; Fig. S12 | Break-even set life, field-anchored (x1.76), scheduled, 97.5 % (months) | 52 | 51.69 | +0.31 | Correct |  |
+| Abstract; Table 8; Fig. S12 | Break-even set life, poor (x2.50), scheduled, median (months) | 13 | 12.92 | +0.08 | Correct |  |
+| Abstract; Table 8; Fig. S12 | Break-even set life, poor (x2.50), scheduled, 2.5 % (months) | 7 | 6.92 | +0.08 | Correct |  |
+| Abstract; Table 8; Fig. S12 | Break-even set life, poor (x2.50), scheduled, 97.5 % (months) | 26 | 25.62 | +0.38 | Correct |  |
+| Abstract; Table 8; Fig. S12 | Break-even set life, nominal fade, 43.5-month service life, scheduled, median (months) | 23 | 22.85 | +0.15 | Correct |  |
+| Abstract; Table 8; Fig. S12 | Break-even set life, nominal fade, 43.5-month service life, scheduled, 2.5 % (months) | 13 | 12.69 | +0.31 | Correct |  |
+| Abstract; Table 8; Fig. S12 | Break-even set life, nominal fade, 43.5-month service life, scheduled, 97.5 % (months) | 48 | 48.47 | -0.47 | Correct |  |
+| Abstract; Table 8; Fig. S12 | Break-even set life, field-anchored (x1.76), uncontrolled, median (months) | 19 | 19.38 | -0.38 | Correct |  |
+| Abstract; Table 8; Fig. S12 | Break-even set life, field-anchored (x1.76), uncontrolled, 2.5 % (months) | 10 | 9.92 | +0.08 | Correct |  |
+| Abstract; Table 8; Fig. S12 | Break-even set life, field-anchored (x1.76), uncontrolled, 97.5 % (months) | 42 | 42.24 | -0.24 | Correct |  |
+| Abstract; Table 8; Fig. S12 | Break-even set life, nominal (x1.00), uncontrolled, median (months) | 51 | 51.46 | -0.46 | Correct |  |
+| Abstract; Table 8; Fig. S12 | Break-even set life, nominal (x1.00), uncontrolled, 2.5 % (months) | 23 | 23.08 | -0.08 | Correct |  |
+| Abstract; Table 8; Fig. S12 | Break-even set life, nominal (x1.00), uncontrolled, 97.5 % (months) | 144 | 144.00 | +0.00 | Correct |  |
+| Abstract; Table 8; Fig. S12 | Break-even set life, field-anchored (x1.76), scheduled, r = 0.40, median (months) | 19 | 18.69 | +0.31 | Correct |  |
+| Abstract; Table 8; Fig. S12 | Break-even set life, field-anchored (x1.76), scheduled, r = 0.40, 2.5 % (months) | 9 | 9.23 | -0.23 | Correct |  |
+| Abstract; Table 8; Fig. S12 | Break-even set life, field-anchored (x1.76), scheduled, r = 0.40, 97.5 % (months) | 50 | 50.08 | -0.08 | Correct |  |
+| Abstract; Table 8; Fig. S12 | Break-even set life, nominal (x1.00), scheduled, r = 0.40, median (months) | 28 | 27.69 | +0.31 | Correct |  |
+| Abstract; Table 8; Fig. S12 | Break-even set life, nominal (x1.00), scheduled, r = 0.40, 2.5 % (months) | 13 | 13.38 | -0.38 | Correct |  |
+| Abstract; Table 8; Fig. S12 | Break-even set life, nominal (x1.00), scheduled, r = 0.40, 97.5 % (months) | 88 | 87.90 | +0.10 | Correct |  |
+| Table 8 | Nominal cells: share beyond 15-year window (%) | 8.8 | 8.800 | +0.000 | Correct |  |
+| Supp. S10 | Deterministic break-even, survey-anchored, 7 days (months) | 29.5 | 29.538 | -0.038 | Correct |  |
+| Supp. S10 | Deterministic break-even, survey-anchored, 6 days (months) | 28.8 | 28.846 | -0.046 | Correct |  |
+| Supp. S10 | Lead-acid life at 6 days/week (months) | 17 | 17.08 | -0.08 | Correct |  |
 | Sec. 4.7 | b1 at which a lower DoD limit becomes optimal, survey-anchored | 5 | 5.00 | +0.00 | Correct |  |
 | Sec. 4.7 | b1 bootstrap upper 95 % | 0.84 | 0.8366 | +0.0034 | Correct |  |
 | Sec. 4.7 | Nominal cells: no lower DoD limit optimal up to b1 = 6 | > 6 | None |  | Correct |  |
@@ -179,46 +179,46 @@
 | Sec. 4.9 | S_T (set-life parameterisation) cell_mult | 0.28 | 0.2810 | -0.0010 | Correct |  |
 | Sec. 4.9 | S_T (set-life parameterisation) price_la | 0.17 | 0.1707 | -0.0007 | Correct |  |
 | Sec. 4.9 | S_T (set-life parameterisation) price_lfp | 0.10 | 0.1049 | -0.0049 | Correct |  |
-| Table 8 | Lead-acid life median (months) | 21 | 21.23 | -0.23 | Correct |  |
-| Table 8 | Lead-acid life 2.5 % (months) | 8 | 8.08 | -0.08 | Correct |  |
-| Table 8 | Lead-acid life 97.5 % (months) | 36 | 36.23 | -0.23 | Correct |  |
-| Abstract; Table 8 | LFP life (scheduled) median (y) | 4.3 | 4.269 | +0.031 | Correct |  |
-| Abstract; Table 8 | LFP life (scheduled) 2.5 % | 2.2 | 2.173 | +0.027 | Correct |  |
-| Abstract; Table 8 | LFP life (scheduled) 97.5 % | 10.9 | 10.944 | -0.044 | Correct |  |
-| Table 8 | LFP life (uncontrolled) median (y) | 3.4 | 3.442 | -0.042 | Correct |  |
-| Table 8 | LFP life nominal cells (y) | 11.5 | 11.500 | +0.000 | Correct |  |
-| Table 8 | Lead-acid LCOS median | 47.3 | 47.295 | +0.005 | Correct |  |
-| Table 8 | LFP LCOS median (scheduled) | 42.9 | 42.935 | -0.035 | Correct |  |
-| Table 8 | Cost per km LA median | 1.91 | 1.9053 | +0.0047 | Correct |  |
-| Table 8 | Cost per km LFP median | 1.69 | 1.6910 | -0.0010 | Correct |  |
-| Sec. 4.9; Table 11 | Share of samples with LFP cheaper (model-only) | 0.62 | 0.6238 | -0.0038 | Correct |  |
-| Abstract; Table 8 | Scheduled life gain median (%) | 23 | 22.53 | +0.47 | Correct |  |
-| Abstract; Table 8 | Scheduled life gain 2.5 % (%) | 11 | 10.66 | +0.34 | Correct |  |
-| Abstract; Table 8 | Scheduled life gain 97.5 % (%) | 45 | 44.57 | +0.43 | Correct |  |
+| Table 10 | Lead-acid life median (months) | 21 | 21.23 | -0.23 | Correct |  |
+| Table 10 | Lead-acid life 2.5 % (months) | 8 | 8.08 | -0.08 | Correct |  |
+| Table 10 | Lead-acid life 97.5 % (months) | 36 | 36.23 | -0.23 | Correct |  |
+| Abstract; Table 10 | LFP life (scheduled) median (y) | 4.3 | 4.269 | +0.031 | Correct |  |
+| Abstract; Table 10 | LFP life (scheduled) 2.5 % | 2.2 | 2.173 | +0.027 | Correct |  |
+| Abstract; Table 10 | LFP life (scheduled) 97.5 % | 10.9 | 10.944 | -0.044 | Correct |  |
+| Table 10 | LFP life (uncontrolled) median (y) | 3.4 | 3.442 | -0.042 | Correct |  |
+| Table 10 | LFP life nominal cells (y) | 11.5 | 11.500 | +0.000 | Correct |  |
+| Table 10 | Lead-acid LCOS median | 47.3 | 47.295 | +0.005 | Correct |  |
+| Table 10 | LFP LCOS median (scheduled) | 42.9 | 42.935 | -0.035 | Correct |  |
+| Table 10 | Cost per km LA median | 1.91 | 1.9053 | +0.0047 | Correct |  |
+| Table 10 | Cost per km LFP median | 1.69 | 1.6910 | -0.0010 | Correct |  |
+| Sec. 4.9; Table S13 | Share of samples with LFP cheaper (model-only) | 0.62 | 0.6238 | -0.0038 | Correct |  |
+| Abstract; Table 10 | Scheduled life gain median (%) | 23 | 22.53 | +0.47 | Correct |  |
+| Abstract; Table 10 | Scheduled life gain 2.5 % (%) | 11 | 10.66 | +0.34 | Correct |  |
+| Abstract; Table 10 | Scheduled life gain 97.5 % (%) | 45 | 44.57 | +0.43 | Correct |  |
 | Sec. 3.7 | Sobol model runs | 16384 | 16384.00 | +0.00 | Correct |  |
 | Sec. 4.9 | S_T(LCOS difference) N100 | 0.55 | 0.5482 | +0.0018 | Correct |  |
 | Sec. 4.9 | S_T(LCOS difference) cell_mult | 0.24 | 0.2433 | -0.0033 | Correct |  |
 | Sec. 4.9 | S_T(LCOS difference) price_la | 0.11 | 0.1105 | -0.0005 | Correct |  |
 | Sec. 4.9 | S_T(LCOS difference) price_lfp | 0.09 | 0.0909 | -0.0009 | Correct |  |
-| Table 11 | Share LFP cheaper, model, r = 0.25 | 0.55 | 0.5487 | +0.0013 | Correct |  |
-| Table 11 | Share LFP cheaper, model, r = 0.4 | 0.46 | 0.4585 | +0.0015 | Correct |  |
-| Table 11 | Share LFP cheaper, model, r = 0.6 | 0.35 | 0.3453 | +0.0047 | Correct |  |
-| Table 11 | Share LFP cheaper, lead-acid reserve 0.90 only | 0.57 | 0.5715 | -0.0015 | Correct |  |
-| Table 11 | Share LFP cheaper, both designs re-optimised | 0.63 | 0.6270 | +0.0030 | Correct |  |
-| Table 11 | Share LFP cheaper, LFP design re-optimised | 0.64 | 0.6375 | +0.0025 | Correct |  |
+| Table S13 | Share LFP cheaper, model, r = 0.25 | 0.55 | 0.5487 | +0.0013 | Correct |  |
+| Table S13 | Share LFP cheaper, model, r = 0.4 | 0.46 | 0.4585 | +0.0015 | Correct |  |
+| Table S13 | Share LFP cheaper, model, r = 0.6 | 0.35 | 0.3453 | +0.0047 | Correct |  |
+| Table S13 | Share LFP cheaper, lead-acid reserve 0.90 only | 0.57 | 0.5715 | -0.0015 | Correct |  |
+| Table S13 | Share LFP cheaper, both designs re-optimised | 0.63 | 0.6270 | +0.0030 | Correct |  |
+| Table S13 | Share LFP cheaper, LFP design re-optimised | 0.64 | 0.6375 | +0.0025 | Correct |  |
 | Sec. 4.7 | DoD 80 % penalty, nominal, median (%) | 6.3 | 6.325 | -0.025 | Correct |  |
 | Sec. 4.7 | DoD 80 % penalty, survey-anchored, median (%) | 9.3 | 9.275 | +0.025 | Correct |  |
-| Table 13 | Implied N100, 6.0 kWh, 8 months | 220 | 220.00 | +0.00 | Correct |  |
-| Table 13 | Implied N100, 6.0 kWh, 12 months | 330 | 330.00 | +0.00 | Correct |  |
-| Table 13 | Implied N100, 6.0 kWh, 18 months | 490 | 490.00 | +0.00 | Correct |  |
-| Table 13 | Implied N100, 6.0 kWh, 24 months | 660 | 660.00 | +0.00 | Correct |  |
-| Table 11 | Share, field 8-18 months, LFP 1.76-2.5 | 0.74 | 0.7365 | +0.0035 | Correct |  |
-| Table 11 | Share, field 8-24 months, LFP 1.76-2.5 | 0.56 | 0.5597 | +0.0003 | Correct |  |
-| Table 11 | Share, field 8-18 months, LFP 1.0-2.5 | 0.86 | 0.8572 | +0.0028 | Correct |  |
-| Table 11 | Share, field 8-18 months, LFP service-life cap | 0.92 | 0.9227 | -0.0027 | Correct |  |
-| Sec. 4.10 | Lead-acid 6.0 kWh life without derating (months) | 17.8 | 17.769 | +0.031 | Correct |  |
-| Sec. 4.10 | Lead-acid 6.0 kWh life, reserve only (months) | 15.9 | 15.923 | -0.023 | Correct |  |
-| Sec. 4.10 | Lead-acid 4.8 kWh life without derating (months) | 14.3 | 14.308 | -0.008 | Correct |  |
+| Table 9 | Implied N100, 6.0 kWh, 8 months | 220 | 220.00 | +0.00 | Correct |  |
+| Table 9 | Implied N100, 6.0 kWh, 12 months | 330 | 330.00 | +0.00 | Correct |  |
+| Table 9 | Implied N100, 6.0 kWh, 18 months | 490 | 490.00 | +0.00 | Correct |  |
+| Table 9 | Implied N100, 6.0 kWh, 24 months | 660 | 660.00 | +0.00 | Correct |  |
+| Table S13 | Share, field 8-18 months, LFP 1.76-2.5 | 0.74 | 0.7365 | +0.0035 | Correct |  |
+| Table S13 | Share, field 8-24 months, LFP 1.76-2.5 | 0.56 | 0.5597 | +0.0003 | Correct |  |
+| Table S13 | Share, field 8-18 months, LFP 1.0-2.5 | 0.86 | 0.8572 | +0.0028 | Correct |  |
+| Table S13 | Share, field 8-18 months, LFP service-life cap | 0.92 | 0.9227 | -0.0027 | Correct |  |
+| Supp. S10 | Lead-acid 6.0 kWh life without derating (months) | 17.8 | 17.769 | +0.031 | Correct |  |
+| Supp. S10 | Lead-acid 6.0 kWh life, reserve only (months) | 15.9 | 15.923 | -0.023 | Correct |  |
+| Supp. S10 | Lead-acid 4.8 kWh life without derating (months) | 14.3 | 14.308 | -0.008 | Correct |  |
 | Supp. S2 | corr(cell sum, pack V) | -0.003 | -0.00285 | -0.00015 | Correct |  |
 | Supp. S2 | KS p (current) | 0.35 | 0.3491 | +0.0009 | Correct |  |
 | Supp. S2 | Shapiro p (temperature) | 0.60 | 0.5986 | +0.0014 | Correct |  |
@@ -299,55 +299,55 @@
 | Sec. 4.6 | Max regret 5.5 kWh, survey (%) | 99 | 98.63 | +0.37 | Correct |  |
 | Sec. 4.6 | 6.0 vs 5.0 kWh LCOS penalty, nominal (%) | 10 | 10.15 | -0.15 | Correct |  |
 | Sec. 4.6 | 6.0 vs 5.0 kWh LCOS penalty, survey (%) | 15 | 14.52 | +0.48 | Correct |  |
-| Sec. 4.6; Table 15 | Break-even vs 6.0 kWh, survey (months) | 23.5 | 23.538 | -0.038 | Correct |  |
+| Sec. 4.6; Table S14 | Break-even vs 6.0 kWh, survey (months) | 23.5 | 23.538 | -0.038 | Correct |  |
 | Sec. 4.6 | Break-even vs 6.0 kWh, 280 Ah (months) | 45 | 44.77 | +0.23 | Correct |  |
-| Table 16 | Break-even vs 6.0 kWh, nominal (months) | 58 | 58.38 | -0.38 | Correct |  |
-| Table 16 | 6.0 kWh, 90% capacity, survey (months) | 23.8 | 23.769 | +0.031 | Correct |  |
-| Table 16 | 6.0 kWh, 80% capacity, survey (months) | 18.5 | 18.462 | +0.038 | Correct |  |
-| Table 16 | 6.0 kWh, 90% capacity, nominal (months) | 58 | 58.38 | -0.38 | Correct |  |
-| Table 16 | 6.0 kWh, 80% capacity, nominal (months) | 47 | 46.62 | +0.38 | Correct |  |
-| Table 16 | 365 d, 8 h: lead-acid life (months) | 14.8 | 14.769 | +0.031 | Correct |  |
-| Table 16 | 365 d, 8 h: break-even, survey (months) | 29.5 | 29.538 | -0.038 | Correct |  |
-| Table 16 | 365 d, 8 h: break-even, nominal (months) | 81 | 80.54 | +0.46 | Correct |  |
-| Table 16 | 300 d, 8 h: lead-acid life (months) | 17.8 | 17.769 | +0.031 | Correct |  |
-| Table 16 | 300 d, 8 h: break-even, survey (months) | 28.8 | 28.846 | -0.046 | Correct |  |
-| Table 16 | 300 d, 8 h: break-even, nominal (months) | 75 | 75.23 | -0.23 | Correct |  |
-| Table 16 | 365 d, 6 h: lead-acid life (months) | 19.4 | 19.385 | +0.015 | Correct |  |
-| Table 16 | 365 d, 6 h: break-even, survey (months) | 27.2 | 27.231 | -0.031 | Correct |  |
-| Table 16 | 365 d, 6 h: break-even, nominal (months) | 72 | 71.77 | +0.23 | Correct |  |
-| Table 16 | 300 d, 6 h: lead-acid life (months) | 23.5 | 23.538 | -0.038 | Correct |  |
-| Table 16 | 300 d, 6 h: break-even, survey (months) | 27.2 | 27.231 | -0.031 | Correct |  |
-| Table 16 | 300 d, 6 h: break-even, nominal (months) | 69 | 68.54 | +0.46 | Correct |  |
-| Table 16 | C-rate unclipped (b2 extrapolated): lead-acid life (months) | 14.8 | 14.769 | +0.031 | Correct |  |
-| Table 16 | C-rate unclipped (b2 extrapolated): break-even, survey (months) | 29.8 | 29.769 | +0.031 | Correct |  |
-| Table 16 | C-rate unclipped (b2 extrapolated): break-even, nominal (months) | 81 | 81.00 | +0.00 | Correct |  |
-| Table 16 | solar +10 K peak: lead-acid life (months) | 12.9 | 12.923 | -0.023 | Correct |  |
-| Table 16 | solar +10 K peak: break-even, survey (months) | 25.4 | 25.385 | +0.015 | Correct |  |
-| Table 16 | solar +10 K peak: break-even, nominal (months) | 76 | 76.38 | -0.38 | Correct |  |
-| Table 16 | solar +15 K peak: lead-acid life (months) | 11.8 | 11.769 | +0.031 | Correct |  |
-| Table 16 | solar +15 K peak: break-even, survey (months) | 22.2 | 22.154 | +0.046 | Correct |  |
-| Table 16 | solar +15 K peak: break-even, nominal (months) | 62 | 62.31 | -0.31 | Correct |  |
-| Table 16 | solar 15 K + amb 2 K: lead-acid life | 11.1 | 11.077 | +0.023 | Correct |  |
-| Table 16 | solar 15 K + amb 2 K: break-even, survey | 19.8 | 19.846 | -0.046 | Correct |  |
-| Table 16 | solar 15 K + amb 2 K: break-even, nominal | 54 | 54.23 | -0.23 | Correct |  |
-| Sec. 4.10 | Solar 15 K: scheduled nominal life (y) | 9.3 | 9.288 | +0.012 | Correct |  |
-| Sec. 4.10 | Solar 15 K: scheduled survey life (y) | 3.3 | 3.288 | +0.012 | Correct |  |
-| Sec. 4.10 | Solar cases: lowest scheduling life gain (%) | 16 | 16.28 | -0.28 | Correct |  |
-| Sec. 4.10 | Solar cases: highest scheduling life gain (%) | 20 | 20.42 | -0.42 | Correct |  |
-| Sec. 4.10 | C-rate unclipped: change in nominal U life (%) | 1 | 0.93 | +0.07 | Correct |  |
-| Table 16; Sec. 4.10 | LFP price 12000: break-even, survey (months) | 76 | 75.92 | +0.08 | Correct |  |
-| Table 16 | LFP price 12000: break-even, nominal | >180 | NaN (beyond 15-year window) |  | Correct |  |
-| Table 16; Sec. 4.10 | LFP price 16000: break-even, survey (months) | 46 | 46.15 | -0.15 | Correct |  |
-| Table 16 | LFP price 16000: break-even, nominal | >180 | NaN (beyond 15-year window) |  | Correct |  |
-| Table 16; Sec. 4.10 | LFP price 32000: break-even, survey (months) | 18.5 | 18.462 | +0.038 | Correct |  |
-| Table 16 | LFP price 32000: break-even, nominal (months) | 43 | 42.92 | +0.08 | Correct |  |
-| Table 16; Sec. 4.10 | LFP price 40000: break-even, survey (months) | 14.5 | 14.538 | -0.038 | Correct |  |
-| Table 16 | LFP price 40000: break-even, nominal (months) | 31 | 31.38 | -0.38 | Correct |  |
-| Table 16 | Real capacity 90%: break-even, survey (months) | 15.5 | 15.462 | +0.038 | Correct |  |
-| Table 16 | Real capacity 80%: break-even, survey (months) | 1.2 | 1.154 | +0.046 | Correct |  |
-| Table 16 | Real capacity 90%: break-even, nominal (months) | 45 | 44.54 | +0.46 | Correct |  |
-| Table 16 | Real capacity 80%: break-even, nominal (months) | 2.1 | 2.077 | +0.023 | Correct |  |
-| Sec. 4.10 | Real capacity 90%: survey life (y) | 2.1 | 2.115 | -0.015 | Correct |  |
+| Table S14 | Break-even vs 6.0 kWh, nominal (months) | 58 | 58.38 | -0.38 | Correct |  |
+| Table S14 | 6.0 kWh, 90% capacity, survey (months) | 23.8 | 23.769 | +0.031 | Correct |  |
+| Table S14 | 6.0 kWh, 80% capacity, survey (months) | 18.5 | 18.462 | +0.038 | Correct |  |
+| Table S14 | 6.0 kWh, 90% capacity, nominal (months) | 58 | 58.38 | -0.38 | Correct |  |
+| Table S14 | 6.0 kWh, 80% capacity, nominal (months) | 47 | 46.62 | +0.38 | Correct |  |
+| Table S14 | 365 d, 8 h: lead-acid life (months) | 14.8 | 14.769 | +0.031 | Correct |  |
+| Table S14 | 365 d, 8 h: break-even, survey (months) | 29.5 | 29.538 | -0.038 | Correct |  |
+| Table S14 | 365 d, 8 h: break-even, nominal (months) | 81 | 80.54 | +0.46 | Correct |  |
+| Table S14 | 300 d, 8 h: lead-acid life (months) | 17.8 | 17.769 | +0.031 | Correct |  |
+| Table S14 | 300 d, 8 h: break-even, survey (months) | 28.8 | 28.846 | -0.046 | Correct |  |
+| Table S14 | 300 d, 8 h: break-even, nominal (months) | 75 | 75.23 | -0.23 | Correct |  |
+| Table S14 | 365 d, 6 h: lead-acid life (months) | 19.4 | 19.385 | +0.015 | Correct |  |
+| Table S14 | 365 d, 6 h: break-even, survey (months) | 27.2 | 27.231 | -0.031 | Correct |  |
+| Table S14 | 365 d, 6 h: break-even, nominal (months) | 72 | 71.77 | +0.23 | Correct |  |
+| Table S14 | 300 d, 6 h: lead-acid life (months) | 23.5 | 23.538 | -0.038 | Correct |  |
+| Table S14 | 300 d, 6 h: break-even, survey (months) | 27.2 | 27.231 | -0.031 | Correct |  |
+| Table S14 | 300 d, 6 h: break-even, nominal (months) | 69 | 68.54 | +0.46 | Correct |  |
+| Table S14 | C-rate unclipped (b2 extrapolated): lead-acid life (months) | 14.8 | 14.769 | +0.031 | Correct |  |
+| Table S14 | C-rate unclipped (b2 extrapolated): break-even, survey (months) | 29.8 | 29.769 | +0.031 | Correct |  |
+| Table S14 | C-rate unclipped (b2 extrapolated): break-even, nominal (months) | 81 | 81.00 | +0.00 | Correct |  |
+| Table S14 | solar +10 K peak: lead-acid life (months) | 12.9 | 12.923 | -0.023 | Correct |  |
+| Table S14 | solar +10 K peak: break-even, survey (months) | 25.4 | 25.385 | +0.015 | Correct |  |
+| Table S14 | solar +10 K peak: break-even, nominal (months) | 76 | 76.38 | -0.38 | Correct |  |
+| Table S14 | solar +15 K peak: lead-acid life (months) | 11.8 | 11.769 | +0.031 | Correct |  |
+| Table S14 | solar +15 K peak: break-even, survey (months) | 22.2 | 22.154 | +0.046 | Correct |  |
+| Table S14 | solar +15 K peak: break-even, nominal (months) | 62 | 62.31 | -0.31 | Correct |  |
+| Table S14 | solar 15 K + amb 2 K: lead-acid life | 11.1 | 11.077 | +0.023 | Correct |  |
+| Table S14 | solar 15 K + amb 2 K: break-even, survey | 19.8 | 19.846 | -0.046 | Correct |  |
+| Table S14 | solar 15 K + amb 2 K: break-even, nominal | 54 | 54.23 | -0.23 | Correct |  |
+| Supp. S10 | Solar 15 K: scheduled nominal life (y) | 9.3 | 9.288 | +0.012 | Correct |  |
+| Supp. S10 | Solar 15 K: scheduled survey life (y) | 3.3 | 3.288 | +0.012 | Correct |  |
+| Supp. S10 | Solar cases: lowest scheduling life gain (%) | 16 | 16.28 | -0.28 | Correct |  |
+| Supp. S10 | Solar cases: highest scheduling life gain (%) | 20 | 20.42 | -0.42 | Correct |  |
+| Supp. S10 | C-rate unclipped: change in nominal U life (%) | 1 | 0.93 | +0.07 | Correct |  |
+| Table S14; Supp. S10 | LFP price 12000: break-even, survey (months) | 76 | 75.92 | +0.08 | Correct |  |
+| Table S14 | LFP price 12000: break-even, nominal | >180 | NaN (beyond 15-year window) |  | Correct |  |
+| Table S14; Supp. S10 | LFP price 16000: break-even, survey (months) | 46 | 46.15 | -0.15 | Correct |  |
+| Table S14 | LFP price 16000: break-even, nominal | >180 | NaN (beyond 15-year window) |  | Correct |  |
+| Table S14; Supp. S10 | LFP price 32000: break-even, survey (months) | 18.5 | 18.462 | +0.038 | Correct |  |
+| Table S14 | LFP price 32000: break-even, nominal (months) | 43 | 42.92 | +0.08 | Correct |  |
+| Table S14; Supp. S10 | LFP price 40000: break-even, survey (months) | 14.5 | 14.538 | -0.038 | Correct |  |
+| Table S14 | LFP price 40000: break-even, nominal (months) | 31 | 31.38 | -0.38 | Correct |  |
+| Table S14 | Real capacity 90%: break-even, survey (months) | 15.5 | 15.462 | +0.038 | Correct |  |
+| Table S14 | Real capacity 80%: break-even, survey (months) | 1.2 | 1.154 | +0.046 | Correct |  |
+| Table S14 | Real capacity 90%: break-even, nominal (months) | 45 | 44.54 | +0.46 | Correct |  |
+| Table S14 | Real capacity 80%: break-even, nominal (months) | 2.1 | 2.077 | +0.023 | Correct |  |
+| Supp. S10 | Real capacity 90%: survey life (y) | 2.1 | 2.115 | -0.015 | Correct |  |
 | Sec. 4.5 | LFP-only cost allowance vs 12-month sets, survey (kTk/y) | 38 | 38.42 | -0.42 | Correct |  |
 | Sec. 4.5 | LFP-only cost allowance vs 12-month sets, nominal (kTk/y) | 55 | 54.65 | +0.35 | Correct |  |
 | Sec. 4.5 | LFP-only cost allowance vs 18-month sets, survey (kTk/y) | 17 | 17.14 | -0.14 | Correct |  |
@@ -355,6 +355,9 @@
 | Sec. 4.5 | LFP-only cost allowance vs 24-month sets, survey (kTk/y) | 6 | 6.13 | -0.13 | Correct |  |
 | Sec. 4.5 | LFP-only cost allowance vs 24-month sets, nominal (kTk/y) | 22 | 22.35 | -0.35 | Correct |  |
 | Sec. 4.5; Sec. 5 | LFP pack + charger (kTk) | 118.6 | 118.640 | -0.040 | Correct |  |
+| Abstract; Sec. 4.5; Concl. 1 | Up-front cost ratio, LFP pack + charger / lead-acid set | 1.65 | 1.6478 | +0.0022 | Correct |  |
+| Abstract; Table 5; Sec. 4.5 | Lowest listed LFP price per kWh (Tk 85,000 / 5.12 kWh) | 16600 | 16602 | -2 | Correct |  |
+| Abstract; Table 5; Sec. 4.5 | Highest listed LFP price per kWh (Tk 110,000 / 4.8 kWh) | 22900 | 22917 | -17 | Correct |  |
 | Sec. 4.5 | Cash crossover vs 12-month sets (month) | 12 | 12.00 | +0.00 | Correct |  |
 | Sec. 4.5 | Cash crossover vs 18-month sets (month) | 18 | 18.00 | +0.00 | Correct |  |
 | Sec. 4.5 | 10-y saving vs 18-month sets (kTk) | 159 | 158.70 | +0.30 | Correct |  |

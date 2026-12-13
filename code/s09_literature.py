@@ -198,7 +198,7 @@ APP = [
  dict(key="hasan2020", who="Hasan", year=2020, doi="10.3390/en13226119", country="Bangladesh, e-rickshaw swapping/charging stations", chem="Lead-acid",
       life="Manufacturer cycle-life curve", sizing="Station design", charging="Station-managed, PV", degecon="No", unc="No", platform="HOMER Pro",
       find="Swapping/charging stations can act as community storage and reduce grid dependence and battery demand",
-      lim="No degradation process modelled", beyond="Fitted, validated ageing; LFP vs lead-acid; uncertainty", basis="A"),
+      lim="No degradation process modelled", beyond="Fitted, externally tested ageing; LFP vs lead-acid; uncertainty", basis="A"),
  dict(key="lopezibarra2020", who="L\\'opez-Ibarra et al.", year=2020, doi="10.1016/j.apenergy.2020.115887", country="Europe, plug-in hybrid bus fleet", chem="Li-ion",
       life="Battery lifetime estimate", sizing="No", charging="Energy management", degecon="Yes (TCO)", unc="No", platform="Dynamic programming + fuzzy",
       find="Fleet-level TCO improved by up to 7.65\\%",
