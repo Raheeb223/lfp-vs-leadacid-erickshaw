@@ -127,8 +127,8 @@
 | Sec. 4.7 | Station peaks reduction (%) | 56 | 55.68 | +0.32 | Correct |  |
 | Sec. 4.7 | Two-stage station peak (kW) | 57 | 56.89 | +0.11 | Correct |  |
 | Table 10 | Best LCOS, nominal, SOC cap 0.8, uncontrolled | 30.8 | 30.831 | -0.031 | Correct |  |
-| Table 10 | Best LCOS, nominal, SOC cap 1.0, scheduled | 27.5 | 27.500 | -0.000 | Correct |  |
 | Table 10 | Best LCOS, nominal, SOC cap 0.8, scheduled | 30.4 | 30.382 | +0.018 | Correct |  |
+| Table 10 | Best LCOS, nominal, SOC cap 1.0, scheduled | 27.5 | 27.500 | -0.000 | Correct |  |
 | Table 10 | Best LCOS, survey-anchored, no cap, scheduled | 39.7 | 39.711 | -0.011 | Correct |  |
 | Sec. 4.7 | Two-stage life gain median (%) | 18 | 17.59 | +0.41 | Correct |  |
 | Sec. 4.7 | Two-stage LCOS gain median (%) | 8 | 8.04 | -0.04 | Correct |  |

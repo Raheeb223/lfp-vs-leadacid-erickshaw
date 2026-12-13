@@ -4,7 +4,7 @@ Every entry below was checked against Crossref metadata (DOI, year, venue) durin
 where each stated finding comes from:
   A = the published abstract (retrieved from Crossref/OpenAlex);
   F = the full text, read by the authors (open access);
-  D = our own re-analysis of the study's public data (this work);
+  D = the author's own re-analysis of the study's public data (this work);
   K = canonical content of a widely cited paper whose abstract was not retrievable; only its best-known result is used.
 Papers whose DOI resolved but whose abstract could not be read were NOT given findings and are listed in
 EXCLUDED with the reason. No finding was written from memory of a full text that could not be checked.
@@ -73,12 +73,12 @@ DEG = [
  dict(key="naumann2018", who="Naumann et al.", year=2018, doi="10.1016/j.est.2018.01.019", chem="LFP/graphite", app="Stationary storage",
       model="Semi-empirical calendar model", cal="Y", cyc="N", T="Y", dodsoc="SOC",
       data="17 test points, 0--60~$^\\circ$C, 0--100\\% SOC, 29 months (public)", valid="Fit to the test matrix", vclass="EXP-OWN",
-      find="Our re-fit: time exponent 0.48, activation energy 28~kJ~mol$^{-1}$, loss rising with storage SOC",
+      find="Own re-fit: time exponent 0.48, activation energy 28~kJ~mol$^{-1}$, loss rising with storage SOC",
       lim="One cell type; storage only", basis="D"),
  dict(key="naumann2020", who="Naumann et al.", year=2020, doi="10.1016/j.jpowsour.2019.227666", chem="LFP/graphite", app="Stationary storage",
       model="Semi-empirical cycle model", cal="N", cyc="Y", T="Y", dodsoc="DoD",
       data="Static and dynamic cycle tests (public)", valid="Fit to the test matrix", vclass="EXP-OWN",
-      find="Our re-analysis: per FEC, DoD 40--100\\% has no resolvable effect; a knee after $\\approx$7000~FEC at 2C discharge",
+      find="Own re-analysis: per FEC, DoD 40--100\\% has no resolvable effect; a knee after $\\approx$7000~FEC at 2C discharge",
       lim="Two temperatures only; no vehicle duty", basis="D"),
  dict(key="preger2020", who="Preger et al.", year=2020, doi="10.1149/1945-7111/abae37", chem="LFP, NCA, NMC", app="Grid",
       model="Experimental comparison (no model)", cal="N", cyc="Y", T="Y", dodsoc="DoD",
@@ -277,7 +277,7 @@ def md(s):
 
 
 with open(os.path.join(REV, "literature_database.md"), "w", encoding="utf-8") as f:
-    f.write("# Literature database (revision 2)\n\nBasis of each finding: A = published abstract; D = our re-analysis of the study's public data; "
+    f.write("# Literature database (revision 2)\n\nBasis of each finding: A = published abstract; D = the author's re-analysis of the study's public data; "
             "K = canonical result of a widely cited paper (abstract not retrievable). Validation classes: EXP-OWN in-sample experimental fit; "
             "EXP-HO experimental, held-out or external data; CV cross-validation; NUM comparison with models, manufacturer data or simulation; "
             "NONE not reported.\n\n## Table 1: degradation and modelling studies\n\n")
@@ -316,9 +316,9 @@ PLAIN = {
     "wang2011": ("LFP, EV", "Cycling, temp., DoD", "Fitting data only", "Loss is a power law of charge throughput, faster when hot; DoD matters little next to temperature and current"),
     "schmalstieg2014": ("NMC, EV", "All five", "Unseen data", "Storage and cycling losses modelled separately and joined through a ``virtual time'' when conditions change"),
     "schimpe2018": ("LFP, grid storage", "All five", "Unseen data", "End-of-test error below 1\\% of capacity; largest relative error below 21\\%"),
-    "naumann2018": ("LFP, grid storage", "Storage, temp., SOC", "Fitting data only", "Our re-analysis: loss grows with time$^{0.48}$ (about $\\sqrt{t}$); activation energy 28~kJ~mol$^{-1}$; more loss at high SOC"),
+    "naumann2018": ("LFP, grid storage", "Storage, temp., SOC", "Fitting data only", "Own re-analysis: loss grows with time$^{0.48}$ (about $\\sqrt{t}$); activation energy 28~kJ~mol$^{-1}$; more loss at high SOC"),
     "wikner2018": ("NMC/LMO, EV", "Storage, cycling, SOC", "Fitting data only", "Charging only to 50\\% SOC extended life by 44--130\\%; parking at 15\\% SOC strongly cut storage ageing"),
-    "naumann2020": ("LFP, grid storage", "Cycling, temp., DoD", "Fitting data only", "Our re-analysis: per full cycle, DoD of 40--100\\% has no measurable effect; sudden fade (``knee'') after about 7000 cycles at 2C"),
+    "naumann2020": ("LFP, grid storage", "Cycling, temp., DoD", "Fitting data only", "Own re-analysis: per full cycle, DoD of 40--100\\% has no measurable effect; sudden fade (``knee'') after about 7000 cycles at 2C"),
     "simolka2020": ("LFP, commercial cells", "Cycling, temp., DoD", "Not reported", "At 55~$^\\circ$C, smaller DoD gave more fade (50\\% DoD worst); loss of lithium and of active material"),
     "gasper2021": ("LFP, general", "Storage, temp., SOC", "Cross-validation", "Machine-found models beat expert-chosen ones; statistical validation is rarely done"),
     "sadil2022": ("LiFeYPO$_4$, car drive cycle", "Storage, cycling, temp., DoD", "Fitting data only", "At 25~$^\\circ$C, throughput and storage time, not current waveform, set the fade; error 0.10--0.93\\%"),
@@ -333,7 +333,7 @@ with open(os.path.join(PAPER, "tab_lit_deg.tex"), "w", encoding="utf-8") as f:
     f.write("\\begin{table}[!p]\n\\centering\n\\caption{Battery ageing studies most relevant to this work, in brief (full version: Table~S1 of the "
             "Supplementary Material), coded from published abstracts (one from the full text). \\emph{Ageing effects}: storage (calendar) ageing, cycling, temperature (temp.), state of charge (SOC), "
             "depth of discharge (DoD). \\emph{How checked}, weakest to strongest: not reported; other models only; fitting data only (same tests "
-            "used for fitting); unseen data or cross-validation. ``Our re-analysis'' = our own analysis of the published data; all other findings "
+            "used for fitting); unseen data or cross-validation. ``Own re-analysis'' = the author's own analysis of the published data; all other findings "
             "are from the published abstracts, except where marked ``full text''. Papers cited only for a model form are not coded (Supplementary Material, Section~S1). The last row summarises this study for comparison. EV = electric vehicle.}\n\\label{tab:lit_deg}\n\\footnotesize\n"
             "\\setlength{\\tabcolsep}{3pt}\\renewcommand{\\arraystretch}{0.9}\n\\begin{tabular}{L{2.5cm}L{2.2cm}L{2.3cm}L{1.9cm}L{6.8cm}}\n\\toprule\n"
             "Study & Battery, use & Ageing effects modelled & How checked & Main finding \\\\\n\\midrule\n"
@@ -373,7 +373,7 @@ with open(os.path.join(PAPER, "supplementary_tables.tex"), "w", encoding="utf-8"
                 f"{YES.get(r['dodsoc'], r['dodsoc'])} & {r['valid']} [{r['vclass']}] \\\\\n")
     f.write("\\bottomrule\n\\end{longtable}\n\n")
     f.write("\\begin{longtable}{L{3.0cm}L{3.2cm}L{5.5cm}L{4.0cm}c}\n"
-            "\\caption{Degradation and modelling studies (b): data, findings and limitations. Basis: A = published abstract, F = full text, D = our re-analysis "
+            "\\caption{Degradation and modelling studies (b): data, findings and limitations. Basis: A = published abstract, F = full text, D = the author's re-analysis "
             "of the public data. A study's limitations are stated relative to its own aims.}\\\\\n"
             "\\toprule\nReference & Data & Major findings & Limitations & Basis \\\\\n\\midrule\n\\endhead\n")
     for r in DEG + [THIS_DEG]:
