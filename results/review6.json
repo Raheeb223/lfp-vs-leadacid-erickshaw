@@ -1,0 +1,971 @@
+{
+  "driving_scenarios": [
+    {
+      "scenario": "Low demand",
+      "description": "driver + 1 passenger, 6 h shift, 6 days a week",
+      "mass_kg": 430,
+      "acc": 0.5,
+      "hours": 6.0,
+      "days_per_week": 6.0,
+      "wh_km": 27.58288963537327,
+      "km_day": 77.64162228369457,
+      "E_day": 2.1415802985624857,
+      "E_lfp": 3.0974268724971545,
+      "E_la": 3.629797116207603,
+      "dod": 0.6733364257008403,
+      "Cmax": 0.6615221699700422,
+      "Cavg_dis": 0.11523437499999997,
+      "dT_max": 3.884695364503486,
+      "eta_rt": 0.9733111862632846,
+      "P_peak_W": 2030.9885457144785,
+      "annual_fec": 219.6054659173314,
+      "la_life_mo": 17.076923076923077,
+      "lcos_la": 61.87276057194417,
+      "life_nom": 11.76923076923077,
+      "lcos_nom": 31.007719513509635,
+      "gain_nom": 0.14179104477611948,
+      "be_nom_mo": 70.38461538461539,
+      "life_svy": 4.1923076923076925,
+      "lcos_svy": 46.67247108557287,
+      "gain_svy": 0.17204301075268824,
+      "be_svy_mo": 27.23076923076923,
+      "life_erk": 1.7692307692307692,
+      "lcos_erk": 78.26201220215182,
+      "gain_erk": 0.1499999999999999,
+      "be_erk_mo": 12.23076923076923,
+      "be_ratio_L3": 1.7333333333333332
+    },
+    {
+      "scenario": "Typical (base)",
+      "description": "driver + 3 passengers, 8 h shift, every day",
+      "mass_kg": 560,
+      "acc": 0.5,
+      "hours": 8.0,
+      "days_per_week": 7.0,
+      "wh_km": 34.02961758644454,
+      "km_day": 103.52216304492609,
+      "E_day": 3.5228196201403956,
+      "E_lfp": 5.095151540994019,
+      "E_la": 5.970880712102366,
+      "dod": 0.6711698931755075,
+      "Cmax": 0.5055523421376649,
+      "Cavg_dis": 0.08642578125,
+      "dT_max": 3.511029728109545,
+      "eta_rt": 0.9763968222706335,
+      "P_peak_W": 2575.556369214863,
+      "annual_fec": 256.2063769035533,
+      "la_life_mo": 14.76923076923077,
+      "lcos_la": 61.25430887303516,
+      "life_nom": 12.211538461538462,
+      "lcos_nom": 27.842817687916362,
+      "gain_nom": 0.18249534450651783,
+      "be_nom_mo": 80.3076923076923,
+      "life_svy": 4.384615384615385,
+      "lcos_svy": 40.43539882803128,
+      "gain_svy": 0.2127659574468086,
+      "be_svy_mo": 29.53846153846154,
+      "life_erk": 1.8846153846153846,
+      "lcos_erk": 65.8743406866627,
+      "gain_erk": 0.19512195121951215,
+      "be_erk_mo": 13.384615384615385,
+      "be_ratio_L3": 1.6774193548387095
+    },
+    {
+      "scenario": "High demand",
+      "description": "driver + 5 passengers, harder acceleration, 10 h shift, every day",
+      "mass_kg": 690,
+      "acc": 0.8,
+      "hours": 10.0,
+      "days_per_week": 7.0,
+      "wh_km": 40.815612669275396,
+      "km_day": 129.7775949934192,
+      "E_day": 5.296952050401492,
+      "E_lfp": 7.661128389281254,
+      "E_la": 8.97788483118897,
+      "dod": 0.6705455162652911,
+      "Cmax": 0.5744264368331278,
+      "Cavg_dis": 0.06914062499999997,
+      "dT_max": 3.3635410936044963,
+      "eta_rt": 0.9773261617786618,
+      "P_peak_W": 4384.507177568757,
+      "annual_fec": 256.2063769035533,
+      "la_life_mo": 14.76923076923077,
+      "lcos_la": 61.254308873035114,
+      "life_nom": 12.557692307692308,
+      "lcos_nom": 27.5081908784139,
+      "gain_nom": 0.19160583941605847,
+      "be_nom_mo": 84.46153846153845,
+      "life_svy": 4.519230769230769,
+      "lcos_svy": 39.47634679096884,
+      "gain_svy": 0.21761658031088071,
+      "be_svy_mo": 31.153846153846153,
+      "life_erk": 1.9615384615384615,
+      "lcos_erk": 63.63696292840975,
+      "gain_erk": 0.2142857142857142,
+      "be_erk_mo": 14.076923076923077,
+      "be_ratio_L3": 1.6595744680851063
+    }
+  ],
+  "leadacid_variants": [
+    {
+      "variant": "Base: throughput, k = 1, T2 = 25 K",
+      "la_life_mo": 14.76923076923077,
+      "lcos_la": 61.254308873035164,
+      "be_svy_mo": 29.53846153846154,
+      "be_bath_mo": 57.69230769230769,
+      "be_erk_mo": 13.384615384615385
+    },
+    {
+      "variant": "DoD-weighted, k = 1.3",
+      "la_life_mo": 15.923076923076923,
+      "lcos_la": 58.42411104600863,
+      "be_svy_mo": 29.53846153846154,
+      "be_bath_mo": 57.69230769230769,
+      "be_erk_mo": 13.384615384615385
+    },
+    {
+      "variant": "Strong heat effect, T2 = 12 K",
+      "la_life_mo": 12.461538461538463,
+      "lcos_la": 68.52662326184179,
+      "be_svy_mo": 29.53846153846154,
+      "be_bath_mo": 57.46153846153846,
+      "be_erk_mo": 13.384615384615385
+    },
+    {
+      "variant": "PSOC / sulfation: damage x1.5 (assumed)",
+      "la_life_mo": 9.692307692307693,
+      "lcos_la": 81.23288797343784,
+      "be_svy_mo": 29.53846153846154,
+      "be_bath_mo": 57.69230769230769,
+      "be_erk_mo": 13.384615384615385
+    },
+    {
+      "variant": "PSOC / sulfation: damage x2 (assumed)",
+      "la_life_mo": 7.384615384615385,
+      "lcos_la": 101.70241083891447,
+      "be_svy_mo": 29.53846153846154,
+      "be_bath_mo": 57.69230769230769,
+      "be_erk_mo": 13.384615384615385
+    },
+    {
+      "variant": "Incomplete recharge: usable capacity 0.80 instead of 0.90",
+      "la_life_mo": 12.923076923076923,
+      "lcos_la": 66.47934820999137,
+      "be_svy_mo": 29.53846153846154,
+      "be_bath_mo": 57.46153846153846,
+      "be_erk_mo": 13.384615384615385
+    },
+    {
+      "variant": "Charging losses: efficiency 0.70",
+      "la_life_mo": 14.76923076923077,
+      "lcos_la": 63.103718722444995,
+      "be_svy_mo": 32.53846153846154,
+      "be_bath_mo": 73.38461538461539,
+      "be_erk_mo": 13.846153846153845
+    },
+    {
+      "variant": "Charging losses: efficiency 0.65",
+      "la_life_mo": 14.76923076923077,
+      "lcos_la": 64.49077610950238,
+      "be_svy_mo": 35.07692307692307,
+      "be_bath_mo": 87.92307692307692,
+      "be_erk_mo": 14.307692307692307
+    }
+  ],
+  "economic_scenarios": {
+    "rows": [
+      {
+        "scenario": "Base (model as in Section 3.6)",
+        "lcos_nom": 27.83801532846524,
+        "be_nom_mo": 80.53846153846155,
+        "lcos_bath": 30.43698240950835,
+        "be_bath_mo": 57.69230769230769,
+        "lcos_svy": 40.43094489307098,
+        "be_svy_mo": 29.53846153846154
+      },
+      {
+        "scenario": "BMS replaced once per pack, Tk 8,000",
+        "lcos_nom": 28.35626808507146,
+        "be_nom_mo": 75.6923076923077,
+        "lcos_bath": 31.06206968494343,
+        "be_bath_mo": 54.69230769230769,
+        "lcos_svy": 41.731189506486736,
+        "be_svy_mo": 27.923076923076927
+      },
+      {
+        "scenario": "Charger replaced every 3 years",
+        "lcos_nom": 29.06539248776479,
+        "be_nom_mo": 68.76923076923077,
+        "lcos_bath": 31.6643595688079,
+        "be_bath_mo": 52.153846153846146,
+        "lcos_svy": 41.65832205237053,
+        "be_svy_mo": 27.923076923076927
+      },
+      {
+        "scenario": "First pack fails at month 6, no warranty",
+        "lcos_nom": 41.62668612293121,
+        "be_nom_mo": 27.923076923076927,
+        "lcos_bath": 44.22565320397432,
+        "be_bath_mo": 25.153846153846153,
+        "lcos_svy": 54.21961568753695,
+        "be_svy_mo": 17.76923076923077
+      },
+      {
+        "scenario": "No residual value at year 10",
+        "lcos_nom": 28.314765763443376,
+        "be_nom_mo": 75.6923076923077,
+        "lcos_bath": 33.62652798503588,
+        "be_bath_mo": 44.769230769230774,
+        "lcos_svy": 42.6497217301367,
+        "be_svy_mo": 27.0
+      },
+      {
+        "scenario": "LFP disposal Tk 2,000 per pack; lead-acid scrap credit 25%",
+        "lcos_nom": 27.83801532846524,
+        "be_nom_mo": 73.84615384615385,
+        "lcos_bath": 30.531234841655596,
+        "be_bath_mo": 51.230769230769226,
+        "lcos_svy": 40.68449513090007,
+        "be_svy_mo": 25.384615384615387
+      },
+      {
+        "scenario": "Pack and charger on a 24-month loan at 40%",
+        "lcos_nom": 32.56854071709152,
+        "be_nom_mo": 48.46153846153846,
+        "lcos_bath": 35.16750779813463,
+        "be_bath_mo": 39.69230769230769,
+        "lcos_svy": 45.16147028169726,
+        "be_svy_mo": 23.76923076923077
+      },
+      {
+        "scenario": "All of the above",
+        "lcos_nom": 48.5795918624414,
+        "be_nom_mo": 18.23076923076923,
+        "lcos_bath": 54.09244103501001,
+        "be_bath_mo": 15.23076923076923,
+        "lcos_svy": 63.95008992377335,
+        "be_svy_mo": 11.538461538461538
+      }
+    ],
+    "assumptions": {
+      "bms_tk": 8000.0,
+      "charger_every_y": 3.0,
+      "disposal_tk": 2000.0,
+      "loan_rate": 0.4,
+      "loan_months": 24,
+      "infant_month": 6
+    }
+  },
+  "charging_conditions": [
+    {
+      "condition": "Base (Dhaka normals, 3.54 kWh/day, 7 d/week)",
+      "cells": "nominal",
+      "rest_soc": 0.2980647208121827,
+      "life_U": 10.326923076923077,
+      "life_S": 12.23076923076923,
+      "gain_S_vs_U": 0.1843575418994412,
+      "gain_S_vs_U01": 0.15636363636363626,
+      "gain_S20_vs_U": 0.16945996275605224,
+      "lcos_gain_S_vs_U": 0.014453339551735445
+    },
+    {
+      "condition": "Base (Dhaka normals, 3.54 kWh/day, 7 d/week)",
+      "cells": "survey-anchored",
+      "rest_soc": 0.2980647208121827,
+      "life_U": 3.6153846153846154,
+      "life_S": 4.384615384615385,
+      "gain_S_vs_U": 0.2127659574468086,
+      "gain_S_vs_U01": 0.18134715025906734,
+      "gain_S20_vs_U": 0.20212765957446788,
+      "lcos_gain_S_vs_U": 0.0762669257932238
+    },
+    {
+      "condition": "Ambient -2 K",
+      "cells": "nominal",
+      "rest_soc": 0.2980647208121827,
+      "life_U": 11.403846153846153,
+      "life_S": 13.403846153846153,
+      "gain_S_vs_U": 0.17537942664418216,
+      "gain_S_vs_U01": 0.1482701812191103,
+      "gain_S20_vs_U": 0.16526138279932545,
+      "lcos_gain_S_vs_U": 0.013392068582234296
+    },
+    {
+      "condition": "Ambient -2 K",
+      "cells": "survey-anchored",
+      "rest_soc": 0.2980647208121827,
+      "life_U": 4.0576923076923075,
+      "life_S": 4.8076923076923075,
+      "gain_S_vs_U": 0.18483412322274884,
+      "gain_S_vs_U01": 0.14155251141552494,
+      "gain_S20_vs_U": 0.17061611374407581,
+      "lcos_gain_S_vs_U": 0.08826363039996687
+    },
+    {
+      "condition": "Ambient +2 K",
+      "cells": "nominal",
+      "rest_soc": 0.2980647208121827,
+      "life_U": 9.326923076923077,
+      "life_S": 11.076923076923077,
+      "gain_S_vs_U": 0.18762886597938144,
+      "gain_S_vs_U01": 0.15895372233400384,
+      "gain_S20_vs_U": 0.17113402061855676,
+      "lcos_gain_S_vs_U": 0.061663835204623374
+    },
+    {
+      "condition": "Ambient +2 K",
+      "cells": "survey-anchored",
+      "rest_soc": 0.2980647208121827,
+      "life_U": 3.2884615384615383,
+      "life_S": 3.9038461538461537,
+      "gain_S_vs_U": 0.1871345029239766,
+      "gain_S_vs_U01": 0.15340909090909083,
+      "gain_S20_vs_U": 0.16959064327485396,
+      "lcos_gain_S_vs_U": 0.09347732944807052
+    },
+    {
+      "condition": "Ambient +4 K",
+      "cells": "nominal",
+      "rest_soc": 0.2980647208121827,
+      "life_U": 8.384615384615385,
+      "life_S": 10.038461538461538,
+      "gain_S_vs_U": 0.19724770642201817,
+      "gain_S_vs_U01": 0.1651785714285714,
+      "gain_S20_vs_U": 0.18119266055045857,
+      "lcos_gain_S_vs_U": 0.09447242771834385
+    },
+    {
+      "condition": "Ambient +4 K",
+      "cells": "survey-anchored",
+      "rest_soc": 0.2980647208121827,
+      "life_U": 2.8846153846153846,
+      "life_S": 3.5384615384615383,
+      "gain_S_vs_U": 0.22666666666666657,
+      "gain_S_vs_U01": 0.17948717948717952,
+      "gain_S20_vs_U": 0.21333333333333337,
+      "lcos_gain_S_vs_U": 0.11988625301828648
+    },
+    {
+      "condition": "Daytime solar heating, 10 K peak",
+      "cells": "nominal",
+      "rest_soc": 0.2980647208121827,
+      "life_U": 8.711538461538462,
+      "life_S": 10.25,
+      "gain_S_vs_U": 0.17660044150110377,
+      "gain_S_vs_U01": 0.1487068965517242,
+      "gain_S20_vs_U": 0.16556291390728473,
+      "lcos_gain_S_vs_U": 0.08102333797812389
+    },
+    {
+      "condition": "Daytime solar heating, 10 K peak",
+      "cells": "survey-anchored",
+      "rest_soc": 0.2980647208121827,
+      "life_U": 3.0576923076923075,
+      "life_S": 3.5961538461538463,
+      "gain_S_vs_U": 0.1761006289308178,
+      "gain_S_vs_U01": 0.13333333333333353,
+      "gain_S20_vs_U": 0.16981132075471717,
+      "lcos_gain_S_vs_U": 0.10296234653418412
+    },
+    {
+      "condition": "Daily demand 2.0 kWh (rest SOC 0.61)",
+      "cells": "nominal",
+      "rest_soc": 0.6034263959390863,
+      "life_U": 10.826923076923077,
+      "life_S": 11.673076923076923,
+      "gain_S_vs_U": 0.07815275310834813,
+      "gain_S_vs_U01": 0.08199643493761144,
+      "gain_S20_vs_U": 0.07815275310834813,
+      "lcos_gain_S_vs_U": 0.00766610697195147
+    },
+    {
+      "condition": "Daily demand 2.0 kWh (rest SOC 0.61)",
+      "cells": "survey-anchored",
+      "rest_soc": 0.6034263959390863,
+      "life_U": 3.673076923076923,
+      "life_S": 3.980769230769231,
+      "gain_S_vs_U": 0.08376963350785349,
+      "gain_S_vs_U01": 0.08376963350785349,
+      "gain_S20_vs_U": 0.08376963350785349,
+      "lcos_gain_S_vs_U": 0.03479839068724133
+    },
+    {
+      "condition": "Daily demand 2.65 kWh (rest SOC 0.47)",
+      "cells": "nominal",
+      "rest_soc": 0.47453997461928943,
+      "life_U": 10.5,
+      "life_S": 11.75,
+      "gain_S_vs_U": 0.11904761904761907,
+      "gain_S_vs_U01": 0.11090909090909085,
+      "gain_S20_vs_U": 0.11904761904761907,
+      "lcos_gain_S_vs_U": 0.011098974861096345
+    },
+    {
+      "condition": "Daily demand 2.65 kWh (rest SOC 0.47)",
+      "cells": "survey-anchored",
+      "rest_soc": 0.47453997461928943,
+      "life_U": 3.6153846153846154,
+      "life_S": 4.153846153846154,
+      "gain_S_vs_U": 0.14893617021276606,
+      "gain_S_vs_U01": 0.1368421052631581,
+      "gain_S20_vs_U": 0.14893617021276606,
+      "lcos_gain_S_vs_U": 0.056196080114520264
+    },
+    {
+      "condition": "Daily demand 4.04 kWh (rest SOC 0.20)",
+      "cells": "nominal",
+      "rest_soc": 0.19892131979695438,
+      "life_U": 3.4615384615384617,
+      "life_S": 4.230769230769231,
+      "gain_S_vs_U": 0.2222222222222221,
+      "gain_S_vs_U01": 0.18918918918918926,
+      "gain_S20_vs_U": 0.18333333333333313,
+      "lcos_gain_S_vs_U": 0.06308176544298139
+    },
+    {
+      "condition": "Daily demand 4.04 kWh (rest SOC 0.20)",
+      "cells": "survey-anchored",
+      "rest_soc": 0.19892131979695438,
+      "life_U": 1.25,
+      "life_S": 1.5,
+      "gain_S_vs_U": 0.19999999999999996,
+      "gain_S_vs_U01": 0.16417910447761197,
+      "gain_S20_vs_U": 0.16923076923076907,
+      "lcos_gain_S_vs_U": 0.16070789573502953
+    },
+    {
+      "condition": "6 operating days per week",
+      "cells": "nominal",
+      "rest_soc": 0.2980647208121827,
+      "life_U": 10.634615384615385,
+      "life_S": 12.384615384615385,
+      "gain_S_vs_U": 0.16455696202531644,
+      "gain_S_vs_U01": 0.13780918727915203,
+      "gain_S20_vs_U": 0.15551537070524413,
+      "lcos_gain_S_vs_U": 0.0133110178088518
+    },
+    {
+      "condition": "6 operating days per week",
+      "cells": "survey-anchored",
+      "rest_soc": 0.2980647208121827,
+      "life_U": 3.7115384615384617,
+      "life_S": 4.403846153846154,
+      "gain_S_vs_U": 0.18652849740932642,
+      "gain_S_vs_U01": 0.1624365482233503,
+      "gain_S20_vs_U": 0.17616580310880803,
+      "lcos_gain_S_vs_U": 0.07124805676039758
+    },
+    {
+      "condition": "Charger efficiency 0.85",
+      "cells": "nominal",
+      "rest_soc": 0.2980647208121827,
+      "life_U": 10.326923076923077,
+      "life_S": 12.23076923076923,
+      "gain_S_vs_U": 0.1843575418994412,
+      "gain_S_vs_U01": 0.15636363636363626,
+      "gain_S20_vs_U": 0.16945996275605224,
+      "lcos_gain_S_vs_U": 0.014073905897223793
+    },
+    {
+      "condition": "Charger efficiency 0.85",
+      "cells": "survey-anchored",
+      "rest_soc": 0.2980647208121827,
+      "life_U": 3.6153846153846154,
+      "life_S": 4.384615384615385,
+      "gain_S_vs_U": 0.2127659574468086,
+      "gain_S_vs_U01": 0.18134715025906734,
+      "gain_S20_vs_U": 0.20212765957446788,
+      "lcos_gain_S_vs_U": 0.07496267838369697
+    },
+    {
+      "condition": "Charger efficiency 0.95",
+      "cells": "nominal",
+      "rest_soc": 0.2980647208121827,
+      "life_U": 10.326923076923077,
+      "life_S": 12.23076923076923,
+      "gain_S_vs_U": 0.1843575418994412,
+      "gain_S_vs_U01": 0.15636363636363626,
+      "gain_S20_vs_U": 0.16945996275605224,
+      "lcos_gain_S_vs_U": 0.014810603574409331
+    },
+    {
+      "condition": "Charger efficiency 0.95",
+      "cells": "survey-anchored",
+      "rest_soc": 0.2980647208121827,
+      "life_U": 3.6153846153846154,
+      "life_S": 4.384615384615385,
+      "gain_S_vs_U": 0.2127659574468086,
+      "gain_S_vs_U01": 0.18134715025906734,
+      "gain_S20_vs_U": 0.20212765957446788,
+      "lcos_gain_S_vs_U": 0.07747296206310406
+    }
+  ],
+  "probability_observed_transfer": {
+    "rows": [
+      {
+        "la_range_mo": [
+          8,
+          18
+        ],
+        "lfp_multiplier": "pooled",
+        "p_lfp_cheaper": 0.7705,
+        "lfp_life_y": {
+          "median": 4.89423076923077,
+          "lo95": 1.5769230769230769,
+          "hi95": 9.731250000000001
+        },
+        "la_life_mo": {
+          "median": 13.153846153846155,
+          "lo95": 8.307692307692307,
+          "hi95": 17.76923076923077
+        }
+      },
+      {
+        "la_range_mo": [
+          8,
+          18
+        ],
+        "lfp_multiplier": "Sadil cells",
+        "p_lfp_cheaper": 0.9805,
+        "lfp_life_y": {
+          "median": 5.0,
+          "lo95": 4.019230769230769,
+          "hi95": 5.884615384615385
+        },
+        "la_life_mo": {
+          "median": 13.153846153846155,
+          "lo95": 8.307692307692307,
+          "hi95": 17.76923076923077
+        }
+      },
+      {
+        "la_range_mo": [
+          8,
+          18
+        ],
+        "lfp_multiplier": "280 Ah cell",
+        "p_lfp_cheaper": 0.99975,
+        "lfp_life_y": {
+          "median": 8.5,
+          "lo95": 6.711538461538462,
+          "hi95": 10.192307692307692
+        },
+        "la_life_mo": {
+          "median": 13.153846153846155,
+          "lo95": 8.307692307692307,
+          "hi95": 17.76923076923077
+        }
+      },
+      {
+        "la_range_mo": [
+          8,
+          18
+        ],
+        "lfp_multiplier": "e-rickshaw cells",
+        "p_lfp_cheaper": 0.34625,
+        "lfp_life_y": {
+          "median": 1.8269230769230769,
+          "lo95": 1.5,
+          "hi95": 2.25
+        },
+        "la_life_mo": {
+          "median": 13.153846153846155,
+          "lo95": 8.307692307692307,
+          "hi95": 17.76923076923077
+        }
+      },
+      {
+        "la_range_mo": [
+          8,
+          24
+        ],
+        "lfp_multiplier": "pooled",
+        "p_lfp_cheaper": 0.70075,
+        "lfp_life_y": {
+          "median": 4.89423076923077,
+          "lo95": 1.5769230769230769,
+          "hi95": 9.731250000000001
+        },
+        "la_life_mo": {
+          "median": 16.153846153846153,
+          "lo95": 8.538461538461538,
+          "hi95": 23.76923076923077
+        }
+      },
+      {
+        "la_range_mo": [
+          8,
+          24
+        ],
+        "lfp_multiplier": "Sadil cells",
+        "p_lfp_cheaper": 0.90875,
+        "lfp_life_y": {
+          "median": 5.0,
+          "lo95": 4.019230769230769,
+          "hi95": 5.884615384615385
+        },
+        "la_life_mo": {
+          "median": 16.153846153846153,
+          "lo95": 8.538461538461538,
+          "hi95": 23.76923076923077
+        }
+      },
+      {
+        "la_range_mo": [
+          8,
+          24
+        ],
+        "lfp_multiplier": "280 Ah cell",
+        "p_lfp_cheaper": 0.98925,
+        "lfp_life_y": {
+          "median": 8.5,
+          "lo95": 6.711538461538462,
+          "hi95": 10.192307692307692
+        },
+        "la_life_mo": {
+          "median": 16.153846153846153,
+          "lo95": 8.538461538461538,
+          "hi95": 23.76923076923077
+        }
+      },
+      {
+        "la_range_mo": [
+          8,
+          24
+        ],
+        "lfp_multiplier": "e-rickshaw cells",
+        "p_lfp_cheaper": 0.22225,
+        "lfp_life_y": {
+          "median": 1.8269230769230769,
+          "lo95": 1.5,
+          "hi95": 2.25
+        },
+        "la_life_mo": {
+          "median": 16.153846153846153,
+          "lo95": 8.538461538461538,
+          "hi95": 23.76923076923077
+        }
+      }
+    ],
+    "multipliers": {
+      "Sadil cells": [
+        1.4840247738737848,
+        1.4781682886936625,
+        1.702409344304383,
+        1.7074200250814693
+      ],
+      "280 Ah cell": [
+        1.1862507891701126
+      ],
+      "e-rickshaw cells": [
+        2.688463902575865,
+        2.7641092452430693,
+        2.8091828525682403
+      ]
+    }
+  },
+  "uncertainty_sources": {
+    "rows": [
+      {
+        "source": "Fade parameters (351 bootstrap sets)",
+        "cells": "nominal",
+        "life_y": {
+          "median": 11.673076923076923,
+          "lo95": 9.177884615384615,
+          "hi95": 13.908653846153847
+        }
+      },
+      {
+        "source": "Usage and climate (demand, distance, temperature; packs scaled)",
+        "cells": "nominal",
+        "life_y": {
+          "median": 12.038461538461538,
+          "lo95": 11.096153846153847,
+          "hi95": 13.0
+        }
+      },
+      {
+        "source": "Fade parameters (351 bootstrap sets)",
+        "cells": "survey-anchored",
+        "life_y": {
+          "median": 4.3076923076923075,
+          "lo95": 3.4375,
+          "hi95": 4.846153846153846
+        }
+      },
+      {
+        "source": "Usage and climate (demand, distance, temperature; packs scaled)",
+        "cells": "survey-anchored",
+        "life_y": {
+          "median": 4.346153846153846,
+          "lo95": 3.9038461538461537,
+          "hi95": 4.673076923076923
+        }
+      },
+      {
+        "source": "Observed transfer error (8 external cells, x1.19-2.81)",
+        "cells": "-",
+        "life_y": {
+          "median": 4.625,
+          "lo95": 1.8076923076923077,
+          "hi95": 8.923076923076923
+        }
+      },
+      {
+        "source": "Model form: square-root form instead of free exponents",
+        "cells": "nominal",
+        "life_y": {
+          "median": 12.903846153846153,
+          "lo95": NaN,
+          "hi95": NaN
+        },
+        "life_proposed": 12.23076923076923,
+        "sched_gain_sqrt": 0.2155797101449275,
+        "sched_gain_proposed": 0.1843575418994412
+      }
+    ],
+    "boot_corr_strong": [
+      {
+        "a": "ln_b0",
+        "b": "z_y",
+        "r": -0.99797505015516
+      },
+      {
+        "a": "b1",
+        "b": "b2",
+        "r": -0.7860247855330927
+      },
+      {
+        "a": "ln_b0",
+        "b": "b1",
+        "r": -0.7410952679224854
+      },
+      {
+        "a": "b1",
+        "b": "z_y",
+        "r": 0.7299694664514317
+      },
+      {
+        "a": "b2",
+        "b": "z_y",
+        "r": -0.7224673995900577
+      },
+      {
+        "a": "ln_b0",
+        "b": "b2",
+        "r": 0.7222203492608599
+      },
+      {
+        "a": "ln_ac",
+        "b": "s1",
+        "r": -0.7042274860789465
+      }
+    ]
+  },
+  "cell_to_cell": {
+    "rows": [
+      {
+        "sigma": 0.0,
+        "cells": "nominal",
+        "m_pack_median": 1.0,
+        "life_y": {
+          "median": 12.23076923076923,
+          "lo95": 12.23076923076923,
+          "hi95": 12.23076923076923
+        },
+        "life_ratio": 1.0
+      },
+      {
+        "sigma": 0.0,
+        "cells": "survey-anchored",
+        "m_pack_median": 1.0,
+        "life_y": {
+          "median": 4.384615384615385,
+          "lo95": 4.384615384615385,
+          "hi95": 4.384615384615385
+        },
+        "life_ratio": 1.0
+      },
+      {
+        "sigma": 0.02,
+        "cells": "nominal",
+        "m_pack_median": 1.0344534652438346,
+        "life_y": {
+          "median": 11.48076923076923,
+          "lo95": 10.961538461538462,
+          "hi95": 11.788461538461538
+        },
+        "life_ratio": 0.9386792452830188
+      },
+      {
+        "sigma": 0.02,
+        "cells": "survey-anchored",
+        "m_pack_median": 1.0344534652438346,
+        "life_y": {
+          "median": 4.134615384615385,
+          "lo95": 3.9038461538461537,
+          "hi95": 4.269230769230769
+        },
+        "life_ratio": 0.9429824561403509
+      },
+      {
+        "sigma": 0.05,
+        "cells": "nominal",
+        "m_pack_median": 1.0898911981753536,
+        "life_y": {
+          "median": 10.442307692307692,
+          "lo95": 9.326923076923077,
+          "hi95": 11.346153846153847
+        },
+        "life_ratio": 0.8537735849056604
+      },
+      {
+        "sigma": 0.05,
+        "cells": "survey-anchored",
+        "m_pack_median": 1.0898911981753536,
+        "life_y": {
+          "median": 3.7115384615384617,
+          "lo95": 3.3461538461538463,
+          "hi95": 4.0576923076923075
+        },
+        "life_ratio": 0.8464912280701754
+      },
+      {
+        "sigma": 0.1,
+        "cells": "nominal",
+        "m_pack_median": 1.1905554973702779,
+        "life_y": {
+          "median": 8.865384615384615,
+          "lo95": 7.2302884615384615,
+          "hi95": 10.442307692307692
+        },
+        "life_ratio": 0.7248427672955975
+      },
+      {
+        "sigma": 0.1,
+        "cells": "survey-anchored",
+        "m_pack_median": 1.1905554973702779,
+        "life_y": {
+          "median": 3.2115384615384617,
+          "lo95": 2.5576923076923075,
+          "hi95": 3.7115384615384617
+        },
+        "life_ratio": 0.7324561403508771
+      },
+      {
+        "sigma": 0.15,
+        "cells": "nominal",
+        "m_pack_median": 1.2950361494168137,
+        "life_y": {
+          "median": 7.634615384615385,
+          "lo95": 5.384615384615385,
+          "hi95": 9.7514423076923
+        },
+        "life_ratio": 0.6242138364779874
+      },
+      {
+        "sigma": 0.15,
+        "cells": "survey-anchored",
+        "m_pack_median": 1.2950361494168137,
+        "life_y": {
+          "median": 2.6923076923076925,
+          "lo95": 1.8653846153846154,
+          "hi95": 3.5004807692307667
+        },
+        "life_ratio": 0.6140350877192983
+      }
+    ],
+    "observed_spread": {
+      "sadil_25C": [
+        1.4781682886936625,
+        1.7074200250814693
+      ],
+      "bharathamani": [
+        2.688463902575865,
+        2.8091828525682403
+      ]
+    }
+  },
+  "resistance_growth": [
+    {
+      "R_factor": 1.0,
+      "duty": "typical",
+      "E_nom": 5.12,
+      "eta_rt": 0.9763022493760207,
+      "vmin_cell": 3.1480312817497165,
+      "dT_max": 3.52380228848682,
+      "dod": 0.8381677788607117,
+      "dLCOS_tk_kwh": 0.0
+    },
+    {
+      "R_factor": 1.0,
+      "duty": "high demand",
+      "E_nom": 7.661128389281254,
+      "eta_rt": 0.977171009120688,
+      "vmin_cell": 3.1333019301430873,
+      "dT_max": 3.38990546535857,
+      "dod": 0.8416061733895983,
+      "dLCOS_tk_kwh": -0.0114942502235125
+    },
+    {
+      "R_factor": 1.34,
+      "duty": "typical",
+      "E_nom": 5.12,
+      "eta_rt": 0.9683333720495252,
+      "vmin_cell": 3.1130212724359714,
+      "dT_max": 4.729466905384363,
+      "dod": 0.8411074302384871,
+      "dLCOS_tk_kwh": 0.10639562594930574
+    },
+    {
+      "R_factor": 1.34,
+      "duty": "high demand",
+      "E_nom": 7.661128389281254,
+      "eta_rt": 0.9695190024662446,
+      "vmin_cell": 3.0940187342518843,
+      "dT_max": 4.548849506373621,
+      "dod": 0.8443034474922881,
+      "dLCOS_tk_kwh": 0.09045505291918374
+    },
+    {
+      "R_factor": 2.0,
+      "duty": "typical",
+      "E_nom": 5.12,
+      "eta_rt": 0.9530712457072622,
+      "vmin_cell": 3.0426255666549444,
+      "dT_max": 7.08200746713046,
+      "dod": 0.8469732169087019,
+      "dLCOS_tk_kwh": 0.3151331846912204
+    },
+    {
+      "R_factor": 2.0,
+      "duty": "high demand",
+      "E_nom": 7.661128389281254,
+      "eta_rt": 0.954717919666525,
+      "vmin_cell": 3.014946559113424,
+      "dT_max": 6.809433103523681,
+      "dod": 0.8497004010607145,
+      "dLCOS_tk_kwh": 0.292290718104823
+    },
+    {
+      "R_factor": 3.0,
+      "duty": "typical",
+      "E_nom": 5.12,
+      "eta_rt": 0.9302272190971108,
+      "vmin_cell": 2.9293021547620564,
+      "dT_max": 10.68108516370544,
+      "dod": 0.856300379247002,
+      "dLCOS_tk_kwh": 0.6403657833105525
+    },
+    {
+      "R_factor": 3.0,
+      "duty": "high demand",
+      "E_nom": 7.661128389281254,
+      "eta_rt": 0.9325950938673362,
+      "vmin_cell": 2.8856591804105234,
+      "dT_max": 10.266028213051136,
+      "dod": 0.8583314247243776,
+      "dLCOS_tk_kwh": 0.6059139464112927
+    }
+  ]
+}

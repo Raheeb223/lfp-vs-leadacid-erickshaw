@@ -105,6 +105,8 @@ The robustness step (`s10_robustness.py`) is the slowest, at about 10-15 minutes
 | `s10_robustness.py` | Discount rate, hot packs, cycle-ageing activation energy, DoD optimum per bootstrap set, per-sample re-optimisation, lead-acid derating |
 | `s11_breakeven_life_sobol.py` | Break-even lead-acid set life under uncertainty, Sobol with set-life input, DoD-coefficient threshold, operating days |
 | `s12_review5.py` | Break-even map, e-rickshaw cycling-study reading, charging baselines and rest floor, solar heating, C-rate extrapolation, sizing regret, operating intensity, LFP price, relabelled cells, LFP-only costs, driver cash flow |
+| `s13_model_comparison.py` | Calibration error, external error and complexity of the linear, power-law, square-root and proposed fade models on all external datasets |
+| `s14_review6.py` | Low/typical/high operating scenarios, alternative lead-acid ageing rules, ownership-cost scenarios, charging under other conditions, probability under the observed transfer errors, separated uncertainty sources, cell-to-cell variation, resistance growth |
 | `s08_breakeven_charging.py` | Break-even LFP price and life, tariff effect, charging feasibility |
 | `s09_literature.py` | Literature database and comparison tables |
 | `check_mc_corner.py` | Characterises the samples in which LFP is more expensive |
