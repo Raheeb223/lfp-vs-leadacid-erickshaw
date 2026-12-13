@@ -184,13 +184,13 @@
         "be_svy_mo": 29.53846153846154
       },
       {
-        "scenario": "BMS replaced once per pack, Tk 8,000",
-        "lcos_nom": 28.35626808507146,
-        "be_nom_mo": 75.6923076923077,
-        "lcos_bath": 31.06206968494343,
-        "be_bath_mo": 54.69230769230769,
-        "lcos_svy": 41.731189506486736,
-        "be_svy_mo": 27.923076923076927
+        "scenario": "BMS replaced once per pack, Tk 10,590",
+        "lcos_nom": 28.52405241502272,
+        "be_nom_mo": 73.84615384615385,
+        "lcos_bath": 31.26444169036554,
+        "be_bath_mo": 53.769230769230774,
+        "lcos_svy": 42.15214370008009,
+        "be_svy_mo": 27.46153846153846
       },
       {
         "scenario": "Charger replaced every 3 years",
@@ -229,29 +229,39 @@
         "be_svy_mo": 25.384615384615387
       },
       {
-        "scenario": "Pack and charger on a 24-month loan at 40%",
-        "lcos_nom": 32.56854071709152,
-        "be_nom_mo": 48.46153846153846,
-        "lcos_bath": 35.16750779813463,
-        "be_bath_mo": 39.69230769230769,
-        "lcos_svy": 45.16147028169726,
-        "be_svy_mo": 23.76923076923077
+        "scenario": "Pack and charger on a 24-month NGO loan at 27%",
+        "lcos_nom": 30.332250959384567,
+        "be_nom_mo": 58.153846153846146,
+        "lcos_bath": 32.93121804042768,
+        "be_bath_mo": 47.07692307692307,
+        "lcos_svy": 42.925180523990306,
+        "be_svy_mo": 26.53846153846154
+      },
+      {
+        "scenario": "Pack and charger on a 24-month moneylender loan at 55%",
+        "lcos_nom": 35.31949439855151,
+        "be_nom_mo": 39.46153846153846,
+        "lcos_bath": 37.918461479594626,
+        "be_bath_mo": 33.46153846153846,
+        "lcos_svy": 47.91242396315725,
+        "be_svy_mo": 21.461538461538463
       },
       {
         "scenario": "All of the above",
-        "lcos_nom": 48.5795918624414,
-        "be_nom_mo": 18.23076923076923,
-        "lcos_bath": 54.09244103501001,
-        "be_bath_mo": 15.23076923076923,
-        "lcos_svy": 63.95008992377335,
-        "be_svy_mo": 11.538461538461538
+        "lcos_nom": 46.51108643468571,
+        "be_nom_mo": 19.384615384615387,
+        "lcos_bath": 52.05852328272516,
+        "be_bath_mo": 16.153846153846153,
+        "lcos_svy": 62.13475435965974,
+        "be_svy_mo": 12.23076923076923
       }
     ],
     "assumptions": {
-      "bms_tk": 8000.0,
+      "bms_tk": 10590.0,
       "charger_every_y": 3.0,
       "disposal_tk": 2000.0,
-      "loan_rate": 0.4,
+      "loan_rate": 0.27,
+      "loan_rate_hi": 0.55,
       "loan_months": 24,
       "infant_month": 6
     }

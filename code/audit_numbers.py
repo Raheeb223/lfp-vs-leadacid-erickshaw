@@ -499,11 +499,15 @@ chk("Sec. 4.5", "P(LFP cheaper), e-rickshaw cells, 8-24 mo (%)", "22", 100 * pr[
 chk("Sec. 4.5", "P(LFP cheaper), Sadil cells, 8-18 mo (%)", "98", 100 * pr[((8, 18), "Sadil cells")]["p_lfp_cheaper"], 0)
 chk("Sec. 4.5", "Predicted LFP life, pooled transfer (y)", "4.9", pr[((8, 18), "pooled")]["lfp_life_y"]["median"], 1)
 ec = {r["scenario"].split(",")[0].split(" (")[0]: r for r in r6["economic_scenarios"]["rows"]}
-chk("Sec. 4.5", "Break-even, loan 40% (months)", "24", ec["Pack and charger on a 24-month loan at 40%"]["be_svy_mo"], 0)
+chk("Sec. 4.5", "Break-even, NGO loan 27% (months)", "26.5", ec["Pack and charger on a 24-month NGO loan at 27%"]["be_svy_mo"], 1)
+chk("Sec. 4.5", "Break-even, moneylender loan 55% (months)", "21.5", ec["Pack and charger on a 24-month moneylender loan at 55%"]["be_svy_mo"], 1)
+chk("Sec. 4.5", "Break-even, BMS Tk 10,590 (months)", "27.5", ec["BMS replaced once per pack"]["be_svy_mo"], 1)
+chk("Sec. 3.7", "Lead-acid trade-in value, low (% of Tk 72,000 set)", "15", 100 * (24000 - 13000) / 72000, 0)
+chk("Sec. 3.7", "Lead-acid trade-in value, high (% of Tk 72,000 set)", "18", 100 * (26000 - 13000) / 72000, 0)
 chk("Sec. 4.5", "Break-even, early failure (months)", "18", ec["First pack fails at month 6"]["be_svy_mo"], 0)
-chk("Sec. 4.5; Concl. 2", "Break-even, all ownership costs (months)", "11.5", ec["All of the above"]["be_svy_mo"], 1)
-chk("Sec. 4.5", "Break-even, all ownership costs, 280 Ah cells (months)", "15", ec["All of the above"]["be_bath_mo"], 0)
-chk("Sec. 4.5", "Break-even, all ownership costs, nominal (months)", "18", ec["All of the above"]["be_nom_mo"], 0)
+chk("Sec. 4.5; Concl. 2", "Break-even, all ownership costs (months)", "12", ec["All of the above"]["be_svy_mo"], 0)
+chk("Sec. 4.5", "Break-even, all ownership costs, 280 Ah cells (months)", "16", ec["All of the above"]["be_bath_mo"], 0)
+chk("Sec. 4.5", "Break-even, all ownership costs, nominal (months)", "19", ec["All of the above"]["be_nom_mo"], 0)
 sc6 = {r["scenario"]: r for r in r6["driving_scenarios"]}
 for lab, wh, e in (("Low demand", "27.6", "2.1"), ("Typical (base)", "34.0", "3.5"), ("High demand", "40.8", "5.3")):
     chk("Sec. 4.3", f"Specific energy, {lab} (Wh/km)", wh, sc6[lab]["wh_km"], 1)

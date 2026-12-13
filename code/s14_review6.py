@@ -137,8 +137,13 @@ for lab, kw, n100 in la_var:
 print(pd.DataFrame(lav).round(2).to_string(index=False))
 out["leadacid_variants"] = lav
 
-# ================================================================ (c) ownership-cost scenarios (assumed cost levels)
-ASSUME = dict(bms_tk=8000.0, charger_every_y=3.0, disposal_tk=2000.0, loan_rate=0.40, loan_months=24, infant_month=6)
+# ================================================================ (c) ownership-cost scenarios
+# Sourced levels: BMS Tk 10,590 = DALY 16S 48 V 100 A LiFePO4 BMS, BDTronics retail, accessed 13 Dec 2026;
+# loan 27% = effective rate of NGO loans advertised at 15% flat (BIDS, reported by bdnews24, 13 Oct 2026);
+# 24% = MRA microcredit ceiling, reducing balance (circular of 9 Sep 2019); 55% = mid-point of the 50-60%
+# charged by moneylenders (same BIDS report). Charger interval, disposal cost and month-6 failure are assumed.
+ASSUME = dict(bms_tk=10590.0, charger_every_y=3.0, disposal_tk=2000.0, loan_rate=0.27, loan_rate_hi=0.55,
+              loan_months=24, infant_month=6)
 pack_tk = E_LFP_STD * BASE["price_lfp"]; C0 = pack_tk + BASE["charger_lfp"]
 
 
@@ -158,20 +163,21 @@ def lfp_scenario(f, items):
         d += np.clip((soh10 - 0.8) / 0.2, 0, 1) * pack_tk * disc_t(10)
     if "disposal" in items:
         d += sum(ASSUME["disposal_tk"] * disc_t(t) for t in repl)
-    if "loan" in items:       # initial pack and charger on a 24-month loan instead of cash
-        i = ASSUME["loan_rate"] / 12; pay = C0 * i / (1 - (1 + i) ** -ASSUME["loan_months"])
+    if "loan" in items or "loan_hi" in items:   # initial pack and charger on a 24-month loan instead of cash
+        i = ASSUME["loan_rate_hi" if "loan_hi" in items else "loan_rate"] / 12; pay = C0 * i / (1 - (1 + i) ** -ASSUME["loan_months"])
         d += sum(pay * disc_t(m / 12) for m in range(1, ASSUME["loan_months"] + 1)) - C0
     return float(o["lcos"][0]) + d / epv, L
 
 
 ECON = [
     ("Base (model as in Section 3.6)", [], {}),
-    ("BMS replaced once per pack, Tk 8,000", ["bms"], {}),
+    ("BMS replaced once per pack, Tk 10,590", ["bms"], {}),
     ("Charger replaced every 3 years", ["charger"], {}),
     ("First pack fails at month 6, no warranty", ["infant"], {}),
     ("No residual value at year 10", ["no_residual"], {}),
     ("LFP disposal Tk 2,000 per pack; lead-acid scrap credit 25%", ["disposal"], dict(scrap_la=0.25)),
-    ("Pack and charger on a 24-month loan at 40%", ["loan"], {}),
+    ("Pack and charger on a 24-month NGO loan at 27%", ["loan"], {}),
+    ("Pack and charger on a 24-month moneylender loan at 55%", ["loan_hi"], {}),
     ("All of the above", ["bms", "charger", "infant", "no_residual", "disposal", "loan"], dict(scrap_la=0.25)),
 ]
 econ = []
