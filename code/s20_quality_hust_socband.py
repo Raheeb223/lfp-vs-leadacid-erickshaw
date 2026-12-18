@@ -116,6 +116,7 @@ k2r = last_ratio(k2); a228r = last_ratio(a228)
 sv = load_json("sadil_validation.json")["ratio_meas_pred"]
 bh = load_json("bharathamani_validation.json")["clipped 0.2C"]["implied_mult_cells123"]
 m280 = load_json("bath280_validation.json")["multiplier_end"]
+vf = load_json("vilsen_validation.json")
 k2r24 = k2r[(k2r["T"] == 24) & (k2r.t_d > 365)]
 GROUPS = {
     "TUM calibration cell": [1.0],
@@ -125,10 +126,12 @@ GROUPS = {
     "K2 design P, 24 C": k2r24[k2r24.type.str.endswith("P")].ratio.tolist(),
     "228 Ah prismatic, 25 C": a228r[a228r["T"] == 25].ratio.tolist(),
     "E-rickshaw test cells": bh,
+    "180 Ah forklift, 35-40 C": [vf["cell2"]["ratio_end"], vf["cell3"]["ratio_end"]],
 }
 k2r45 = k2r[(k2r["T"] == 45) & (k2r.t_d > 180)]
 G45 = dict(GROUPS)
 G45["Sadil LiFeYPO4, 45 C"] = sv[6:8]
+G45["180 Ah forklift, 45 C"] = [vf["cell1"]["ratio_end"]]
 G45["K2 design E, 45 C"] = k2r45[k2r45.type.str.endswith("E")].ratio.tolist()
 G45["K2 design P, 45 C"] = k2r45[k2r45.type.str.endswith("P")].ratio.tolist()
 G45["228 Ah prismatic, 45 C"] = a228r[a228r["T"] == 45].ratio.tolist()
@@ -197,7 +200,7 @@ out["mc_quality"] = mc
 
 # fix-v5 sensitivity of the data-based distribution to its groups (same samples, new draw seeds)
 G_noTUM = {k: v for k, v in GROUPS.items() if k != "TUM calibration cell"}
-G_cyc = {k: GROUPS[k] for k in ("Sadil LiFeYPO4, 25 C", "280 Ah prismatic (31-40 C)", "E-rickshaw test cells")}
+G_cyc = {k: GROUPS[k] for k in ("Sadil LiFeYPO4, 25 C", "280 Ah prismatic (31-40 C)", "E-rickshaw test cells", "180 Ah forklift, 35-40 C")}
 var = {}
 for nm, G, sd in (("data_le40C_all", GROUPS, SEED + 20), ("data_no_calibration_cell", G_noTUM, SEED + 22),
                   ("data_cycling_only", G_cyc, SEED + 23)):

@@ -140,9 +140,9 @@
 | Sec. 3.6 | Daily station energy, lead-acid (kWh) | 252 | 252.14 | -0.14 | Correct |  |
 | Sec. 4.7 | Station peaks reduction (%) | 56 | 55.68 | +0.32 | Correct |  |
 | Sec. 4.7 | Two-stage station peak (kW) | 57 | 56.89 | +0.11 | Correct |  |
-| Table S11 | Best LCOS, nominal, SOC cap 0.8, uncontrolled | 29.4 | 29.432 | -0.032 | Correct |  |
-| Table S11 | Best LCOS, nominal, SOC cap 0.8, scheduled | 29.0 | 29.023 | -0.023 | Correct |  |
 | Table S11 | Best LCOS, nominal, SOC cap 1.0, scheduled | 26.4 | 26.403 | -0.003 | Correct |  |
+| Table S11 | Best LCOS, nominal, SOC cap 0.8, scheduled | 29.0 | 29.023 | -0.023 | Correct |  |
+| Table S11 | Best LCOS, nominal, SOC cap 0.8, uncontrolled | 29.4 | 29.432 | -0.032 | Correct |  |
 | Table S11 | Best LCOS, survey-anchored, no cap, scheduled | 37.5 | 37.504 | -0.004 | Correct |  |
 | Sec. 4.7 | Two-stage life gain median (%) | 18 | 17.59 | +0.41 | Correct |  |
 | Sec. 4.7 | Two-stage LCOS gain median (%) | 8 | 7.58 | +0.42 | Correct |  |
@@ -442,12 +442,16 @@
 | Sec. 4.8 | Bootstrap corr ln_b0 - z_y | -1.00 | -0.9980 | -0.0020 | Correct |  |
 | Sec. 4.8 | Bootstrap corr b1 - b2 | -0.79 | -0.7860 | -0.0040 | Correct |  |
 | Sec. 4.8 | Bootstrap corr ln_ac - s1 | -0.70 | -0.7042 | +0.0042 | Correct |  |
-| Supp. S11 | P(LFP cheaper), pooled observed transfer, 8-18 mo (%) | 69 | 69.15 | -0.15 | Correct |  |
-| Supp. S11 | P(LFP cheaper), pooled, 8-24 mo (%) | 63 | 63.32 | -0.32 | Correct |  |
-| Supp. S11 | P(LFP cheaper), e-rickshaw cells, 8-18 mo (%) | 15 | 14.85 | +0.15 | Correct |  |
-| Supp. S11 | P(LFP cheaper), e-rickshaw cells, 8-24 mo (%) | 9 | 9.25 | -0.25 | Correct |  |
-| Supp. S11 | P(LFP cheaper), Sadil cells, 8-18 mo (%) | 96 | 96.10 | -0.10 | Correct |  |
-| Supp. S11 | Predicted LFP life, pooled transfer (y) | 4.9 | 4.894 | +0.006 | Correct |  |
+| Supp. S11 | P(LFP cheaper), pooled observed transfer, 8-18 mo (%) | 78 | 78.27 | -0.27 | Correct |  |
+| Supp. S11 | P(LFP cheaper), pooled, 8-24 mo (%) | 73 | 73.08 | -0.08 | Correct |  |
+| Supp. S11 | P(LFP cheaper), e-rickshaw cells, 8-18 mo (%) | 15 | 14.72 | +0.28 | Correct |  |
+| Supp. S11 | P(LFP cheaper), e-rickshaw cells, 8-24 mo (%) | 9 | 9.22 | -0.22 | Correct |  |
+| Supp. S11 | P(LFP cheaper), Sadil cells, 8-18 mo (%) | 96 | 96.00 | +0.00 | Correct |  |
+| Ext. Supp. | P(LFP cheaper), forklift cells, 8-18 mo (%) | 100 | 99.70 | +0.30 | Correct |  |
+| Ext. Supp. | P(LFP cheaper), forklift cells, 8-24 mo (%) | 97 | 96.75 | +0.25 | Correct |  |
+| Ext. Supp. | P(LFP cheaper), 280 Ah cell, 8-24 mo (%) | 99 | 98.85 | +0.15 | Correct |  |
+| Ext. Supp. | Predicted LFP life, pooled transfer, 97.5th (y) | 9.6 | 9.596 | +0.004 | Correct |  |
+| Supp. S11 | Predicted LFP life, pooled transfer (y) | 6.3 | 6.269 | +0.031 | Correct |  |
 | Sec. 4.5 | Break-even, NGO loan 27% (months) | 18.0 | 18.000 | +0.000 | Correct |  |
 | Sec. 4.5 | Break-even, moneylender loan 55% (months) | 14.8 | 14.769 | +0.031 | Correct |  |
 | Sec. 4.5 | Break-even, BMS Tk 10,590 (months) | 18.2 | 18.231 | -0.031 | Correct |  |
@@ -673,9 +677,12 @@
 | Table scen3 | Optimistic: LFP life (y) | 8.9 | 8.865 | +0.035 | Correct |  |
 | Table scen3 | Optimistic: break-even (months) | 55 | 55.15 | -0.15 | Correct |  |
 | Table scen3 | Optimistic: ratio | 1.9 | 1.929 | -0.029 | Correct |  |
-| Table scen3 | Base: LFP life (y) | 4.4 | 4.385 | +0.015 | Correct |  |
-| Table scen3 | Base: break-even (months) | 20 | 19.62 | +0.38 | Correct |  |
-| Table scen3 | Base: ratio | 2.7 | 2.682 | +0.018 | Correct |  |
+| Table scen3 | Base: LFP life (y) | 7.6 | 7.577 | +0.023 | Correct |  |
+| Table scen3 | Base: break-even (months) | 33 | 32.77 | +0.23 | Correct |  |
+| Table scen3 | Base: ratio | 2.8 | 2.775 | +0.025 | Correct |  |
+| Table scen3 | Survey-anchored: LFP life (y) | 4.4 | 4.385 | +0.015 | Correct |  |
+| Table scen3 | Survey-anchored: break-even (months) | 20 | 19.62 | +0.38 | Correct |  |
+| Table scen3 | Survey-anchored: ratio | 2.7 | 2.682 | +0.018 | Correct |  |
 | Table scen3 | Conservative: LFP life (y) | 1.9 | 1.885 | +0.015 | Correct |  |
 | Table scen3 | Conservative: break-even (months) | 5 | 5.31 | -0.31 | Correct |  |
 | Table scen3 | Conservative: ratio | 4.3 | 4.261 | +0.039 | Correct |  |
@@ -760,25 +767,25 @@
 | Sec. 4.3 | GP alone MAE max (pp) | 17 | 17.37 | -0.37 | Correct |  |
 | Sec. 4.3 | Pooled refit Ea (kJ/mol) | 31.0 | 31.024 | -0.024 | Correct |  |
 | Sec. 4.3 | Pooled refit time exponent | 0.64 | 0.6439 | -0.0039 | Correct |  |
-| Sec. 4.11; Table keyrob | Data-based quality: LFP life median (y) | 8.0 | 8.000 | +0.000 | Correct |  |
-| Sec. 4.11; Table keyrob | Data-based quality: LFP life 2.5th (y) | 1.7 | 1.654 | +0.046 | Correct |  |
-| Sec. 4.11; Table keyrob | Data-based quality: LFP life 97.5th (y) | 14.3 | 14.270 | +0.030 | Correct |  |
+| Sec. 4.11; Table keyrob | Data-based quality: LFP life median (y) | 7.6 | 7.587 | +0.013 | Correct |  |
+| Sec. 4.11; Table keyrob | Data-based quality: LFP life 2.5th (y) | 1.7 | 1.673 | +0.027 | Correct |  |
+| Sec. 4.11; Table keyrob | Data-based quality: LFP life 97.5th (y) | 14.2 | 14.154 | +0.046 | Correct |  |
 | Sec. 4.11; Table keyrob | Uniform quality (same samples): LFP life median (y) | 4.2 | 4.231 | -0.031 | Correct |  |
 | Sec. 4.11; Table keyrob | Uniform quality: LFP life 2.5th (y) | 2.2 | 2.173 | +0.027 | Correct |  |
 | Sec. 4.11; Table keyrob | Uniform quality: LFP life 97.5th (y) | 10.8 | 10.827 | -0.027 | Correct |  |
 | Sec. 4.7; 4.11; Table belife | Data-based: break-even median (months) | 34 | 34.15 | -0.15 | Correct |  |
-| Sec. 4.7; 4.11; Table belife | Data-based: break-even 2.5th (months) | 6.7 | 6.692 | +0.008 | Correct |  |
-| Sec. 4.7; 4.11; Table belife | Data-based: break-even 97.5th (months) | 95 | 95.31 | -0.31 | Correct |  |
+| Sec. 4.7; 4.11; Table belife | Data-based: break-even 2.5th (months) | 6.9 | 6.923 | -0.023 | Correct |  |
+| Sec. 4.7; 4.11; Table belife | Data-based: break-even 97.5th (months) | 93 | 92.85 | +0.15 | Correct |  |
 | Sec. 4.11 | Uniform (same samples): break-even median (months) | 20.5 | 20.538 | -0.038 | Correct |  |
 | Sec. 4.11 | Uniform: break-even 2.5th (months) | 8.1 | 8.077 | +0.023 | Correct |  |
 | Sec. 4.11 | Uniform: break-even 97.5th (months) | 66 | 65.78 | +0.22 | Correct |  |
-| Sec. 4.11 | Data-based: share LFP cheaper (%) | 74 | 74.45 | -0.45 | Correct |  |
+| Sec. 4.11 | Data-based: share LFP cheaper (%) | 74 | 74.22 | -0.22 | Correct |  |
 | Sec. 4.11 | Uniform: share LFP cheaper (%) | 52 | 51.95 | +0.05 | Correct |  |
-| Sec. 4.11 | With 45 C: LFP life median (y) | 8.6 | 8.606 | -0.006 | Correct |  |
-| Sec. 4.11 | With 45 C: break-even median (months) | 37 | 37.15 | -0.15 | Correct |  |
-| Sec. 4.11 | Data-based: scheduling gain median (%) | 22 | 21.63 | +0.37 | Correct |  |
-| Sec. 4.11 | Data-based multiplier median | 1.19 | 1.1863 | +0.0037 | Correct |  |
-| Sec. 4.11 | Data-based multiplier 2.5th | 0.89 | 0.8894 | +0.0006 | Correct |  |
+| Sec. 4.11 | With 45 C: LFP life median (y) | 7.9 | 7.923 | -0.023 | Correct |  |
+| Sec. 4.11 | With 45 C: break-even median (months) | 35 | 35.31 | -0.31 | Correct |  |
+| Sec. 4.11 | Data-based: scheduling gain median (%) | 22 | 21.65 | +0.35 | Correct |  |
+| Sec. 4.11 | Data-based multiplier median | 1.30 | 1.3017 | -0.0017 | Correct |  |
+| Sec. 4.11 | Data-based multiplier 2.5th | 0.89 | 0.8923 | -0.0023 | Correct |  |
 | Sec. 4.11 | Data-based multiplier 97.5th | 2.81 | 2.8092 | +0.0008 | Correct |  |
 | Sec. 4.11 | Uniform multiplier median | 1.76 | 1.7582 | +0.0018 | Correct |  |
 | Sec. 4.9 (SOC band); Abstract | R1.23 MC gain median (%) | 12 | 12.31 | -0.31 | Correct |  |
@@ -790,13 +797,13 @@
 | Sec. 4.9 (SOC band); Abstract | R1.37 MC gain median (%) | 20 | 19.65 | +0.35 | Correct |  |
 | Sec. 4.9 (SOC band) | R1.37 MC gain 2.5th (%) | 15 | 14.88 | +0.12 | Correct |  |
 | Sec. 4.9 (SOC band) | R1.37 MC gain 97.5th (%) | 27 | 26.81 | +0.19 | Correct |  |
-| Sec. 4.9 (SOC band) | R1.37 MC gain, data-based quality (%) | 19 | 18.86 | +0.14 | Correct |  |
+| Sec. 4.9 (SOC band) | R1.37 MC gain, data-based quality (%) | 19 | 18.87 | +0.13 | Correct |  |
 | Table chg | R1.37 deterministic nominal gain (%) | 18 | 18.44 | -0.44 | Correct |  |
 | Sec. 4.9 (SOC band) | R1.37 ratio 100/25 SOC | 1.77 | 1.7744 | -0.0044 | Correct |  |
 | Sec. 4.9 (SOC band); Abstract | R1.69 MC gain median (%) | 34 | 33.68 | +0.32 | Correct |  |
 | Sec. 4.9 (SOC band) | R1.69 MC gain 2.5th (%) | 26 | 25.69 | +0.31 | Correct |  |
 | Sec. 4.9 (SOC band) | R1.69 MC gain 97.5th (%) | 45 | 44.74 | +0.26 | Correct |  |
-| Sec. 4.9 (SOC band) | R1.69 MC gain, data-based quality (%) | 32 | 31.79 | +0.21 | Correct |  |
+| Sec. 4.9 (SOC band) | R1.69 MC gain, data-based quality (%) | 32 | 31.81 | +0.19 | Correct |  |
 | Table chg | R1.69 deterministic nominal gain (%) | 32 | 31.73 | +0.27 | Correct |  |
 | Sec. 4.9 (SOC band) | R1.69 ratio 100/25 SOC | 2.38 | 2.3785 | +0.0015 | Correct |  |
 | Table belife; Sec. 4.7 (step 20 rerun) | 3y service life MC median | 15.5 | 15.462 | +0.038 | Correct |  |
@@ -832,50 +839,50 @@
 | Table 16 | Median LFP life, uniform, draw of step 6 (y) | 4.3 | 4.269 | +0.031 | Correct |  |
 | Sec. 4.11; Table 17 | Median LFP life, uniform, paired draw of step 20 (y) | 4.2 | 4.231 | -0.031 | Correct |  |
 | Sec. 4.11; Table 17 | Second draw labelled where 4.2 is printed | the draw of Supplementary Table~S17 gives 4.3 (2.2--10.9); Supplementary Table~S17: 4.3) | text |  | Correct |  |
-| Sec. 3.7; Sec. 4.11 | Quality-distribution groups at or below 40 C | 7 | 7.00 | +0.00 | Correct |  |
-| Sec. 4.11; Table 17; Supp. S7 | Cycled external cells behind the life range | 8 | 8.00 | +0.00 | Correct |  |
-| Sec. 3.7; Sec. 4.11; Supp. S7 | Group and cell counts named consistently | seven cell groups tested at or below 40~$^\circ$C, the calibration cell, three cycling groups and three calendar groups; | text |  | Correct |  |
+| Sec. 3.7; Sec. 4.11 | Quality-distribution groups at or below 40 C | 8 | 8.00 | +0.00 | Correct |  |
+| Sec. 4.11; Table 17; Supp. S7 | Cycled external cells behind the life range | 10 | 10.00 | +0.00 | Correct |  |
+| Sec. 3.7; Sec. 4.11; Supp. S7 | Group and cell counts named consistently | eight cell groups tested at or below 40~$^\circ$C, the calibration cell, four cycling groups and three calendar groups;  | text |  | Correct |  |
 | Sec. 4.9; Sec. 4.12; Supp. S5 | Charging life gain over temperature/solar/day checks, low (%) | 15 | 15.29 | -0.29 | Correct |  |
 | Sec. 4.9; Sec. 4.12; Supp. S5 | Charging life gain over temperature/solar/day checks, high (%) | 24 | 23.94 | +0.06 | Correct |  |
 | Sec. 4.9; Sec. 4.12; Supp. S5 | Charging-gain range printed once | keep it at 15--24\%; stays at 15--24\%; stays at 15--24\% | text |  | Correct |  |
 | Fig. 2b; Tables 12, 17, S5; Sec. 4.7 | No 'field-anchored'/'field-reported' labels |  | text |  | Correct |  |
 | Fig. 2b | Panel label for x1.76 | survey-anchored | - |  | Correct | s02b_external_sadil.py |
-| Fig. 1 | Flow diagram lists all datasets | Bath, MIT, K2, 228, HUST, Bharathamani, 4 other cell types | - |  | Correct |  |
+| Fig. 1 | Flow diagram lists all datasets | Bath, Aalborg, MIT, K2, 228, HUST, Bharathamani, 5 other cell types | - |  | Correct |  |
 | References | Lam et al. 2025 DOI | 10.1016/j.joule.2024.11.013 | - |  | Correct | refs.bib |
 | References | Licence notes brace-protected (no 'cC BY') | {{CC BY} | - |  | Correct | 0 unprotected |
 | Abstract; Sec. 4.3; 4.9; Table evid; Discussion; Conclusions; Supp. S7 | K2 SOC band printed consistently | 1.23--1.69; 12--34\%; 1.23--1.69 | text |  | Correct |  |
-| Table qvar (Sec. 4.11) | All seven groups: mult median | 1.19 | 1.1863 | +0.0037 | Correct |  |
-| Table qvar (Sec. 4.11) | All seven groups: mult lo95 | 0.89 | 0.8894 | +0.0006 | Correct |  |
-| Table qvar (Sec. 4.11) | All seven groups: mult hi95 | 2.81 | 2.8092 | +0.0008 | Correct |  |
-| Table qvar (Sec. 4.11) | All seven groups: life_sched median | 8.0 | 8.000 | +0.000 | Correct |  |
-| Table qvar (Sec. 4.11) | All seven groups: life_sched lo95 | 1.7 | 1.654 | +0.046 | Correct |  |
-| Table qvar (Sec. 4.11) | All seven groups: life_sched hi95 | 14.3 | 14.270 | +0.030 | Correct |  |
-| Table qvar (Sec. 4.11) | All seven groups: be_flooded_sched_months median | 34 | 34.15 | -0.15 | Correct |  |
-| Table qvar (Sec. 4.11) | All seven groups: be_flooded_sched_months lo95 | 6.7 | 6.692 | +0.008 | Correct |  |
-| Table qvar (Sec. 4.11) | All seven groups: be_flooded_sched_months hi95 | 95 | 95.31 | -0.31 | Correct |  |
-| Table qvar (Sec. 4.11) | All seven groups: share LFP cheaper (%) | 74 | 74.45 | -0.45 | Correct |  |
-| Table qvar (Sec. 4.11) | Without the calibration cell: mult median | 1.19 | 1.1863 | +0.0037 | Correct |  |
-| Table qvar (Sec. 4.11) | Without the calibration cell: mult lo95 | 0.89 | 0.8894 | +0.0006 | Correct |  |
-| Table qvar (Sec. 4.11) | Without the calibration cell: mult hi95 | 2.81 | 2.8092 | +0.0008 | Correct |  |
-| Table qvar (Sec. 4.11) | Without the calibration cell: life_sched median | 7.2 | 7.240 | -0.040 | Correct |  |
-| Table qvar (Sec. 4.11) | Without the calibration cell: life_sched lo95 | 1.6 | 1.635 | -0.035 | Correct |  |
-| Table qvar (Sec. 4.11) | Without the calibration cell: life_sched hi95 | 14.6 | 14.577 | +0.023 | Correct |  |
-| Table qvar (Sec. 4.11) | Without the calibration cell: be_flooded_sched_months median | 32 | 31.62 | +0.38 | Correct |  |
-| Table qvar (Sec. 4.11) | Without the calibration cell: be_flooded_sched_months lo95 | 6.7 | 6.692 | +0.008 | Correct |  |
-| Table qvar (Sec. 4.11) | Without the calibration cell: be_flooded_sched_months hi95 | 89 | 89.38 | -0.38 | Correct |  |
-| Table qvar (Sec. 4.11) | Without the calibration cell: share LFP cheaper (%) | 70 | 70.28 | -0.28 | Correct |  |
-| Table qvar (Sec. 4.11) | Cycling groups only: mult median | 1.70 | 1.7020 | -0.0020 | Correct |  |
-| Table qvar (Sec. 4.11) | Cycling groups only: mult lo95 | 1.19 | 1.1863 | +0.0037 | Correct |  |
-| Table qvar (Sec. 4.11) | Cycling groups only: mult hi95 | 2.81 | 2.8092 | +0.0008 | Correct |  |
-| Table qvar (Sec. 4.11) | Cycling groups only: life_sched median | 4.9 | 4.894 | +0.006 | Correct |  |
-| Table qvar (Sec. 4.11) | Cycling groups only: life_sched lo95 | 1.6 | 1.577 | +0.023 | Correct |  |
-| Table qvar (Sec. 4.11) | Cycling groups only: life_sched hi95 | 9.7 | 9.712 | -0.012 | Correct |  |
-| Table qvar (Sec. 4.11) | Cycling groups only: be_flooded_sched_months median | 23 | 22.85 | +0.15 | Correct |  |
-| Table qvar (Sec. 4.11) | Cycling groups only: be_flooded_sched_months lo95 | 6.0 | 6.000 | +0.000 | Correct |  |
-| Table qvar (Sec. 4.11) | Cycling groups only: be_flooded_sched_months hi95 | 65 | 64.85 | +0.15 | Correct |  |
-| Table qvar (Sec. 4.11) | Cycling groups only: share LFP cheaper (%) | 53 | 53.00 | +0.00 | Correct |  |
-| Table qvar (Sec. 4.11) | Uniform multiplier 2.5th | 1.04 | 1.0381 | +0.0019 | Correct |  |
-| Table qvar (Sec. 4.11) | Uniform multiplier 97.5th | 2.46 | 2.4591 | +0.0009 | Correct |  |
+| Supp. Table S21 (Sec. 4.11) | All eight groups: mult median | 1.30 | 1.3017 | -0.0017 | Correct |  |
+| Supp. Table S21 (Sec. 4.11) | All eight groups: mult lo95 | 0.89 | 0.8923 | -0.0023 | Correct |  |
+| Supp. Table S21 (Sec. 4.11) | All eight groups: mult hi95 | 2.81 | 2.8092 | +0.0008 | Correct |  |
+| Supp. Table S21 (Sec. 4.11) | All eight groups: life_sched median | 7.6 | 7.587 | +0.013 | Correct |  |
+| Supp. Table S21 (Sec. 4.11) | All eight groups: life_sched lo95 | 1.7 | 1.673 | +0.027 | Correct |  |
+| Supp. Table S21 (Sec. 4.11) | All eight groups: life_sched hi95 | 14.2 | 14.154 | +0.046 | Correct |  |
+| Supp. Table S21 (Sec. 4.11) | All eight groups: be_flooded_sched_months median | 34 | 34.15 | -0.15 | Correct |  |
+| Supp. Table S21 (Sec. 4.11) | All eight groups: be_flooded_sched_months lo95 | 6.9 | 6.923 | -0.023 | Correct |  |
+| Supp. Table S21 (Sec. 4.11) | All eight groups: be_flooded_sched_months hi95 | 93 | 92.85 | +0.15 | Correct |  |
+| Supp. Table S21 (Sec. 4.11) | All eight groups: share LFP cheaper (%) | 74 | 74.22 | -0.22 | Correct |  |
+| Supp. Table S21 (Sec. 4.11) | Without the calibration cell: mult median | 1.30 | 1.3017 | -0.0017 | Correct |  |
+| Supp. Table S21 (Sec. 4.11) | Without the calibration cell: mult lo95 | 0.89 | 0.8894 | +0.0006 | Correct |  |
+| Supp. Table S21 (Sec. 4.11) | Without the calibration cell: mult hi95 | 2.81 | 2.8092 | +0.0008 | Correct |  |
+| Supp. Table S21 (Sec. 4.11) | Without the calibration cell: life_sched median | 7.2 | 7.173 | +0.027 | Correct |  |
+| Supp. Table S21 (Sec. 4.11) | Without the calibration cell: life_sched lo95 | 1.7 | 1.654 | +0.046 | Correct |  |
+| Supp. Table S21 (Sec. 4.11) | Without the calibration cell: life_sched hi95 | 14.3 | 14.308 | -0.008 | Correct |  |
+| Supp. Table S21 (Sec. 4.11) | Without the calibration cell: be_flooded_sched_months median | 32 | 32.31 | -0.31 | Correct |  |
+| Supp. Table S21 (Sec. 4.11) | Without the calibration cell: be_flooded_sched_months lo95 | 6.9 | 6.923 | -0.023 | Correct |  |
+| Supp. Table S21 (Sec. 4.11) | Without the calibration cell: be_flooded_sched_months hi95 | 87 | 86.77 | +0.23 | Correct |  |
+| Supp. Table S21 (Sec. 4.11) | Without the calibration cell: share LFP cheaper (%) | 72 | 72.15 | -0.15 | Correct |  |
+| Supp. Table S21 (Sec. 4.11) | Cycling groups only: mult median | 1.48 | 1.4780 | +0.0020 | Correct |  |
+| Supp. Table S21 (Sec. 4.11) | Cycling groups only: mult lo95 | 1.19 | 1.1863 | +0.0037 | Correct |  |
+| Supp. Table S21 (Sec. 4.11) | Cycling groups only: mult hi95 | 2.81 | 2.8092 | +0.0008 | Correct |  |
+| Supp. Table S21 (Sec. 4.11) | Cycling groups only: life_sched median | 6.2 | 6.212 | -0.012 | Correct |  |
+| Supp. Table S21 (Sec. 4.11) | Cycling groups only: life_sched lo95 | 1.6 | 1.596 | +0.004 | Correct |  |
+| Supp. Table S21 (Sec. 4.11) | Cycling groups only: life_sched hi95 | 9.7 | 9.654 | +0.046 | Correct |  |
+| Supp. Table S21 (Sec. 4.11) | Cycling groups only: be_flooded_sched_months median | 27 | 27.23 | -0.23 | Correct |  |
+| Supp. Table S21 (Sec. 4.11) | Cycling groups only: be_flooded_sched_months lo95 | 6.2 | 6.231 | -0.031 | Correct |  |
+| Supp. Table S21 (Sec. 4.11) | Cycling groups only: be_flooded_sched_months hi95 | 67 | 66.70 | +0.30 | Correct |  |
+| Supp. Table S21 (Sec. 4.11) | Cycling groups only: share LFP cheaper (%) | 60 | 60.05 | -0.05 | Correct |  |
+| Supp. Table S21 (Sec. 4.11) | Uniform multiplier 2.5th | 1.04 | 1.0381 | +0.0019 | Correct |  |
+| Supp. Table S21 (Sec. 4.11) | Uniform multiplier 97.5th | 2.46 | 2.4591 | +0.0009 | Correct |  |
 | Table domain; Sec. 4.12 | Longest calendar test (y) | 2.4 | 2.423 | -0.023 | Correct |  |
 | Table domain caption | Longest calendar test (h) | 21241 | 21241.00 | +0.00 | Correct |  |
 | Table domain caption | Largest in-domain throughput (FEC) | 10613 | 10613.38 | -0.38 | Correct |  |
@@ -982,11 +989,12 @@
 | Table belife (fill) | 3y_r40: MC uncontrolled 2.5th | 6.9 | 6.923 | -0.023 | Correct |  |
 | Table belife (fill) | 3y_r40: MC uncontrolled 97.5th | 19.6 | 19.615 | -0.015 | Correct |  |
 | Table belife (fill) | 3y_r40: deterministic | 12 | 11.77 | +0.23 | Correct |  |
-| Table belife (fill) | Data-based: MC uncontrolled median | 28 | 27.92 | +0.08 | Correct |  |
-| Table belife (fill) | Data-based: MC uncontrolled 2.5th | 5.3 | 5.308 | -0.008 | Correct |  |
-| Table belife (fill) | Data-based: MC uncontrolled 97.5th | 79 | 79.25 | -0.25 | Correct |  |
-| Table belife (fill) | Data-based: median multiplier | 1.19 | 1.1863 | +0.0037 | Correct |  |
-| Table belife (fill) | Data-based: deterministic at median, base set (upper end) | 38 | 38.08 | -0.08 | Correct |  |
+| Table belife (fill) | Data-based: MC uncontrolled median | 28 | 28.15 | -0.15 | Correct |  |
+| Table belife (fill) | Data-based: MC uncontrolled 2.5th | 5.5 | 5.538 | -0.038 | Correct |  |
+| Table belife (fill) | Data-based: MC uncontrolled 97.5th | 76 | 75.72 | +0.28 | Correct |  |
+| Table belife (fill) | Data-based: median multiplier | 1.30 | 1.3017 | -0.0017 | Correct |  |
+| Table belife (fill) | Data-based: deterministic at median, base set (upper end) | 33 | 32.77 | +0.23 | Correct |  |
+| Table belife (fill) | Data-based: deterministic at median, uncontrolled (lower end) | 28 | 28.38 | -0.38 | Correct |  |
 | Table chg (step 20b) | SOC ratio 1.23: nominal gain_S_vs_U (%) | 12 | 11.85 | +0.15 | Correct |  |
 | Table chg (step 20b) | SOC ratio 1.23: nominal gain_S_vs_U01 (%) | 10 | 10.50 | -0.50 | Correct |  |
 | Table chg (step 20b) | SOC ratio 1.23: survey-anchored gain_S_vs_U (%) | 14 | 14.36 | -0.36 | Correct |  |
@@ -1012,4 +1020,55 @@
 | Sec. 4.2 (SOC at rest; step 23) | Grolleau 60 C: time to 20% loss, 30%/100% SOC | 1.7 | 1.667 | +0.033 | Correct |  |
 | Sec. 4.2 (SOC at rest; step 23) | Model time ratio to equal loss, 30%/100% SOC | 2.9 | 2.895 | +0.005 | Correct |  |
 | Abstract | Abstract within 250 words |  | text |  | Correct |  |
-| Abstract | Word count | <=250 | 240 |  | Correct |  |
+| Abstract | Word count | <=250 | 222 |  | Correct |  |
+| Sec. 4.2 (forklift) | 35 C measured loss (%) | 15.6 | 15.604 | -0.004 | Correct |  |
+| Sec. 4.2 (forklift) | 35 C predicted loss (%) | 12.0 | 11.987 | +0.013 | Correct |  |
+| Sec. 4.2; Table valid (forklift) | 35 C ratio | 1.30 | 1.3017 | -0.0017 | Correct |  |
+| Sec. 4.2 (forklift) | 40 C measured loss (%) | 18.3 | 18.292 | +0.008 | Correct |  |
+| Sec. 4.2 (forklift) | 40 C predicted loss (%) | 14.0 | 13.997 | +0.003 | Correct |  |
+| Sec. 4.2; Table valid (forklift) | 40 C ratio | 1.31 | 1.3068 | +0.0032 | Correct |  |
+| Sec. 4.2 (forklift) | 45 C measured loss (%) | 22.4 | 22.424 | -0.024 | Correct |  |
+| Sec. 4.2 (forklift) | 45 C predicted loss (%) | 15.9 | 15.944 | -0.044 | Correct |  |
+| Sec. 4.2; Table valid (forklift) | 45 C ratio | 1.41 | 1.4064 | +0.0036 | Correct |  |
+| Sec. 4.2 (forklift) | days min | 825 | 825.06 | -0.06 | Correct |  |
+| Sec. 4.2 (forklift) | days max | 902 | 901.96 | +0.04 | Correct |  |
+| Sec. 4.2; Table data (forklift) | FEC min | 1391 | 1391.12 | -0.12 | Correct |  |
+| Sec. 4.2; Table data (forklift) | FEC max | 1518 | 1518.24 | -0.24 | Correct |  |
+| Sec. 4.2 (forklift) | calendar share min (%) | 72 | 71.66 | +0.34 | Correct |  |
+| Sec. 4.2 (forklift) | calendar share max (%) | 77 | 76.89 | +0.11 | Correct |  |
+| Sec. 4.2 (forklift) | ratio from round 1, min | 1.17 | 1.1682 | +0.0018 | Correct |  |
+| Sec. 4.2 (forklift) | ratio from round 1, max | 1.40 | 1.3980 | +0.0020 | Correct |  |
+| Sec. 3.3; Sec. 4.2 (forklift) | rainflow DoD (mean of cells) | 0.25 | 0.2521 | -0.0021 | Correct |  |
+| Sec. 4.2 (forklift) | DoD 0.40: max ratio change | 0.01 | 0.0036 | +0.0064 | Minor rounding |  |
+| Sec. 4.2 (forklift) | SOC +10: ratio drop min | 0.05 | 0.0564 | -0.0064 | Minor rounding |  |
+| Sec. 4.2 (forklift) | SOC +10: ratio drop max | 0.07 | 0.0669 | +0.0031 | Correct |  |
+| Table models (forklift) | proposed RMSE min (pp) | 2.7 | 2.690 | +0.010 | Correct |  |
+| Table models (forklift) | proposed RMSE max (pp) | 4.0 | 4.008 | -0.008 | Correct |  |
+| Table models (forklift) | sqrt RMSE min (pp) | 2.2 | 2.189 | +0.011 | Correct |  |
+| Table models (forklift) | sqrt RMSE max (pp) | 3.5 | 3.497 | +0.003 | Correct |  |
+| Table models (forklift) | power RMSE min (pp) | 4.9 | 4.890 | +0.010 | Correct |  |
+| Table models (forklift) | power RMSE max (pp) | 8.8 | 8.767 | +0.033 | Correct |  |
+| Table models (forklift) | linear RMSE min (pp) | 8.4 | 8.437 | -0.037 | Correct |  |
+| Table models (forklift) | linear RMSE max (pp) | 12.3 | 12.325 | -0.025 | Correct |  |
+| Table models (forklift) | ratio_end_sqrt min | 1.26 | 1.2555 | +0.0045 | Correct |  |
+| Table models (forklift) | ratio_end_sqrt max | 1.36 | 1.3594 | +0.0006 | Correct |  |
+| Table models (forklift) | ratio_end_pow min | 1.78 | 1.7790 | +0.0010 | Correct |  |
+| Table models (forklift) | ratio_end_pow max | 2.45 | 2.4475 | +0.0025 | Correct |  |
+| Table models (forklift) | ratio_end_lin min | 3.50 | 3.4967 | +0.0033 | Correct |  |
+| Table models (forklift) | ratio_end_lin max | 4.64 | 4.6420 | -0.0020 | Correct |  |
+| Sec. 4.2 (forklift) | 35 C: share of profile parts substituted (%) | 17 | 16.98 | +0.02 | Correct |  |
+| Sec. 4.2 (forklift) | 35 C: ratio over fully logged rounds | 1.20 | 1.2020 | -0.0020 | Correct |  |
+| Sec. 4.2 (forklift) | 40 C: share of profile parts substituted (%) | 14 | 13.79 | +0.21 | Correct |  |
+| Sec. 4.2 (forklift) | 40 C: ratio over fully logged rounds | 1.31 | 1.3075 | +0.0025 | Correct |  |
+| Sec. 4.2 (forklift) | 45 C: share of profile parts substituted (%) | 13 | 12.93 | +0.07 | Correct |  |
+| Sec. 4.2 (forklift) | 45 C: ratio over fully logged rounds | 1.44 | 1.4375 | +0.0025 | Correct |  |
+| Sec. 4.2 (forklift) | parts per cell min | 106 | 106.00 | +0.00 | Correct |  |
+| Sec. 4.2 (forklift) | parts per cell max | 116 | 116.00 | +0.00 | Correct |  |
+| Sec. 4.2 (forklift) | parts lost min | 13 | 13.00 | +0.00 | Correct |  |
+| Sec. 4.2 (forklift) | parts lost max | 15 | 15.00 | +0.00 | Correct |  |
+| Sec. 4.2 (forklift) | parts failing check min | 2 | 2.00 | +0.00 | Correct |  |
+| Sec. 4.2 (forklift) | parts failing check max | 3 | 3.00 | +0.00 | Correct |  |
+| Sec. 4.2 (forklift) | fully logged rounds min | 38 | 38.00 | +0.00 | Correct |  |
+| Sec. 4.2 (forklift) | fully logged rounds max | 40 | 40.00 | +0.00 | Correct |  |
+| Table models (forklift) | bootstrap ratio low | 1.16 | 1.1638 | -0.0038 | Correct |  |
+| Table models (forklift) | bootstrap ratio high | 1.57 | 1.5679 | +0.0021 | Correct |  |

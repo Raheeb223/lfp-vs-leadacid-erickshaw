@@ -25,7 +25,7 @@ W = 27     # data-box width
 D = [(45.0, 3.6, "TUM LFP calendar ageing (calibration)\n17 test points, 0-60 °C, 0-100 % SOC", False),
      (40.4, 3.6, "TUM LFP cycle ageing (calibration)\n16 static tests; 2 PV profiles held out", False),
      (31.0, 8.4, "External cycling tests, no refitting\nSadil et al. LiFeYPO$_4$: 8 tests, 5-45 °C\n"
-                 "Bath 280 Ah prismatic: 700 cycles, 1C\nBharathamani et al. e-rickshaw: 4 cells\n"
+                 "Bath 280 Ah prismatic: 700 cycles, 1C\nAalborg 180 Ah: 3 cells, forklift, 35-45 °C\nBharathamani et al. e-rickshaw: 4 cells\n"
                  "HUST A123-type: 77 cells, about 2C", False),
      (24.8, 5.2, "External calendar tests, no refitting\nStanford K2: 80 cells, 24-85 °C, 50 and\n"
                  "100 % SOC; 228 Ah prismatic: 6 cells", False),
@@ -44,7 +44,7 @@ box(36, 19, 22.5, 9, "1RC Thevenin model (pack)\nfit: DST; test: US06, FUDS\nveh
 box(36, 5.5, 27, 9, "Weekly ageing loop (15 y simulated)\nhourly SOC/temperature profile\nLFP vs lead-acid (Miner damage)")
 box(36, -3.4, 27, 5.0, "Data-quality audit: excluded from\ncalibration and testing", dashed=True, fs=5.6)
 # outputs
-box(73, 33, 26, 11, "Fitted fade law (95 % CIs)\ncross-validated; tested on\n4 other cell types under cycling\n"
+box(73, 33, 26, 11, "Fitted fade law (95 % CIs)\ncross-validated; tested on\n5 other cell types under cycling\n"
     "and 2 makers' calendar cells;\ncell-quality multipliers")
 box(73, 19, 26, 9, "Break-even map: LFP vs\nlead-acid pack life\nLCOS over 10 y, cost per km")
 box(73, 5.5, 26, 9, "Monte Carlo bands (N = 4000)\nSobol indices (16 384 runs)\nset types, ownership costs")

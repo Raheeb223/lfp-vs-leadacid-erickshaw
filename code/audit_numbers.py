@@ -512,12 +512,16 @@ chk("Sec. 4.8", "Bootstrap corr ln_b0 - z_y", "-1.00", cz[("ln_b0", "z_y")], 2)
 chk("Sec. 4.8", "Bootstrap corr b1 - b2", "-0.79", cz[("b1", "b2")], 2)
 chk("Sec. 4.8", "Bootstrap corr ln_ac - s1", "-0.70", cz[("ln_ac", "s1")], 2)
 pr = {(tuple(r["la_range_mo"]), r["lfp_multiplier"]): r for r in r6["probability_observed_transfer"]["rows"]}
-chk("Supp. S11", "P(LFP cheaper), pooled observed transfer, 8-18 mo (%)", "69", 100 * pr[((8, 18), "pooled")]["p_lfp_cheaper"], 0)
-chk("Supp. S11", "P(LFP cheaper), pooled, 8-24 mo (%)", "63", 100 * pr[((8, 24), "pooled")]["p_lfp_cheaper"], 0)
+chk("Supp. S11", "P(LFP cheaper), pooled observed transfer, 8-18 mo (%)", "78", 100 * pr[((8, 18), "pooled")]["p_lfp_cheaper"], 0)
+chk("Supp. S11", "P(LFP cheaper), pooled, 8-24 mo (%)", "73", 100 * pr[((8, 24), "pooled")]["p_lfp_cheaper"], 0)
 chk("Supp. S11", "P(LFP cheaper), e-rickshaw cells, 8-18 mo (%)", "15", 100 * pr[((8, 18), "e-rickshaw cells")]["p_lfp_cheaper"], 0)
 chk("Supp. S11", "P(LFP cheaper), e-rickshaw cells, 8-24 mo (%)", "9", 100 * pr[((8, 24), "e-rickshaw cells")]["p_lfp_cheaper"], 0)
 chk("Supp. S11", "P(LFP cheaper), Sadil cells, 8-18 mo (%)", "96", 100 * pr[((8, 18), "Sadil cells")]["p_lfp_cheaper"], 0)
-chk("Supp. S11", "Predicted LFP life, pooled transfer (y)", "4.9", pr[((8, 18), "pooled")]["lfp_life_y"]["median"], 1)
+chk("Ext. Supp.", "P(LFP cheaper), forklift cells, 8-18 mo (%)", "100", 100 * pr[((8, 18), "180 Ah forklift cells")]["p_lfp_cheaper"], 0)
+chk("Ext. Supp.", "P(LFP cheaper), forklift cells, 8-24 mo (%)", "97", 100 * pr[((8, 24), "180 Ah forklift cells")]["p_lfp_cheaper"], 0)
+chk("Ext. Supp.", "P(LFP cheaper), 280 Ah cell, 8-24 mo (%)", "99", 100 * pr[((8, 24), "280 Ah cell")]["p_lfp_cheaper"], 0)
+chk("Ext. Supp.", "Predicted LFP life, pooled transfer, 97.5th (y)", "9.6", pr[((8, 18), "pooled")]["lfp_life_y"]["hi95"], 1)
+chk("Supp. S11", "Predicted LFP life, pooled transfer (y)", "6.3", pr[((8, 18), "pooled")]["lfp_life_y"]["median"], 1)
 ec = {r["scenario"].split(",")[0].split(" (")[0]: r for r in r6["economic_scenarios"]["rows"]}
 chk("Sec. 4.5", "Break-even, NGO loan 27% (months)", "18.0", ec["Pack and charger on a 24-month NGO loan at 27%"]["be_svy_mo"], 1)
 chk("Sec. 4.5", "Break-even, moneylender loan 55% (months)", "14.8", ec["Pack and charger on a 24-month moneylender loan at 55%"]["be_svy_mo"], 1)
@@ -696,7 +700,7 @@ big = {(r["E_la"], r["lfp"]): r for r in r8["large_leadacid_banks"]}
 chk("Sec. 4.5 (set types)", "8.4 kWh bank: survey break-even MC median (months)", "30", big[(8.4, "survey")]["be_mc"]["median"], 0)
 chk("Sec. 4.5 (set types)", "9.0 kWh bank: survey break-even MC median (months)", "33", big[(9.0, "survey")]["be_mc"]["median"], 0)
 chk("Sec. 4.5 (set types)", "6.0 kWh bank: survey break-even MC median (months)", "20", big[(6.0, "survey")]["be_mc"]["median"], 0)
-for r_, life, be_, ra in zip(ds["scenarios"], ("8.9", "4.4", "1.9"), ("55", "20", "5"), ("1.9", "2.7", "4.3")):
+for r_, life, be_, ra in zip(ds["scenarios"], ("8.9", "7.6", "4.4", "1.9"), ("55", "33", "20", "5"), ("1.9", "2.8", "2.7", "4.3")):
     chk("Table scen3", r_["scenario"] + ": LFP life (y)", life, r_["lfp_life_y"], 1)
     chk("Table scen3", r_["scenario"] + ": break-even (months)", be_, r_["be_flooded_mo"], 0)
     chk("Table scen3", r_["scenario"] + ": ratio", ra, r_["ratio"], 1)
@@ -763,25 +767,25 @@ chk("Sec. 4.3", "GP alone MAE max (pp)", "17", max(gp), 0)
 chk("Sec. 4.3", "Pooled refit Ea (kJ/mol)", "31.0", ml["m1_params_pooled"]["Ea_J_mol"] / 1000, 1)
 chk("Sec. 4.3", "Pooled refit time exponent", "0.64", ml["m1_params_pooled"]["z"], 2)
 mq = q20["mc_quality"]
-chk("Sec. 4.11; Table keyrob", "Data-based quality: LFP life median (y)", "8.0", mq["data_le40C"]["life_sched"]["median"], 1)
+chk("Sec. 4.11; Table keyrob", "Data-based quality: LFP life median (y)", "7.6", mq["data_le40C"]["life_sched"]["median"], 1)
 chk("Sec. 4.11; Table keyrob", "Data-based quality: LFP life 2.5th (y)", "1.7", mq["data_le40C"]["life_sched"]["lo95"], 1)
-chk("Sec. 4.11; Table keyrob", "Data-based quality: LFP life 97.5th (y)", "14.3", mq["data_le40C"]["life_sched"]["hi95"], 1)
+chk("Sec. 4.11; Table keyrob", "Data-based quality: LFP life 97.5th (y)", "14.2", mq["data_le40C"]["life_sched"]["hi95"], 1)
 chk("Sec. 4.11; Table keyrob", "Uniform quality (same samples): LFP life median (y)", "4.2", mq["uniform_1.0-2.5"]["life_sched"]["median"], 1)
 chk("Sec. 4.11; Table keyrob", "Uniform quality: LFP life 2.5th (y)", "2.2", mq["uniform_1.0-2.5"]["life_sched"]["lo95"], 1)
 chk("Sec. 4.11; Table keyrob", "Uniform quality: LFP life 97.5th (y)", "10.8", mq["uniform_1.0-2.5"]["life_sched"]["hi95"], 1)
 chk("Sec. 4.7; 4.11; Table belife", "Data-based: break-even median (months)", "34", mq["data_le40C"]["be_flooded_sched_months"]["median"], 0)
-chk("Sec. 4.7; 4.11; Table belife", "Data-based: break-even 2.5th (months)", "6.7", mq["data_le40C"]["be_flooded_sched_months"]["lo95"], 1)
-chk("Sec. 4.7; 4.11; Table belife", "Data-based: break-even 97.5th (months)", "95", mq["data_le40C"]["be_flooded_sched_months"]["hi95"], 0)
+chk("Sec. 4.7; 4.11; Table belife", "Data-based: break-even 2.5th (months)", "6.9", mq["data_le40C"]["be_flooded_sched_months"]["lo95"], 1)
+chk("Sec. 4.7; 4.11; Table belife", "Data-based: break-even 97.5th (months)", "93", mq["data_le40C"]["be_flooded_sched_months"]["hi95"], 0)
 chk("Sec. 4.11", "Uniform (same samples): break-even median (months)", "20.5", mq["uniform_1.0-2.5"]["be_flooded_sched_months"]["median"], 1)
 chk("Sec. 4.11", "Uniform: break-even 2.5th (months)", "8.1", mq["uniform_1.0-2.5"]["be_flooded_sched_months"]["lo95"], 1)
 chk("Sec. 4.11", "Uniform: break-even 97.5th (months)", "66", mq["uniform_1.0-2.5"]["be_flooded_sched_months"]["hi95"], 0)
 chk("Sec. 4.11", "Data-based: share LFP cheaper (%)", "74", 100 * mq["data_le40C"]["p_lfp_cheaper"], 0)
 chk("Sec. 4.11", "Uniform: share LFP cheaper (%)", "52", 100 * mq["uniform_1.0-2.5"]["p_lfp_cheaper"], 0)
-chk("Sec. 4.11", "With 45 C: LFP life median (y)", "8.6", mq["data_with45C"]["life_sched"]["median"], 1)
-chk("Sec. 4.11", "With 45 C: break-even median (months)", "37", mq["data_with45C"]["be_flooded_sched_months"]["median"], 0)
+chk("Sec. 4.11", "With 45 C: LFP life median (y)", "7.9", mq["data_with45C"]["life_sched"]["median"], 1)
+chk("Sec. 4.11", "With 45 C: break-even median (months)", "35", mq["data_with45C"]["be_flooded_sched_months"]["median"], 0)
 chk("Sec. 4.11", "Data-based: scheduling gain median (%)", "22", 100 * mq["data_le40C"]["gain_sched"]["median"], 0)
 qd = q20["quality_mult_draws"]
-chk("Sec. 4.11", "Data-based multiplier median", "1.19", qd["le40C"]["median"], 2)
+chk("Sec. 4.11", "Data-based multiplier median", "1.30", qd["le40C"]["median"], 2)
 chk("Sec. 4.11", "Data-based multiplier 2.5th", "0.89", qd["le40C"]["lo95"], 2)
 chk("Sec. 4.11", "Data-based multiplier 97.5th", "2.81", qd["le40C"]["hi95"], 2)
 chk("Sec. 4.11", "Uniform multiplier median", "1.76", qd["uniform"]["median"], 2)
@@ -854,15 +858,16 @@ chk("Table 16", "Median LFP life, uniform, draw of step 6 (y)", "4.3", mc["life_
 chk("Sec. 4.11; Table 17", "Median LFP life, uniform, paired draw of step 20 (y)", "4.2", mq["uniform_1.0-2.5"]["life_sched"]["median"], 1)
 txtchk("Sec. 4.11; Table 17", "Second draw labelled where 4.2 is printed",
        {"main.tex": ["the draw of Supplementary Table~S17 gives 4.3 (2.2--10.9)", "Supplementary Table~S17: 4.3)"]})
-# (5) counts: seven quality groups; eight cycled external cells
-chk("Sec. 3.7; Sec. 4.11", "Quality-distribution groups at or below 40 C", "7", len(q20["quality_groups_le40C"]), 0)
+# (5) counts: eight quality groups; ten cycled external cells
+chk("Sec. 3.7; Sec. 4.11", "Quality-distribution groups at or below 40 C", "8", len(q20["quality_groups_le40C"]), 0)
 _n8 = int(re.search(r"\((\d+) external cells", _tr["source"]).group(1))
-chk("Sec. 4.11; Table 17; Supp. S7", "Cycled external cells behind the life range", "8", _n8, 0)
+chk("Sec. 4.11; Table 17; Supp. S7", "Cycled external cells behind the life range", "10", _n8, 0)
 txtchk("Sec. 3.7; Sec. 4.11; Supp. S7", "Group and cell counts named consistently",
-       {"main.tex": ["seven cell groups tested at or below 40~$^\\circ$C, the calibration cell, three cycling groups and three calendar groups",
-                     "the eight external cells cycled at or below 40~$^\\circ$C (Sadil 4, 280~Ah 1, e-rickshaw 3"],
-        "supplementary.tex": ["the eight external cells cycled at or below 40~$^\\circ$C (Sadil 4, 280~Ah 1, e-rickshaw 3"]},
-       forbid=("the eight external cells spread", "range over the eight external cells."))
+       {"main.tex": ["eight cell groups tested at or below 40~$^\\circ$C, the calibration cell, four cycling groups and three calendar groups",
+                     "Eight groups, three of them single cells",
+                     "the ten external cells cycled at or below 40~$^\\circ$C (Sadil 4, 280~Ah 1, forklift 2, e-rickshaw 3"],
+        "supplementary.tex": ["the ten external cells cycled at or below 40~$^\\circ$C (Sadil 4, 280~Ah 1, forklift 2, e-rickshaw 3"]},
+       forbid=("the eight external cells", "seven cell groups", "Seven groups", "six of the seven group medians"))
 
 # (6) charging-gain range: one definition (temperature, solar and operating-day rows of Table chg + hotter-pack checks)
 _cgr = [100 * r["gain_S_vs_U"] for r in r6["charging_conditions"] if not r["condition"].startswith("Daily demand")]
@@ -878,9 +883,9 @@ _fig2 = open(os.path.join(os.path.dirname(RES), "code", "s02b_external_sadil.py"
 manual("Fig. 2b", "Panel label for x1.76", "survey-anchored", "-", "Correct" if "field-anchored" not in _fig2 else "Inconsistent", "s02b_external_sadil.py")
 # (8) Fig. 1 names every dataset used
 _fig1 = open(os.path.join(os.path.dirname(RES), "code", "s00_flow_diagram.py"), encoding="utf-8").read()
-_need = ["Bath", "MIT", "K2", "228", "HUST", "Bharathamani", "4 other cell types"]
+_need = ["Bath", "Aalborg", "MIT", "K2", "228", "HUST", "Bharathamani", "5 other cell types"]
 _miss = [n for n in _need if n not in _fig1]
-manual("Fig. 1", "Flow diagram lists all datasets", ", ".join(_need), "-", "Correct" if not _miss and "3 other cell types" not in _fig1 else "Inconsistent", "missing " + ", ".join(_miss) if _miss else "")
+manual("Fig. 1", "Flow diagram lists all datasets", ", ".join(_need), "-", "Correct" if not _miss and "4 other cell types" not in _fig1 else "Inconsistent", "missing " + ", ".join(_miss) if _miss else "")
 # (9) references: CC BY capitalised; Lam et al. has a DOI
 _bib = open(os.path.join(_PAPER, "refs.bib"), encoding="utf-8").read() if os.path.exists(os.path.join(_PAPER, "refs.bib")) else ""
 if _bib:
@@ -894,18 +899,18 @@ txtchk("Abstract; Sec. 4.3; 4.9; Table evid; Discussion; Conclusions; Supp. S7",
        {"main.tex": ["1.23--1.69", "12--34\\%"], "supplementary.tex": ["1.23--1.69"]}, forbid=("1.20--1.85", "11--40\\%", "twofold"))
 # (11) data-based quality distribution: sensitivity to the cell groups included (Section 4.11 table)
 qv = q20["quality_group_variants"]
-for key, lab, vals in (("data_le40C_all", "All seven groups", ("1.19", "0.89", "2.81", "8.0", "1.7", "14.3", "34", "6.7", "95", "74")),
-                       ("data_no_calibration_cell", "Without the calibration cell", ("1.19", "0.89", "2.81", "7.2", "1.6", "14.6", "32", "6.7", "89", "70")),
-                       ("data_cycling_only", "Cycling groups only", ("1.70", "1.19", "2.81", "4.9", "1.6", "9.7", "23", "6.0", "65", "53"))):
+for key, lab, vals in (("data_le40C_all", "All eight groups", ("1.30", "0.89", "2.81", "7.6", "1.7", "14.2", "34", "6.9", "93", "74")),
+                       ("data_no_calibration_cell", "Without the calibration cell", ("1.30", "0.89", "2.81", "7.2", "1.7", "14.3", "32", "6.9", "87", "72")),
+                       ("data_cycling_only", "Cycling groups only", ("1.48", "1.19", "2.81", "6.2", "1.6", "9.7", "27", "6.2", "67", "60"))):
     v = qv[key]
     for (fld, stat), pr in zip([("mult", "median"), ("mult", "lo95"), ("mult", "hi95"), ("life_sched", "median"), ("life_sched", "lo95"), ("life_sched", "hi95"),
                                 ("be_flooded_sched_months", "median"), ("be_flooded_sched_months", "lo95"), ("be_flooded_sched_months", "hi95")], vals[:9]):
         nd = len(pr.split(".")[1]) if "." in pr else 0
-        chk("Table qvar (Sec. 4.11)", f"{lab}: {fld} {stat}", pr, v[fld][stat], nd)
-    chk("Table qvar (Sec. 4.11)", f"{lab}: share LFP cheaper (%)", vals[9], 100 * v["p_lfp_cheaper"], 0)
+        chk("Supp. Table S21 (Sec. 4.11)", f"{lab}: {fld} {stat}", pr, v[fld][stat], nd)
+    chk("Supp. Table S21 (Sec. 4.11)", f"{lab}: share LFP cheaper (%)", vals[9], 100 * v["p_lfp_cheaper"], 0)
 
-chk("Table qvar (Sec. 4.11)", "Uniform multiplier 2.5th", "1.04", qd["uniform"]["lo95"], 2)
-chk("Table qvar (Sec. 4.11)", "Uniform multiplier 97.5th", "2.46", qd["uniform"]["hi95"], 2)
+chk("Supp. Table S21 (Sec. 4.11)", "Uniform multiplier 2.5th", "1.04", qd["uniform"]["lo95"], 2)
+chk("Supp. Table S21 (Sec. 4.11)", "Uniform multiplier 97.5th", "2.46", qd["uniform"]["hi95"], 2)
 # (12) calibration domain and extrapolation (step 22)
 dc_ = load_json("domain_contour.json")
 chk("Table domain; Sec. 4.12", "Longest calendar test (y)", "2.4", dc_["calibration"]["T_cal_h"] / 8766, 1)
@@ -1007,10 +1012,11 @@ for k_, med, lo_, hi_, det in (("2y", "10", "6", "17", "10"), ("3y", "15.5", "8.
     if k_.startswith("3y_"):
         chk("Table belife (fill)", f"{k_}: deterministic", det, _bf[k_]["be_det_sched"], 0)
 chk("Table belife (fill)", "Data-based: MC uncontrolled median", "28", _bf["data_le40C"]["be_unc"]["median"], 0)
-chk("Table belife (fill)", "Data-based: MC uncontrolled 2.5th", "5.3", _bf["data_le40C"]["be_unc"]["lo95"], 1)
-chk("Table belife (fill)", "Data-based: MC uncontrolled 97.5th", "79", _bf["data_le40C"]["be_unc"]["hi95"], 0)
-chk("Table belife (fill)", "Data-based: median multiplier", "1.19", _bf["data_le40C"]["median_multiplier"], 2)
-chk("Table belife (fill)", "Data-based: deterministic at median, base set (upper end)", "38", _bf["data_le40C"]["be_det_sched_at_median"], 0)
+chk("Table belife (fill)", "Data-based: MC uncontrolled 2.5th", "5.5", _bf["data_le40C"]["be_unc"]["lo95"], 1)
+chk("Table belife (fill)", "Data-based: MC uncontrolled 97.5th", "76", _bf["data_le40C"]["be_unc"]["hi95"], 0)
+chk("Table belife (fill)", "Data-based: median multiplier", "1.30", _bf["data_le40C"]["median_multiplier"], 2)
+chk("Table belife (fill)", "Data-based: deterministic at median, base set (upper end)", "33", _bf["data_le40C"]["be_det_sched_at_median"], 0)
+chk("Table belife (fill)", "Data-based: deterministic at median, uncontrolled (lower end)", "28", _bf["data_le40C"]["be_det_unc_at_median"], 0)
 _sb = load_json("socband_table.json")
 for k_, vals in (("R1.23", ("12", "10", "14", "13")), ("R1.37", ("18", "16", "21", "18")), ("R1.69", ("32", "23", "35", "25"))):
     for (t_, g_), v_ in zip((("nominal", "gain_S_vs_U"), ("nominal", "gain_S_vs_U01"), ("survey-anchored", "gain_S_vs_U"), ("survey-anchored", "gain_S_vs_U01")), vals):
@@ -1034,6 +1040,50 @@ if "main.tex" in _TXT:
     _ab = re.sub(r"\$[^$]*\$", "X", _ab); _ab = re.sub(r"\\[a-z]+", "", _ab)
     _nw = len(_ab.split())
     manual("Abstract", "Word count", "<=250", str(_nw), "Correct" if _nw <= 250 else "Inconsistent", "")
+
+# (13) forklift-profile cells (step 2f): external test on 180 Ah prismatic cells at 35/40/45 C
+vf = load_json("vilsen_validation.json")
+_c = [vf[k] for k in ("cell3", "cell2", "cell1")]          # printed in order 35, 40, 45 C
+for i, (lm, lp, rt) in enumerate((("15.6", "12.0", "1.30"), ("18.3", "14.0", "1.31"), ("22.4", "15.9", "1.41"))):
+    T_ = ("35", "40", "45")[i]
+    chk("Sec. 4.2 (forklift)", f"{T_} C measured loss (%)", lm, 100 * _c[i]["loss_meas_end"], 1)
+    chk("Sec. 4.2 (forklift)", f"{T_} C predicted loss (%)", lp, 100 * _c[i]["loss_pred_end"], 1)
+    chk("Sec. 4.2; Table valid (forklift)", f"{T_} C ratio", rt, _c[i]["ratio_end"], 2)
+chk("Sec. 4.2 (forklift)", "days min", "825", min(c["days_end"] for c in _c), 0)
+chk("Sec. 4.2 (forklift)", "days max", "902", max(c["days_end"] for c in _c), 0)
+chk("Sec. 4.2; Table data (forklift)", "FEC min", "1391", min(c["FEC_end"] for c in _c), 0)
+chk("Sec. 4.2; Table data (forklift)", "FEC max", "1518", max(c["FEC_end"] for c in _c), 0)
+chk("Sec. 4.2 (forklift)", "calendar share min (%)", "72", 100 * min(c["cal_share_end"] for c in _c), 0)
+chk("Sec. 4.2 (forklift)", "calendar share max (%)", "77", 100 * max(c["cal_share_end"] for c in _c), 0)
+chk("Sec. 4.2 (forklift)", "ratio from round 1, min", "1.17", min(c["ratio_from_r1"] for c in _c), 2)
+chk("Sec. 4.2 (forklift)", "ratio from round 1, max", "1.40", max(c["ratio_from_r1"] for c in _c), 2)
+chk("Sec. 3.3; Sec. 4.2 (forklift)", "rainflow DoD (mean of cells)", "0.25", float(np.mean([c["ageing_round"]["dod_ahw"] for c in _c])), 2)
+chk("Sec. 4.2 (forklift)", "DoD 0.40: max ratio change", "0.01", max(abs(c["ratio_end_dod40"] - c["ratio_end"]) for c in _c), 2)
+chk("Sec. 4.2 (forklift)", "SOC +10: ratio drop min", "0.05", min(c["ratio_end"] - c["ratio_end_soc_plus10"] for c in _c), 2)
+chk("Sec. 4.2 (forklift)", "SOC +10: ratio drop max", "0.07", max(c["ratio_end"] - c["ratio_end_soc_plus10"] for c in _c), 2)
+chk("Table models (forklift)", "proposed RMSE min (pp)", "2.7", 100 * min(c["rmse"] for c in _c), 1)
+chk("Table models (forklift)", "proposed RMSE max (pp)", "4.0", 100 * max(c["rmse"] for c in _c), 1)
+chk("Table models (forklift)", "sqrt RMSE min (pp)", "2.2", 100 * min(c["rmse_sqrt"] for c in _c), 1)
+chk("Table models (forklift)", "sqrt RMSE max (pp)", "3.5", 100 * max(c["rmse_sqrt"] for c in _c), 1)
+chk("Table models (forklift)", "power RMSE min (pp)", "4.9", 100 * min(c["rmse_pow"] for c in _c), 1)
+chk("Table models (forklift)", "power RMSE max (pp)", "8.8", 100 * max(c["rmse_pow"] for c in _c), 1)
+chk("Table models (forklift)", "linear RMSE min (pp)", "8.4", 100 * min(c["rmse_lin"] for c in _c), 1)
+chk("Table models (forklift)", "linear RMSE max (pp)", "12.3", 100 * max(c["rmse_lin"] for c in _c), 1)
+for k_, a_, b_ in (("ratio_end_sqrt", "1.26", "1.36"), ("ratio_end_pow", "1.78", "2.45"), ("ratio_end_lin", "3.50", "4.64")):
+    chk("Table models (forklift)", k_ + " min", a_, min(c[k_] for c in _c), 2); chk("Table models (forklift)", k_ + " max", b_, max(c[k_] for c in _c), 2)
+for i, (sh, rc) in enumerate((("17", "1.20"), ("14", "1.31"), ("13", "1.44"))):
+    chk("Sec. 4.2 (forklift)", f"{(35, 40, 45)[i]} C: share of profile parts substituted (%)", sh, 100 * _c[i]["parts_substituted_share"], 0)
+    chk("Sec. 4.2 (forklift)", f"{(35, 40, 45)[i]} C: ratio over fully logged rounds", rc, _c[i]["ratio_clean_rounds"], 2)
+chk("Sec. 4.2 (forklift)", "parts per cell min", "106", min(c["parts_total"] for c in _c), 0)
+chk("Sec. 4.2 (forklift)", "parts per cell max", "116", max(c["parts_total"] for c in _c), 0)
+chk("Sec. 4.2 (forklift)", "parts lost min", "13", min(c["parts_lost"] for c in _c), 0)
+chk("Sec. 4.2 (forklift)", "parts lost max", "15", max(c["parts_lost"] for c in _c), 0)
+chk("Sec. 4.2 (forklift)", "parts failing check min", "2", min(c["parts_failed_check"] for c in _c), 0)
+chk("Sec. 4.2 (forklift)", "parts failing check max", "3", max(c["parts_failed_check"] for c in _c), 0)
+chk("Sec. 4.2 (forklift)", "fully logged rounds min", "38", min(c["clean_rounds"] for c in _c), 0)
+chk("Sec. 4.2 (forklift)", "fully logged rounds max", "40", max(c["clean_rounds"] for c in _c), 0)
+chk("Table models (forklift)", "bootstrap ratio low", "1.16", min(c["ratio_lo"] for c in _c), 2)
+chk("Table models (forklift)", "bootstrap ratio high", "1.57", max(c["ratio_hi"] for c in _c), 2)
 
 df = pd.DataFrame(rows)
 df.to_csv(os.path.join(RES, "audit_numbers.csv"), index=False)

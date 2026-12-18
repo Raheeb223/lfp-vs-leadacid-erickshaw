@@ -32,7 +32,9 @@ sv = load_json("sadil_validation.json"); bv = load_json("bath280_validation.json
 M_SADIL = [r["ratio"] if "ratio" in r else r["loss_meas"] / r["loss_pred"] for r in sv["tests"] if r["T_set"] == 25]
 M_BATH = [bv["multiplier_end"]]
 M_BHAR = bh["clipped 0.2C"]["implied_mult_cells123"]
-M_EXT = {"Sadil cells": M_SADIL, "280 Ah cell": M_BATH, "e-rickshaw cells": M_BHAR}
+vf = load_json("vilsen_validation.json")
+M_FORK = [vf[c]["ratio_end"] for c in ("cell2", "cell3")]          # forklift cells at 40 and 35 degC (cell 1, 45 degC, excluded as for Sadil)
+M_EXT = {"Sadil cells": M_SADIL, "280 Ah cell": M_BATH, "e-rickshaw cells": M_BHAR, "180 Ah forklift cells": M_FORK}
 sq = load_json("benchmark_sqrt.json")
 P_SQRT = (np.r_[sq["p_cal_sqrt"], 0.5], np.r_[sq["p_cyc_sqrt"], 0.5])
 out = {}
@@ -229,7 +231,7 @@ LA_KW = dict(price_la=d["price_la"], k_la=d["k_la"], T2_la=d["T2_la"], eta_la=d[
 
 # ================================================================ (e) probability under the observed transfer errors
 rng2 = np.random.default_rng(SEED + 6)
-ds_pick = rng2.integers(0, 3, N)
+ds_pick = rng2.integers(0, len(M_EXT), N)
 keys = list(M_EXT)
 m_obs = np.array([rng2.choice(M_EXT[keys[k]]) for k in ds_pick])
 lfp_by = {}
@@ -256,7 +258,7 @@ for f, tag in ((1.0, "nominal"), (F_SURVEY, "survey-anchored")):
     src.append(dict(source="Usage and climate (demand, distance, temperature; packs scaled)", cells=tag, life_y=summ(o["first_life"])))
 allm = sorted(sum(M_EXT.values(), []))
 o = sim_lfp(E_LFP_STD, 0.9, 1, f_cal=np.array(allm), f_cyc=np.array(allm))
-src.append(dict(source="Observed transfer error (8 external cells, x%.2f-%.2f)" % (allm[0], allm[-1]), cells="-",
+src.append(dict(source="Observed transfer error (%d external cells, x%.2f-%.2f)" % (len(allm), allm[0], allm[-1]), cells="-",
                 life_y=dict(median=float(np.median(o["first_life"])), lo95=float(o["first_life"].min()), hi95=float(o["first_life"].max()))))
 osq_S = sim_lfp(E_LFP_STD, 0.9, 1, p_cal=P_SQRT[0], p_cyc=P_SQRT[1]); osq_U = sim_lfp(E_LFP_STD, 0.9, 0, p_cal=P_SQRT[0], p_cyc=P_SQRT[1])
 oS = sim_lfp(E_LFP_STD, 0.9, 1); oU = sim_lfp(E_LFP_STD, 0.9, 0)

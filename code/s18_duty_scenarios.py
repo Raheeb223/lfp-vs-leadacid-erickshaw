@@ -78,7 +78,9 @@ def be(lfp_kw, la_kw):
 SCEN = [
     ("Optimistic", "LFP Tk 16,000/kWh; cells like the 280 Ah test cell (x1.19); scrap Tk 80/kg; discount 12%",
      dict(price_lfp=16000.0, f_cal=1.19, f_cyc=1.19), dict(scrap_la=2080.0)),
-    ("Base", "LFP Tk 20,000/kWh; survey-anchored cells (x1.76); scrap Tk 80/kg; discount 12%",
+    ("Base", "LFP Tk 20,000/kWh; cells at the data-based median (x1.30; forklift cells 1.30-1.41); scrap Tk 80/kg; discount 12%",
+     dict(f_cal=1.30, f_cyc=1.30), dict()),
+    ("Survey-anchored", "LFP Tk 20,000/kWh; survey-anchored cells (x1.76); scrap Tk 80/kg; discount 12%",
      dict(f_cal=1.76, f_cyc=1.76), dict()),
     ("Conservative", "LFP Tk 23,000/kWh; cells like the e-rickshaw test cells (x2.75); scrap Tk 160/kg; discount 25%",
      dict(price_lfp=23000.0, f_cal=2.75, f_cyc=2.75, r=0.25), dict(scrap_la=4160.0, r=0.25)),

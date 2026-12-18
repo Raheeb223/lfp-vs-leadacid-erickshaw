@@ -518,11 +518,11 @@
           18
         ],
         "lfp_multiplier": "pooled",
-        "p_lfp_cheaper": 0.6915,
+        "p_lfp_cheaper": 0.78275,
         "lfp_life_y": {
-          "median": 4.89423076923077,
-          "lo95": 1.5769230769230769,
-          "hi95": 9.731250000000001
+          "median": 6.269230769230769,
+          "lo95": 1.5961538461538463,
+          "hi95": 9.596153846153847
         },
         "la_life_mo": {
           "median": 13.153846153846155,
@@ -536,7 +536,7 @@
           18
         ],
         "lfp_multiplier": "Sadil cells",
-        "p_lfp_cheaper": 0.961,
+        "p_lfp_cheaper": 0.96,
         "lfp_life_y": {
           "median": 5.0,
           "lo95": 4.019230769230769,
@@ -572,7 +572,7 @@
           18
         ],
         "lfp_multiplier": "e-rickshaw cells",
-        "p_lfp_cheaper": 0.1485,
+        "p_lfp_cheaper": 0.14725,
         "lfp_life_y": {
           "median": 1.8269230769230769,
           "lo95": 1.5,
@@ -587,14 +587,32 @@
       {
         "la_range_mo": [
           8,
+          18
+        ],
+        "lfp_multiplier": "180 Ah forklift cells",
+        "p_lfp_cheaper": 0.997,
+        "lfp_life_y": {
+          "median": 7.211538461538462,
+          "lo95": 5.6923076923076925,
+          "hi95": 8.519711538461541
+        },
+        "la_life_mo": {
+          "median": 13.153846153846155,
+          "lo95": 8.307692307692307,
+          "hi95": 17.76923076923077
+        }
+      },
+      {
+        "la_range_mo": [
+          8,
           24
         ],
         "lfp_multiplier": "pooled",
-        "p_lfp_cheaper": 0.63325,
+        "p_lfp_cheaper": 0.73075,
         "lfp_life_y": {
-          "median": 4.89423076923077,
-          "lo95": 1.5769230769230769,
-          "hi95": 9.731250000000001
+          "median": 6.269230769230769,
+          "lo95": 1.5961538461538463,
+          "hi95": 9.596153846153847
         },
         "la_life_mo": {
           "median": 16.153846153846153,
@@ -608,7 +626,7 @@
           24
         ],
         "lfp_multiplier": "Sadil cells",
-        "p_lfp_cheaper": 0.85775,
+        "p_lfp_cheaper": 0.85725,
         "lfp_life_y": {
           "median": 5.0,
           "lo95": 4.019230769230769,
@@ -626,7 +644,7 @@
           24
         ],
         "lfp_multiplier": "280 Ah cell",
-        "p_lfp_cheaper": 0.98425,
+        "p_lfp_cheaper": 0.9885,
         "lfp_life_y": {
           "median": 8.5,
           "lo95": 6.711538461538462,
@@ -644,11 +662,29 @@
           24
         ],
         "lfp_multiplier": "e-rickshaw cells",
-        "p_lfp_cheaper": 0.0925,
+        "p_lfp_cheaper": 0.09225,
         "lfp_life_y": {
           "median": 1.8269230769230769,
           "lo95": 1.5,
           "hi95": 2.25
+        },
+        "la_life_mo": {
+          "median": 16.153846153846153,
+          "lo95": 8.538461538461538,
+          "hi95": 23.76923076923077
+        }
+      },
+      {
+        "la_range_mo": [
+          8,
+          24
+        ],
+        "lfp_multiplier": "180 Ah forklift cells",
+        "p_lfp_cheaper": 0.9675,
+        "lfp_life_y": {
+          "median": 7.211538461538462,
+          "lo95": 5.6923076923076925,
+          "hi95": 8.519711538461541
         },
         "la_life_mo": {
           "median": 16.153846153846153,
@@ -671,6 +707,10 @@
         2.688463902575865,
         2.7641092452430693,
         2.8091828525682403
+      ],
+      "180 Ah forklift cells": [
+        1.3067980002658814,
+        1.3017437777182834
       ]
     }
   },
@@ -713,10 +753,10 @@
         }
       },
       {
-        "source": "Observed transfer error (8 external cells, x1.19-2.81)",
+        "source": "Observed transfer error (10 external cells, x1.19-2.81)",
         "cells": "-",
         "life_y": {
-          "median": 4.625,
+          "median": 5.288461538461538,
           "lo95": 1.8076923076923077,
           "hi95": 8.923076923076923
         }
