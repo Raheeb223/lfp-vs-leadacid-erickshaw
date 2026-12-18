@@ -3,7 +3,9 @@
 Data: data/own_rickshaw/normal_operation_current_1hz.csv (released with this repository): the "Normal Operation"
 columns of the authors' test-run log; the "IEMS Operation" columns of the original log belong to another study and are
 neither used nor released. 1 Hz battery current, 4320 s (72 min), no voltage,
-speed or temperature channels. Battery power is therefore P = V_sys * I with an assumed system voltage
+speed or temperature channels. The author read the pack voltage twice on the vehicle's meter (not logged): 54.5 V at
+the start (fully charged) and 48.5 V at the end, when the rickshaw had become too weak to drive on. The set was four
+12 V lead-acid batteries, 3.5 months old, with no Ah rating printed on them. Battery power is therefore P = V_sys * I with an assumed system voltage
 V_sys = 48 V (4 x 12 V easy-bike pack); 44 V and 52 V bound the terminal-voltage range of the pack.
 
 Outputs: results/measured_cycle.json, paper/figs/fig06c_measured_cycle.{pdf,png}
@@ -96,7 +98,17 @@ for k, v in age.items():
           "LFP/LA LCOS", round(v["lfp_over_la_lcos"], 3), "sched gain", round(v["sched_gain"], 3),
           "sizes", round(v["E_la"], 2), round(v["E_lfp"], 2))
 
-save_json(dict(source="data/own_rickshaw/normal_operation_current_1hz.csv (Normal Operation run)",
+# ---------------- field observation of the set (owner's meter, two readings; not a capacity test)
+V_START, V_END, AGE_MO = 54.5, 48.5, 3.5
+V_MID = 0.5 * (V_START + V_END)
+field = dict(V_start=V_START, V_end=V_END, set_age_months=AGE_MO, ended="vehicle too weak to drive",
+             Ah_delivered=meas["Ah"], V_mid=V_MID, E_delivered_Wh=meas["Ah"] * V_MID,
+             V_per_battery_end=V_END / 4, power_factor_vs_48V=V_MID / V_SYS,
+             share_of_rating={f"{a} Ah": meas["Ah"] / a for a in (75, 100, 130, 160)},
+             E_rated_kWh={f"{a} Ah": 48 * a / 1000 for a in (75, 100, 130, 160)})
+print("field:", {k: (round(v, 3) if isinstance(v, float) else v) for k, v in field.items()})
+
+save_json(dict(source="data/own_rickshaw/normal_operation_current_1hz.csv (Normal Operation run)", field_observation=field,
                V_sys=V_SYS, V_band=[V_LO, V_HI], I_off=I_OFF, measured=meas, synthetic=synth,
                pack_measured=pack, pack_synthetic_512=syn_512, ageing=age, m_field=m_field), "measured_cycle.json")
 

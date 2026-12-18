@@ -1,0 +1,60 @@
+{
+  "measured": {
+    "I_mean": 10.518895833333334,
+    "I_rms": 13.560405925551814,
+    "I_max": 32.08,
+    "I_p95": 25.92,
+    "cv": 0.8135728012987665,
+    "frac_off": 0.21087962962962964,
+    "rest_median_s": 2.0,
+    "rest_per_h": 205.83333333333334,
+    "drive_median_s": 7.0,
+    "E_day_kWh": 4.039256,
+    "fec_day_512": 0.7889171875,
+    "rms_over_mean": 1.2891472774718653
+  },
+  "synthetic": {
+    "I_mean": 9.214954354173457,
+    "I_rms": 12.209204296444737,
+    "I_max": 53.65742435864298,
+    "I_p95": 20.32275590946631,
+    "cv": 0.8691659904323249,
+    "frac_off": 0.28805555555555556,
+    "rest_median_s": 35.5,
+    "rest_per_h": 30.0,
+    "drive_median_s": 88.0,
+    "E_day_kWh": 3.5385424720026077,
+    "fec_day_512": 0.6911215765630093,
+    "rms_over_mean": 1.3249337790713183
+  },
+  "note": "Synthetic current = synthetic battery power / 48 V. Checks the operating profile only, not degradation or life.",
+  "scenarios": [
+    {
+      "scenario": "Optimistic",
+      "inputs": "LFP Tk 16,000/kWh; cells like the 280 Ah test cell (x1.19); scrap Tk 80/kg; discount 12%",
+      "lfp_life_y": 8.865384615384615,
+      "be_flooded_mo": 55.153846153846146,
+      "ratio": 1.9288702928870296,
+      "lfp_cheaper_vs_12mo": true,
+      "lfp_cheaper_vs_18mo": true
+    },
+    {
+      "scenario": "Base",
+      "inputs": "LFP Tk 20,000/kWh; survey-anchored cells (x1.76); scrap Tk 80/kg; discount 12%",
+      "lfp_life_y": 4.384615384615385,
+      "be_flooded_mo": 19.615384615384613,
+      "ratio": 2.6823529411764713,
+      "lfp_cheaper_vs_12mo": true,
+      "lfp_cheaper_vs_18mo": true
+    },
+    {
+      "scenario": "Conservative",
+      "inputs": "LFP Tk 23,000/kWh; cells like the e-rickshaw test cells (x2.75); scrap Tk 160/kg; discount 25%",
+      "lfp_life_y": 1.8846153846153846,
+      "be_flooded_mo": 5.3076923076923075,
+      "ratio": 4.260869565217391,
+      "lfp_cheaper_vs_12mo": false,
+      "lfp_cheaper_vs_18mo": false
+    }
+  ]
+}

@@ -77,10 +77,11 @@ for lab, m, extra in cases:
 # high discount rate (informal credit) for the field-anchored and nominal cases
 for lab, m in (("nominal (x1.00)", 1.0), ("field-anchored (x1.76)", 1.76)):
     for rr in (0.25, 0.40):
-        life, lfp_life, _ = breakeven_life(d, idx, np.full(N, m), None, strategy=1, r_override=rr)
-        be.append(dict(lfp_case=lab, mult=m, strategy=f"scheduled, r = {rr:.2f}", life_be_mo=summ(12 * life), lfp_life_y=summ(lfp_life),
-                       share_unresolved=float(np.mean(~np.isfinite(life)))))
-        print(lab, rr, summ(12 * life))
+        for strat, sl in ((1, "scheduled"), (0, "uncontrolled")):
+            life, lfp_life, _ = breakeven_life(d, idx, np.full(N, m), None, strategy=strat, r_override=rr)
+            be.append(dict(lfp_case=lab, mult=m, strategy=f"{sl}, r = {rr:.2f}", life_be_mo=summ(12 * life), lfp_life_y=summ(lfp_life),
+                           share_unresolved=float(np.mean(~np.isfinite(life)))))
+            print(lab, sl, rr, summ(12 * life), summ(lfp_life))
 out["breakeven_life_mc"] = be
 
 # ---------------------------------------------------------------- (b) Sobol with lead-acid life as reported set life
@@ -149,11 +150,11 @@ data = [v[np.isfinite(v)] for v in be_samples.values()]
 bp = ax.boxplot(data, positions=pos, vert=False, whis=(2.5, 97.5), widths=0.5, showfliers=False, patch_artist=True)
 for b in bp["boxes"]:
     b.set_facecolor(C["sky"]); b.set_alpha(0.6)
-ax.axvspan(8, 18, color=C["red"], alpha=0.12, lw=0); ax.axvspan(18, 24, color=C["orange"], alpha=0.12, lw=0)
-ax.text(12, 1.01, "reported set lives\n8-18 months", ha="center", va="bottom", fontsize=6.3, transform=ax.get_xaxis_transform())
+ax.axvspan(12, 18, color=C["red"], alpha=0.12, lw=0); ax.axvspan(18, 24, color=C["orange"], alpha=0.12, lw=0)
+ax.text(14.7, 1.01, "flooded sets,\nreported 12-18", ha="center", va="bottom", fontsize=6.3, transform=ax.get_xaxis_transform())
 ax.text(21.5, 1.01, "sellers'\nclaims", ha="center", va="bottom", fontsize=6.3, transform=ax.get_xaxis_transform())
 ax.set_yticks(pos); ax.set_yticklabels(["LFP: " + l.replace("field-anchored", "survey-anchored") for l in labs], fontsize=7)
-ax.set_xlabel("Break-even lead-acid set life (months)")
+ax.set_xlabel("Break-even flooded-set life (months)")
 ax.set_xscale("log"); ax.set_xticks([6, 12, 18, 24, 36, 48, 72, 96]); ax.set_xticklabels(["6", "12", "18", "24", "36", "48", "72", "96"])
 ax.set_xlim(5, 130); ax.grid(axis="y", visible=False)
 fig.tight_layout(); savefig(fig, "fig12_breakeven_life")

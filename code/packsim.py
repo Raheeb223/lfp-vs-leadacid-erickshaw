@@ -45,6 +45,7 @@ def simulate_day(P, E_nom_kWh, soc0=1.0, T_amb=28.0, P_charge_W=None, soh=1.0, t
         Ts += (loss - hA * (Ts - T_amb)) / mcp
         vmin = min(vmin, vt); Imax = max(Imax, I); Tmax = max(Tmax, Ts)
     soc_end = soc
+    Eloss_dis = Eloss
     if P_charge_W is None:
         P_charge_W = 0.2 * E_nom_kWh * 1000  # 0.2C
     t_ch = 0
@@ -62,7 +63,8 @@ def simulate_day(P, E_nom_kWh, soc0=1.0, T_amb=28.0, P_charge_W=None, soh=1.0, t
         Ts += (loss - hA * (Ts - T_amb)) / mcp
         Tmax = max(Tmax, Ts)
     out = dict(E_nom=E_nom_kWh, Eout_Wh=Eout, Ein_Wh=Ein, eta_rt=Eout / Ein, dod=soc0 - soc_end, vmin_cell=vmin / NS,
-               Imax_A=Imax, Cmax=Imax / Q_nom, Cavg_dis=np.mean(P) / (NS * 3.2) / Q_nom, t_charge_h=t_ch / 3600, dT_max=Tmax - T_amb)
+               Imax_A=Imax, Cmax=Imax / Q_nom, Cavg_dis=np.mean(P) / (NS * 3.2) / Q_nom, t_charge_h=t_ch / 3600, dT_max=Tmax - T_amb,
+               eta_dis=Eout / (Eout + Eloss_dis) if Eout > 0 else 1.0)
     if trace:
         out["trace"] = pd.DataFrame(tr, columns=["t_s", "soc", "v_pack", "I_A", "T_C"])
     return out

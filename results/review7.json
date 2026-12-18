@@ -1,0 +1,557 @@
+{
+  "set_types": [
+    {
+      "set_type": "Powder set",
+      "price_set_lo": 24000,
+      "price_set_hi": 26000,
+      "price_kwh": 4166.666666666666,
+      "life_lo_mo": 8,
+      "life_hi_mo": 12,
+      "source": "bdnews2026: Tk 24,000-26,000 per set; 8-12 months",
+      "upfront_ratio": 4.384,
+      "replacement_ratio": 8.178913738019173,
+      "be_det_nominal (x1.00)": 13.384615384615385,
+      "be_det_U_nominal (x1.00)": 12.923076923076923,
+      "be_det_280 Ah cell (x1.19)": 10.384615384615385,
+      "be_det_U_280 Ah cell (x1.19)": 9.0,
+      "be_det_Sadil cells (x1.61)": 6.9230769230769225,
+      "be_det_U_Sadil cells (x1.61)": 5.769230769230769,
+      "be_det_survey-anchored (x1.76)": 6.0,
+      "be_det_U_survey-anchored (x1.76)": 5.3076923076923075,
+      "be_det_nominal fade, 43.5-month service life": 5.538461538461538,
+      "be_det_U_nominal fade, 43.5-month service life": 5.538461538461538,
+      "be_det_poor (x2.50)": 3.4615384615384612,
+      "be_det_U_poor (x2.50)": 2.769230769230769,
+      "be_det_e-rickshaw test cells (x2.75)": 3.0,
+      "be_det_U_e-rickshaw test cells (x2.75)": 2.5384615384615383,
+      "ratio_L2": 6.933333333333334,
+      "ratio_L3": 7.799999999999999,
+      "ratio_L4": 8.32,
+      "ratio_L6": 8.666666666666668,
+      "be_mc_280 Ah cell (x1.19)": {
+        "median": 10.384615384615385,
+        "lo95": 0.9230769230769231,
+        "hi95": 26.076923076923073
+      },
+      "be_mc_unres_280 Ah cell (x1.19)": 0.0,
+      "be_mc_Sadil cells (x1.61)": {
+        "median": 6.9230769230769225,
+        "lo95": 0.9230769230769231,
+        "hi95": 16.153846153846153
+      },
+      "be_mc_unres_Sadil cells (x1.61)": 0.0,
+      "be_mc_survey-anchored (x1.76)": {
+        "median": 6.0,
+        "lo95": 0.9230769230769231,
+        "hi95": 13.384615384615385
+      },
+      "be_mc_unres_survey-anchored (x1.76)": 0.0,
+      "be_mc_nominal fade, 43.5-month service life": {
+        "median": 5.769230769230769,
+        "lo95": 0.9230769230769231,
+        "hi95": 12.692307692307693
+      },
+      "be_mc_unres_nominal fade, 43.5-month service life": 0.0,
+      "be_mc_e-rickshaw test cells (x2.75)": {
+        "median": 3.0,
+        "lo95": 0.9230769230769231,
+        "hi95": 6.230769230769232
+      },
+      "be_mc_unres_e-rickshaw test cells (x2.75)": 0.0,
+      "ratio_mc_L3": {
+        "median": 7.799999999999999,
+        "lo95": 3.8048780487804876,
+        "hi95": 39.0
+      },
+      "lfp_life_needed_y": {
+        "8": 5.500177818421991,
+        "12": 9.807031249999998
+      }
+    },
+    {
+      "set_type": "Flooded (water) set",
+      "price_set_lo": 45000,
+      "price_set_hi": 60000,
+      "price_kwh": 8750.0,
+      "life_lo_mo": 12,
+      "life_hi_mo": 18,
+      "source": "bdnews2026: Tk 45,000-60,000 per set; 12-18 months",
+      "upfront_ratio": 2.0876190476190475,
+      "replacement_ratio": 2.55872063968016,
+      "be_det_nominal (x1.00)": 51.230769230769226,
+      "be_det_U_nominal (x1.00)": 49.153846153846146,
+      "be_det_280 Ah cell (x1.19)": 38.07692307692307,
+      "be_det_U_280 Ah cell (x1.19)": 32.53846153846154,
+      "be_det_Sadil cells (x1.61)": 25.153846153846153,
+      "be_det_U_Sadil cells (x1.61)": 19.384615384615387,
+      "be_det_survey-anchored (x1.76)": 19.615384615384613,
+      "be_det_U_survey-anchored (x1.76)": 17.076923076923077,
+      "be_det_nominal fade, 43.5-month service life": 18.692307692307693,
+      "be_det_U_nominal fade, 43.5-month service life": 18.461538461538463,
+      "be_det_poor (x2.50)": 10.384615384615385,
+      "be_det_U_poor (x2.50)": 8.769230769230768,
+      "be_det_e-rickshaw test cells (x2.75)": 8.769230769230768,
+      "be_det_U_e-rickshaw test cells (x2.75)": 7.384615384615385,
+      "ratio_L2": 2.3636363636363638,
+      "ratio_L3": 2.4375,
+      "ratio_L4": 2.476190476190476,
+      "ratio_L6": 2.4375,
+      "be_mc_280 Ah cell (x1.19)": {
+        "median": 39.0,
+        "lo95": 21.0,
+        "hi95": 79.15384615384615
+      },
+      "be_mc_unres_280 Ah cell (x1.19)": 0.00025,
+      "be_mc_Sadil cells (x1.61)": {
+        "median": 23.76923076923077,
+        "lo95": 13.153846153846155,
+        "hi95": 42.00576923076925
+      },
+      "be_mc_unres_Sadil cells (x1.61)": 0.0,
+      "be_mc_survey-anchored (x1.76)": {
+        "median": 20.076923076923077,
+        "lo95": 11.307692307692307,
+        "hi95": 33.46153846153846
+      },
+      "be_mc_unres_survey-anchored (x1.76)": 0.0,
+      "be_mc_nominal fade, 43.5-month service life": {
+        "median": 19.153846153846153,
+        "lo95": 11.076923076923077,
+        "hi95": 31.615384615384613
+      },
+      "be_mc_unres_nominal fade, 43.5-month service life": 0.0,
+      "be_mc_e-rickshaw test cells (x2.75)": {
+        "median": 8.769230769230768,
+        "lo95": 5.076923076923077,
+        "hi95": 14.538461538461537
+      },
+      "be_mc_unres_e-rickshaw test cells (x2.75)": 0.0,
+      "ratio_mc_L3": {
+        "median": 2.3283582089552235,
+        "lo95": 1.4857142857142858,
+        "hi95": 4.216216216216217
+      },
+      "lfp_life_needed_y": {
+        "12": 2.4803288372507137,
+        "18": 3.345882352941177
+      }
+    },
+    {
+      "set_type": "Branded 130 Ah batteries",
+      "price_set_lo": 71160.0,
+      "price_set_hi": 88440.0,
+      "price_kwh": 13300.0,
+      "life_lo_mo": 18,
+      "life_hi_mo": 24,
+      "source": "bdstall2026 retail Tk 18,500-22,990 per 12 V 130 Ah; sellers' claims up to 24 months",
+      "upfront_ratio": 1.3734335839598997,
+      "replacement_ratio": 1.5210932857991681,
+      "be_det_nominal (x1.00)": 107.76923076923076,
+      "be_det_U_nominal (x1.00)": 101.76923076923076,
+      "be_det_280 Ah cell (x1.19)": 78.46153846153845,
+      "be_det_U_280 Ah cell (x1.19)": 63.92307692307692,
+      "be_det_Sadil cells (x1.61)": 46.15384615384615,
+      "be_det_U_Sadil cells (x1.61)": 35.30769230769231,
+      "be_det_survey-anchored (x1.76)": 35.769230769230774,
+      "be_det_U_survey-anchored (x1.76)": 30.923076923076927,
+      "be_det_nominal fade, 43.5-month service life": 33.46153846153846,
+      "be_det_U_nominal fade, 43.5-month service life": 33.0,
+      "be_det_poor (x2.50)": 18.692307692307693,
+      "be_det_U_poor (x2.50)": 15.692307692307693,
+      "be_det_e-rickshaw test cells (x2.75)": 15.692307692307693,
+      "be_det_U_e-rickshaw test cells (x2.75)": 12.692307692307693,
+      "ratio_L2": 1.3333333333333333,
+      "ratio_L3": 1.3805309734513276,
+      "ratio_L4": 1.3506493506493507,
+      "ratio_L6": 1.3,
+      "be_mc_280 Ah cell (x1.19)": {
+        "median": 78.23076923076923,
+        "lo95": 45.92307692307693,
+        "hi95": 157.15384615384616
+      },
+      "be_mc_unres_280 Ah cell (x1.19)": 0.0575,
+      "be_mc_Sadil cells (x1.61)": {
+        "median": 44.53846153846154,
+        "lo95": 27.923076923076927,
+        "hi95": 78.0
+      },
+      "be_mc_unres_Sadil cells (x1.61)": 0.0,
+      "be_mc_survey-anchored (x1.76)": {
+        "median": 36.230769230769226,
+        "lo95": 23.076923076923077,
+        "hi95": 58.153846153846146
+      },
+      "be_mc_unres_survey-anchored (x1.76)": 0.0,
+      "be_mc_nominal fade, 43.5-month service life": {
+        "median": 35.07692307692307,
+        "lo95": 23.307692307692307,
+        "hi95": 53.30769230769231
+      },
+      "be_mc_unres_nominal fade, 43.5-month service life": 0.0,
+      "be_mc_e-rickshaw test cells (x2.75)": {
+        "median": 15.923076923076923,
+        "lo95": 9.923076923076923,
+        "hi95": 23.307692307692307
+      },
+      "be_mc_unres_e-rickshaw test cells (x2.75)": 0.0,
+      "ratio_mc_L3": {
+        "median": 1.3220338983050848,
+        "lo95": 0.9069767441860465,
+        "hi95": 1.9499999999999997
+      },
+      "lfp_life_needed_y": {
+        "18": 2.0,
+        "24": 2.692166666666668
+      }
+    }
+  ],
+  "voltage_invariance": {
+    "16S 100 Ah": {
+      "eta_rt": 0.9764591510267839,
+      "dT_max": 3.506369477298083,
+      "Cmax": 0.5030039013383016,
+      "dod": 0.6708546318667754
+    },
+    "20S 80 Ah": {
+      "eta_rt": 0.9764591510267839,
+      "dT_max": 3.5063694772980867,
+      "Cmax": 0.5030039013383011,
+      "dod": 0.670854631866775
+    }
+  },
+  "voltage_pairs": [
+    {
+      "pair": "Energy-matched base: 6.0 kWh set vs 5.12 kWh LFP (16S 100 Ah at 48 V or 20S 80 Ah at 60 V)",
+      "E_lfp": 5.12,
+      "E_la": 6.0,
+      "E_day": 3.54,
+      "la_life_mo": 14.76923076923077,
+      "lcos_la": 44.80583433469287,
+      "upfront_ratio": 2.0876190476190475,
+      "f_survey_rederived": 1.7593075632362583,
+      "life_nominal (x1.00)": 12.23076923076923,
+      "lcos_nominal (x1.00)": 26.710308181074023,
+      "be_nominal (x1.00)": 51.230769230769226,
+      "life_280 Ah cell (x1.19)": 8.923076923076923,
+      "lcos_280 Ah cell (x1.19)": 29.073005527476848,
+      "be_280 Ah cell (x1.19)": 38.07692307692307,
+      "life_Sadil cells (x1.61)": 5.173076923076923,
+      "lcos_Sadil cells (x1.61)": 34.418000002776175,
+      "be_Sadil cells (x1.61)": 25.153846153846153,
+      "life_survey-anchored (x1.76)": 4.384615384615385,
+      "lcos_survey-anchored (x1.76)": 38.15842596707919,
+      "be_survey-anchored (x1.76)": 19.615384615384613,
+      "life_nominal fade, 43.5-month service life": 3.6346153846153846,
+      "lcos_nominal fade, 43.5-month service life": 39.41366782010228,
+      "be_nominal fade, 43.5-month service life": 18.692307692307693,
+      "life_poor (x2.50)": 2.326923076923077,
+      "lcos_poor (x2.50)": 54.353342965464265,
+      "be_poor (x2.50)": 10.384615384615385,
+      "life_e-rickshaw test cells (x2.75)": 1.8846153846153846,
+      "lcos_e-rickshaw test cells (x2.75)": 61.28477456063853,
+      "be_e-rickshaw test cells (x2.75)": 8.769230769230768,
+      "life_survey-anchored, re-derived": 4.403846153846154,
+      "lcos_survey-anchored, re-derived": 38.10862923740634,
+      "be_survey-anchored, re-derived": 19.615384615384613,
+      "ratio_L3": 2.4375,
+      "be_mc_survey-anchored (x1.76)": {
+        "median": 20.076923076923077,
+        "lo95": 11.307692307692307,
+        "hi95": 33.46153846153846
+      },
+      "be_mc_280 Ah cell (x1.19)": {
+        "median": 39.0,
+        "lo95": 21.0,
+        "hi95": 79.15384615384615
+      }
+    },
+    {
+      "pair": "60 V: five 12 V 100 Ah (6.0 kWh) vs 20S 100 Ah LFP (6.4 kWh)",
+      "E_lfp": 6.4,
+      "E_la": 6.0,
+      "E_day": 3.54,
+      "la_life_mo": 14.76923076923077,
+      "lcos_la": 44.80583433469287,
+      "upfront_ratio": 2.5752380952380953,
+      "f_survey_rederived": 1.7719643004490682,
+      "life_nominal (x1.00)": 12.076923076923077,
+      "lcos_nominal (x1.00)": 29.94930308654466,
+      "be_nominal (x1.00)": 35.07692307692307,
+      "life_280 Ah cell (x1.19)": 8.788461538461538,
+      "lcos_280 Ah cell (x1.19)": 33.105130904372544,
+      "be_280 Ah cell (x1.19)": 27.46153846153846,
+      "life_Sadil cells (x1.61)": 5.0,
+      "lcos_Sadil cells (x1.61)": 39.87479531820659,
+      "be_Sadil cells (x1.61)": 18.23076923076923,
+      "life_survey-anchored (x1.76)": 4.288461538461538,
+      "lcos_survey-anchored (x1.76)": 44.783531369609136,
+      "be_survey-anchored (x1.76)": 14.76923076923077,
+      "life_nominal fade, 43.5-month service life": 3.6346153846153846,
+      "lcos_nominal fade, 43.5-month service life": 45.83196868125678,
+      "be_nominal fade, 43.5-month service life": 14.307692307692307,
+      "life_poor (x2.50)": 2.25,
+      "lcos_poor (x2.50)": 66.00667108955963,
+      "be_poor (x2.50)": 7.846153846153847,
+      "life_e-rickshaw test cells (x2.75)": 1.7884615384615385,
+      "lcos_e-rickshaw test cells (x2.75)": 75.38885930246079,
+      "be_e-rickshaw test cells (x2.75)": 6.6923076923076925,
+      "life_survey-anchored, re-derived": 4.230769230769231,
+      "lcos_survey-anchored, re-derived": 45.09798216615346,
+      "be_survey-anchored, re-derived": 14.76923076923077,
+      "ratio_L3": 3.25,
+      "be_mc_survey-anchored (x1.76)": {
+        "median": 15.0,
+        "lo95": 8.076923076923077,
+        "hi95": 24.923076923076927
+      },
+      "be_mc_280 Ah cell (x1.19)": {
+        "median": 27.923076923076927,
+        "lo95": 14.994230769230771,
+        "hi95": 50.769230769230774
+      }
+    },
+    {
+      "pair": "48 V: four 12 V 100 Ah (4.8 kWh) vs 16S 100 Ah LFP (5.12 kWh), base demand",
+      "E_lfp": 5.12,
+      "E_la": 4.8,
+      "E_day": 3.54,
+      "la_life_mo": 6.6923076923076925,
+      "lcos_la": 62.28071475120236,
+      "upfront_ratio": 2.6095238095238096,
+      "f_survey_rederived": 1.7593075632362583,
+      "life_nominal (x1.00)": 12.23076923076923,
+      "lcos_nominal (x1.00)": 26.710308181074023,
+      "be_nominal (x1.00)": 36.230769230769226,
+      "life_280 Ah cell (x1.19)": 8.923076923076923,
+      "lcos_280 Ah cell (x1.19)": 29.073005527476848,
+      "be_280 Ah cell (x1.19)": 28.384615384615387,
+      "life_Sadil cells (x1.61)": 5.173076923076923,
+      "lcos_Sadil cells (x1.61)": 34.418000002776175,
+      "be_Sadil cells (x1.61)": 18.461538461538463,
+      "life_survey-anchored (x1.76)": 4.384615384615385,
+      "lcos_survey-anchored (x1.76)": 38.15842596707919,
+      "be_survey-anchored (x1.76)": 15.23076923076923,
+      "life_nominal fade, 43.5-month service life": 3.6346153846153846,
+      "lcos_nominal fade, 43.5-month service life": 39.41366782010228,
+      "be_nominal fade, 43.5-month service life": 14.538461538461537,
+      "life_poor (x2.50)": 2.326923076923077,
+      "lcos_poor (x2.50)": 54.353342965464265,
+      "be_poor (x2.50)": 8.307692307692307,
+      "life_e-rickshaw test cells (x2.75)": 1.8846153846153846,
+      "lcos_e-rickshaw test cells (x2.75)": 61.28477456063853,
+      "be_e-rickshaw test cells (x2.75)": 6.9230769230769225,
+      "life_survey-anchored, re-derived": 4.403846153846154,
+      "lcos_survey-anchored, re-derived": 38.10862923740634,
+      "be_survey-anchored, re-derived": 15.23076923076923,
+      "ratio_L3": 3.25,
+      "be_mc_survey-anchored (x1.76)": {
+        "median": 15.461538461538463,
+        "lo95": 8.538461538461538,
+        "hi95": 24.69230769230769
+      },
+      "be_mc_280 Ah cell (x1.19)": {
+        "median": 28.846153846153847,
+        "lo95": 15.461538461538463,
+        "hi95": 53.31346153846156
+      }
+    },
+    {
+      "pair": "48 V: four 12 V 100 Ah (4.8 kWh) vs 16S 100 Ah LFP (5.12 kWh), demand 2.83 kWh/day",
+      "E_lfp": 5.12,
+      "E_la": 4.8,
+      "E_day": 2.8320000000000003,
+      "la_life_mo": 14.76923076923077,
+      "lcos_la": 44.805834334692904,
+      "upfront_ratio": 2.6095238095238096,
+      "f_survey_rederived": 1.758269878789382,
+      "life_nominal (x1.00)": 11.807692307692308,
+      "lcos_nominal (x1.00)": 30.233911398254786,
+      "be_nominal (x1.00)": 34.38461538461539,
+      "life_280 Ah cell (x1.19)": 8.634615384615385,
+      "lcos_280 Ah cell (x1.19)": 33.60951688155089,
+      "be_280 Ah cell (x1.19)": 26.53846153846154,
+      "life_Sadil cells (x1.61)": 4.865384615384615,
+      "lcos_Sadil cells (x1.61)": 41.41881600595788,
+      "be_Sadil cells (x1.61)": 17.076923076923077,
+      "life_survey-anchored (x1.76)": 4.1923076923076925,
+      "lcos_survey-anchored (x1.76)": 45.50128214247515,
+      "be_survey-anchored (x1.76)": 14.538461538461537,
+      "life_nominal fade, 43.5-month service life": 3.6346153846153846,
+      "lcos_nominal fade, 43.5-month service life": 46.09303671000413,
+      "be_nominal fade, 43.5-month service life": 14.307692307692307,
+      "life_poor (x2.50)": 2.1923076923076925,
+      "lcos_poor (x2.50)": 67.03721065707313,
+      "be_poor (x2.50)": 7.846153846153847,
+      "life_e-rickshaw test cells (x2.75)": 1.7692307692307692,
+      "lcos_e-rickshaw test cells (x2.75)": 76.31531106148569,
+      "be_e-rickshaw test cells (x2.75)": 6.461538461538462,
+      "life_survey-anchored, re-derived": 4.211538461538462,
+      "lcos_survey-anchored, re-derived": 45.439257746910556,
+      "be_survey-anchored, re-derived": 14.538461538461537,
+      "ratio_L3": 3.25
+    },
+    {
+      "pair": "48 V: four 12 V 130 Ah (6.24 kWh) vs 16S 100 Ah LFP (5.12 kWh)",
+      "E_lfp": 5.12,
+      "E_la": 6.24,
+      "E_day": 3.54,
+      "la_life_mo": 15.461538461538463,
+      "lcos_la": 45.16328902960356,
+      "upfront_ratio": 2.0073260073260073,
+      "f_survey_rederived": 1.7593075632362583,
+      "life_nominal (x1.00)": 12.23076923076923,
+      "lcos_nominal (x1.00)": 26.710308181074023,
+      "be_nominal (x1.00)": 53.769230769230774,
+      "life_280 Ah cell (x1.19)": 8.923076923076923,
+      "lcos_280 Ah cell (x1.19)": 29.073005527476848,
+      "be_280 Ah cell (x1.19)": 39.92307692307693,
+      "life_Sadil cells (x1.61)": 5.173076923076923,
+      "lcos_Sadil cells (x1.61)": 34.418000002776175,
+      "be_Sadil cells (x1.61)": 26.30769230769231,
+      "life_survey-anchored (x1.76)": 4.384615384615385,
+      "lcos_survey-anchored (x1.76)": 38.15842596707919,
+      "be_survey-anchored (x1.76)": 20.76923076923077,
+      "life_nominal fade, 43.5-month service life": 3.6346153846153846,
+      "lcos_nominal fade, 43.5-month service life": 39.41366782010228,
+      "be_nominal fade, 43.5-month service life": 19.384615384615387,
+      "life_poor (x2.50)": 2.326923076923077,
+      "lcos_poor (x2.50)": 54.353342965464265,
+      "be_poor (x2.50)": 11.076923076923077,
+      "life_e-rickshaw test cells (x2.75)": 1.8846153846153846,
+      "lcos_e-rickshaw test cells (x2.75)": 61.28477456063853,
+      "be_e-rickshaw test cells (x2.75)": 9.230769230769232,
+      "life_survey-anchored, re-derived": 4.403846153846154,
+      "lcos_survey-anchored, re-derived": 38.10862923740634,
+      "be_survey-anchored, re-derived": 20.76923076923077,
+      "ratio_L3": 2.3283582089552235,
+      "be_mc_survey-anchored (x1.76)": {
+        "median": 21.0,
+        "lo95": 11.538461538461538,
+        "hi95": 35.07692307692307
+      },
+      "be_mc_280 Ah cell (x1.19)": {
+        "median": 42.230769230769226,
+        "lo95": 21.692307692307693,
+        "hi95": 84.24230769230762
+      }
+    }
+  ],
+  "log_60V": {
+    "E_day_48": 4.039256,
+    "E_day_60": 5.0490699999999995,
+    "P_mean_60": 631.1337500000001,
+    "E_lfp_needed": 7.302609717514124,
+    "E_la_needed": 8.557745762711864,
+    "base_pack_feasible": false,
+    "la_base_life_mo": 0.0,
+    "be_scaled_nominal (x1.00)": 53.30769230769231,
+    "be_scaled_280 Ah cell (x1.19)": 42.46153846153846,
+    "be_scaled_Sadil cells (x1.61)": 26.076923076923073,
+    "be_scaled_survey-anchored (x1.76)": 20.76923076923077,
+    "be_scaled_nominal fade, 43.5-month service life": 18.923076923076923,
+    "be_scaled_poor (x2.50)": 11.076923076923077,
+    "be_scaled_e-rickshaw test cells (x2.75)": 9.230769230769232,
+    "ratio_L3_scaled": 2.4375
+  },
+  "temperature_multiplier": {
+    "m25": 1.6111174707921145,
+    "m45": 0.858,
+    "beta": -0.02337251890210837,
+    "Sadil cells_life_S": 6.538461538461538,
+    "Sadil cells_equiv_const_S": 1.411135677562379,
+    "Sadil cells_life_U": 5.365384615384615,
+    "Sadil cells_equiv_const_U": 1.4304261154647628,
+    "Sadil cells_be": 28.846153846153847,
+    "Sadil cells_gain": 0.2186379928315414,
+    "e-rickshaw test cells (pattern transferred)_life_S": 2.4423076923076925,
+    "e-rickshaw test cells (pattern transferred)_equiv_const_S": 2.4236738271296727,
+    "e-rickshaw test cells (pattern transferred)_life_U": 1.9615384615384615,
+    "e-rickshaw test cells (pattern transferred)_equiv_const_U": 2.4404319600728908,
+    "e-rickshaw test cells (pattern transferred)_be": 11.307692307692307,
+    "e-rickshaw test cells (pattern transferred)_gain": 0.24509803921568651
+  },
+  "sqrt_form_cost": {
+    "nominal": {
+      "mult": 1.0,
+      "life_S": 12.903846153846153,
+      "life_U": 10.615384615384615,
+      "gain": 0.2155797101449275,
+      "be_S": 51.69230769230769,
+      "be_U": 49.38461538461538
+    },
+    "280 Ah cell (sqrt ratio)": {
+      "mult": 0.9943882935407314,
+      "life_S": 13.115384615384615,
+      "life_U": 10.711538461538462,
+      "gain": 0.22441651705565535,
+      "be_S": 51.69230769230769,
+      "be_U": 49.61538461538462
+    },
+    "Sadil cells (sqrt ratio)": {
+      "mult": 1.303735860595045,
+      "life_S": 7.615384615384615,
+      "life_U": 6.288461538461538,
+      "gain": 0.21100917431192667,
+      "be_S": 32.53846153846154,
+      "be_U": 27.923076923076927
+    },
+    "survey-anchored (re-derived)": {
+      "mult": 1.7119938621491144,
+      "life_S": 4.4423076923076925,
+      "life_U": 3.6153846153846154,
+      "gain": 0.22872340425531923,
+      "be_S": 19.615384615384613,
+      "be_U": 17.076923076923077
+    }
+  },
+  "horizon_residual": [
+    {
+      "horizon_y": 8,
+      "residual": "prorated",
+      "be_nominal (x1.00)": 43.61538461538461,
+      "be_280 Ah cell (x1.19)": 40.38461538461539,
+      "be_survey-anchored (x1.76)": 20.538461538461537,
+      "be_e-rickshaw test cells (x2.75)": 8.769230769230768
+    },
+    {
+      "horizon_y": 8,
+      "residual": "none",
+      "be_nominal (x1.00)": 48.0,
+      "be_280 Ah cell (x1.19)": 48.0,
+      "be_survey-anchored (x1.76)": 22.153846153846153,
+      "be_e-rickshaw test cells (x2.75)": 8.307692307692307
+    },
+    {
+      "horizon_y": 10,
+      "residual": "prorated",
+      "be_nominal (x1.00)": 51.230769230769226,
+      "be_280 Ah cell (x1.19)": 38.07692307692307,
+      "be_survey-anchored (x1.76)": 19.615384615384613,
+      "be_e-rickshaw test cells (x2.75)": 8.769230769230768
+    },
+    {
+      "horizon_y": 10,
+      "residual": "none",
+      "be_nominal (x1.00)": 60.230769230769226,
+      "be_280 Ah cell (x1.19)": 30.69230769230769,
+      "be_survey-anchored (x1.76)": 19.384615384615387,
+      "be_e-rickshaw test cells (x2.75)": 8.538461538461538
+    },
+    {
+      "horizon_y": 15,
+      "residual": "prorated",
+      "be_nominal (x1.00)": 52.846153846153854,
+      "be_280 Ah cell (x1.19)": 41.07692307692307,
+      "be_survey-anchored (x1.76)": 20.538461538461537,
+      "be_e-rickshaw test cells (x2.75)": 9.0
+    },
+    {
+      "horizon_y": 15,
+      "residual": "none",
+      "be_nominal (x1.00)": 47.07692307692307,
+      "be_280 Ah cell (x1.19)": 43.15384615384615,
+      "be_survey-anchored (x1.76)": 20.076923076923077,
+      "be_e-rickshaw test cells (x2.75)": 9.0
+    }
+  ]
+}

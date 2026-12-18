@@ -1,0 +1,926 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2cm]{geometry}
+\usepackage{xcolor,graphicx,booktabs,longtable,pdflscape,amsmath,amssymb,array}
+\usepackage{xurl}
+\usepackage{xr-hyper}
+\externaldocument[M-]{main}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{multirow}
+\graphicspath{{figs/}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash\hspace{0pt}}p{#1}}
+\title{Extended Supplementary Material (repository archive)\\[4pt]\large When does a LiFePO$_4$ pack pay off in a Bangladeshi battery-rickshaw? A price-linked break-even framework and an external test of a laboratory-calibrated fade model}
+\author{Raheeb Sadman\\[2pt]\small Department of Electrical and Electronic Engineering, BRAC University, Dhaka, Bangladesh}
+\date{}
+\renewcommand{\thetable}{E\arabic{table}}
+\renewcommand{\thefigure}{E\arabic{figure}}
+\begin{document}
+\maketitle
+\tableofcontents
+
+\noindent\textit{This archive keeps, unshortened, the detail removed from the 15-page Supplementary Material. Sections, tables and figures are numbered E1, E2, \ldots; references to sections, tables and figures without a prefix are to the main text. Where a passage was condensed or corrected in the restructured paper, the main text and the Supplementary Material take precedence.}
+
+
+
+%======================================================================================================
+\section*{E1. Literature search}
+\addcontentsline{toc}{section}{E1. Literature search}
+Queries were run in Crossref and OpenAlex (2020--2026, plus foundational papers found by reference tracking). Each candidate's DOI, year and venue were checked against Crossref, and its abstract was read where available. Findings were coded only from the abstracts (``A'') or from the author's re-analysis of a study's public data (``D''). Seven foundational papers whose abstract could not be retrieved are cited only for the model form or method taken from them and are not coded (listed after Table~E4). Abstract-level coding cannot show that a study lacks something: a feature not mentioned in an abstract may well be present in the full paper. The review is therefore a targeted narrative review, not a systematic one; it positions the work and makes no claim that something has not been done before. The complete database, with DOI links, is distributed with the code (\path{results/literature_db.csv}, \path{paper/revision/literature_database.md}). The queries were:
+\begin{enumerate}\small
+\item e-rickshaw lithium-ion battery lead-acid comparison
+\item electric rickshaw battery swapping techno-economic Bangladesh
+\item easy bike battery-operated rickshaw Bangladesh electricity
+\item electric three-wheeler total cost of ownership India battery
+\item electric three-wheeler battery sizing degradation
+\item e-rickshaw solar charging station Bangladesh
+\item e-rickshaw drive cycle energy consumption measurement
+\item lithium iron phosphate battery degradation high temperature calendar cycle aging model
+\item LiFePO4 graphite cycle aging depth of discharge semi-empirical lifetime model
+\item lithium-ion battery aging hot climate electric vehicle temperature lifetime
+\item semi-empirical battery life model statistical validation machine learning model identification
+\item aging aware operation lithium-ion battery energy storage review
+\item avoiding high state of charge extends battery lifetime electric vehicle charging strategy
+\item battery degradation aware electric bus battery sizing charging optimization lifetime cost
+\item levelized cost of storage lithium-ion lead-acid comparison degradation
+\item lead-acid battery lifetime model weighted Ah throughput Schiffer
+\item lead-acid battery partial state of charge sulfation aging model
+\item Monte Carlo uncertainty battery lifetime techno-economic electric vehicle sensitivity Sobol
+\item global sensitivity analysis battery degradation model parameters
+\item equivalent circuit model lithium-ion battery MATLAB Simulink validation drive cycle
+\item battery dynamic model experimental validation electric vehicle Simulink Tremblay
+\item LFP battery degradation electric two-wheeler three-wheeler real-world
+\item second-life or lithium-ion battery replacement e-rickshaw India lead acid waste
+\item SEI growth physics based calendar aging LFP graphite model state of charge
+\item Extending battery lifetime by avoiding high SOC Wikner Thiringer
+\item Economy of owning and operating an electric rickshaw in Delhi
+\item electric rickshaw lithium-ion battery India performance cost lead acid field
+\item electric auto-rickshaw energy consumption drive modes
+\item calendar aging LiFePO4 cells storage temperature state of charge commercial
+\item LFP cell aging high temperature cycling 45 $^\circ$C capacity fade mechanism
+\item global sensitivity analysis levelized cost of storage battery
+\item battery lifetime uncertainty Monte Carlo levelized cost electric vehicle battery
+\item three-wheeler electric vehicle battery Bangladesh
+\item lead-acid battery e-rickshaw capacity fade field
+\item electric two-wheeler battery degradation model lifetime cost India
+\item optimal charging schedule minimise calendar aging electric vehicle fleet
+\item charging time of day battery degradation electric vehicle overnight
+\item lead-acid battery cycle life depth of discharge temperature model photovoltaic
+\item battery degradation cost per kWh throughput replacement techno-economic developing countries
+\item LiFePO4 battery replacing lead-acid techno-economic life cycle cost
+\item Thevenin model parameter identification LFP battery temperature dependence validation
+\item equivalent circuit model battery pack thermal electric vehicle simulation Simulink LFP
+\item validation of semi-empirical lithium-ion ageing model dynamic load profiles
+\item cell-to-cell variation manufacturer battery ageing comparison LFP
+\end{enumerate}
+
+\subsection*{Full comparison tables}
+Tables S1--E4 are the coded literature tables summarised in Section~\ref{M-sec:lit} of the main text. Each is split into a classification part and a findings part so that it can be read at normal size.
+
+{\setlength{\tabcolsep}{2.5pt}\input{supplementary_tables}}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{figs/fig12_literature_coverage}
+\caption{Topics mentioned in the abstracts of the reviewed studies, coded from Tables~E1--E4; ``partly'' also marks generic Li-ion studies under the LFP column. The chart records what the abstracts state, not what the studies contain: a blank cell means only that the topic is not mentioned in the abstract. It shows breadth, not depth or quality, and each study goes deeper than the present one in its own focus area.}
+\end{figure}
+
+%======================================================================================================
+\clearpage
+\section*{E2. Audit of the Bangladeshi GMP pack dataset}
+\addcontentsline{toc}{section}{E2. Audit of the GMP pack dataset}
+The GMP Lithium pack dataset (25.6~V, 40~Ah; 3000 cycle records with capacity, DoD, current, temperature and eight cell voltages) was intended as the Bangladeshi validation case. Before any use it was checked for internal consistency and for stress information that an ageing model can use. The audit tested whether the DoD column depends only on the cycle number; whether capacity ever increases between cycles, as measured capacity does through noise and recovery; the distributions of current and temperature (Kolmogorov--Smirnov and Shapiro--Wilk tests) and their lag-1 autocorrelation; whether the eight cell voltages add up to the pack voltage; and whether capacity fade per cycle correlates with temperature or current.
+
+The DoD column equals the cycle number divided by 30 to within $3\times10^{-9}$, so it rises linearly from 0 to 100\% and carries no per-cycle information. Capacity falls on every one of the 2999 cycle-to-cycle steps; it follows a quadratic in cycle number to within 56~mAh RMSE and ends at exactly 28.000~Ah (70\% of nominal). SOH is capacity divided by 40~Ah, and the remaining useful life is $3000-$cycle number. Current is consistent with a uniform distribution on $[-40, 40]$~A and temperature with a normal distribution, neither with any cycle-to-cycle autocorrelation. The sum of the eight cell voltages is uncorrelated with the pack voltage, and fade per cycle does not correlate with temperature or current (Table~\ref{tab:Sgmp}, Fig.~\ref{fig:Sgmp}).
+
+The dataset's documentation does not describe the test protocol, so no conclusion is drawn about how the data were produced. The results concern only whether the data can be used to calibrate or validate an ageing model: they cannot, because they carry no information on how fade responds to DoD or temperature.
+
+\begin{table}[!htbp]
+\centering
+\caption{Audit statistics for the GMP pack dataset (3000 records, no missing values).}\label{tab:Sgmp}
+\small
+\begin{tabular}{p{5.6cm}p{4.1cm}p{4.6cm}}
+\toprule
+Test & Result & Interpretation \\
+\midrule
+max $|\mathrm{DoD} - \mathrm{cycle}/30|$ & $3.3\times10^{-9}$\% & DoD is a linear ramp in cycle number \\
+Cycles with a capacity increase & 0 of 2999 & No measurement noise or recovery \\
+Final capacity & 28.000~Ah (70.0\%) & End point fixed exactly \\
+Current vs Uniform($-$40, 40) A, KS test & $D = 0.017$, $p = 0.35$ & Consistent with a uniform distribution \\
+Temperature normality, Shapiro--Wilk & $W = 0.9995$, $p = 0.60$ & Consistent with a normal distribution \\
+Lag-1 autocorrelation: $T$, $I$ & $-0.014$, $-0.024$ & No thermal or usage persistence \\
+corr(sum of cell voltages, pack voltage) & $-0.003$ & Cell and pack voltages do not agree \\
+corr($\Delta Q$, $T$); corr($\Delta Q$, $|I|$) & $-0.029$ ($p=0.12$); $-0.011$ ($p=0.56$) & No detectable effect of stress on fade \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{figs/fig02_gmp_audit}
+\caption{Audit of the GMP LFP pack dataset. (a) Capacity follows a smooth quadratic in cycle number. (b) The DoD column equals cycle number/30. (c) Pack current is uniformly distributed. (d) The sum of cell voltages is uncorrelated with pack voltage.}\label{fig:Sgmp}
+\end{figure}
+
+%======================================================================================================
+\clearpage
+\section*{E3. Circuit model details and the Simulink re-implementation}
+\addcontentsline{toc}{section}{E3. Circuit model and Simulink re-implementation}
+\subsection*{Pack parameters}
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.75\textwidth]{figs/fig05c_thevenin_circuit}
+\caption{First-order Thevenin equivalent circuit with the pack-level parameters of a 16S, 5~kWh LFP pack and the equations solved at each time step. Current is positive on discharge in the pack model.}
+\end{figure}
+
+\begin{table}[!htbp]
+\centering
+\caption{Parameters of the pack circuit and thermal model (shared by the Python and Simulink implementations). Values for a 5~kWh pack; other sizes scale as shown.}
+\small
+\begin{tabular}{p{4.6cm}p{2.3cm}p{3.0cm}p{4.2cm}}
+\toprule
+Parameter & 5~kWh value & Scaling & Source \\
+\midrule
+Cells in series; nominal voltage & 16; 51.2~V & fixed & LFP 3.2~V cells \\
+Capacity $Q$ & 97.7~Ah & $E_\mathrm{nom}/51.2$~V & -- \\
+Ohmic resistance $R_0$ & 28.6~m$\Omega$ & $16 \times 0.1745~\Omega\,\mathrm{Ah}/Q$ & CALCE DST fit, 25~$^\circ$C: 0.164~$\Omega$ $\times$ 1.064~Ah measured capacity \\
+Polarisation resistance $R_1$ & 11.9~m$\Omega$ & $16 \times 0.0725~\Omega\,\mathrm{Ah}/Q$ & CALCE DST fit, 25~$^\circ$C: 0.068~$\Omega$ $\times$ 1.064~Ah \\
+Time constant $\tau_1$; $C_1 = \tau_1/R_1$ & 122.8~s; 10.3~kF & fixed & CALCE DST fit, 25~$^\circ$C \\
+OCV(SOC) & lookup, 16$\times$cell & -- & A123 C/20 mean curve \\
+Heat capacity $mc_p$ & 45~kJ~K$^{-1}$ & 9~kJ~K$^{-1}$ per kWh & Assumption \\
+Heat transfer $hA$ & 2.5~W~K$^{-1}$ & 0.5~W~K$^{-1}$ per kWh & Assumption (enclosed box) \\
+Ambient temperature & 28~$^\circ$C & -- & Dhaka warm-season mean \\
+Charging power (pack terminals) & 1.0~kW & 0.2C & Typical e-rickshaw charger \\
+Solver; step & ode4; 1~s & -- & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection*{Simulink implementation}
+The pack model was built a second time in MATLAB/Simulink R2023a so that a coding error in one implementation would show up as a difference between the two. Agreement verifies the code only; it is not experimental validation, because both implementations use the same equations and parameters. The model is generated by a script (\path{code/matlab/s04b_simulink_pack.m}) and contains 102 native blocks in ten subsystems (Fig.~\ref{fig:Sarch}). Only the current solver is a MATLAB Function block; the other equations are built from integrators, gains, sums, products and a 1-D lookup table. It has three continuous states (SOC, $V_1$, $T$) and is integrated with a fixed-step fourth-order Runge--Kutta solver (ode4, 1~s). The Python model uses an exact exponential update of $V_1$ and explicit updates of SOC and $T$ at the same step. During charging the two differ by definition: Simulink holds the terminal charging power exactly constant, while the Python model sets $I = P_\mathrm{ch}/(\mathrm{OCV} + V_1)$.
+
+For the 5~kWh pack the driving-phase terminal voltages agree to an RMSE of 0.016~mV (maximum 0.08~mV), which is discretisation error only. Over the whole day, including the charge, the RMSE is 65~mV and the largest difference is 0.85~V at the very end of charge, where the OCV curve is steep; SOC differs by at most 0.64~pp and temperature by 0.06~K. Over six pack sizes (4--12~kWh) round-trip efficiency, DoD, minimum cell voltage and peak C-rate agree within 0.02\%, charge time within 1.0\% and peak temperature rise within 1.4\% (Fig.~\ref{fig:Sslk}).
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{figs/fig06d_simulink_architecture}
+\caption{Architecture of the Simulink pack model (conceptual drawing of the implemented subsystems and signals).}\label{fig:Sarch}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{figs/fig06b_simulink}
+\caption{Simulink versus Python implementation (5~kWh LFP pack, synthetic duty, ambient 28~$^\circ$C, ode4 with a 1~s step). (a) Terminal voltage over the 8~h shift and the 0.2C constant-power charge. (b) A 10-min driving excerpt with pack current. (c) Absolute voltage difference (log scale); the jump at the start of charging reflects the different definitions of charging power. (d) SOC and pack temperature. All curves are model outputs.}\label{fig:Sslk}
+\end{figure}
+
+\subsection*{Rebuilding the model}
+\begin{enumerate}
+\item From the repository root, run \path{python code/s03_ecm.py} and \path{python code/s04_duty_cycle.py} (or \path{python code/run_all.py}), so that the power trace \path{data/processed/rickshaw_cycle_1h.csv} and the circuit parameters \path{results/ecm_fit.json} exist.
+\item In MATLAB, change to the folder \path{code/matlab} (command: \texttt{cd code/matlab}) and run \path{s04b_simulink_pack}. The script builds the model from native blocks, runs six pack sizes at SOH = 1 and the 5.12~kWh pack at SOH = 1 and 0.8, writes \path{results/simulink_pack.json} and the 1~s traces \path{data/processed/simulink_trace_*.csv}, and exports the block diagrams below.
+\item Run \path{python code/s04c_simulink_figure.py} to compare the traces with the Python model and draw Fig.~\ref{fig:Sslk}.
+\end{enumerate}
+Sign convention: current is positive on discharge. Inputs: power trace (W, positive when driving), ambient temperature, SOH. Outputs: SOC, pack temperature, terminal voltage, current, energy in/out, FEC, power and losses.
+
+The block diagrams of the top level and of the ten subsystems are exported as vector graphics to \path{figs/simulink/} in the code repository and are not reproduced here.
+
+%======================================================================================================
+\clearpage
+\section*{E4. Correlated inputs}
+\addcontentsline{toc}{section}{E4. Correlated inputs}
+\input{supp_corr}
+
+%======================================================================================================
+\section*{E5. Proposed field-data collection}
+\addcontentsline{toc}{section}{E5. Proposed field-data collection}
+\paragraph{Minimum dataset} The single most useful addition to this study would be real data on LFP packs in Bangladeshi rickshaws. Even 10--20 replacement records, collected from LFP rickshaw owners, garages or pack sellers, would allow the break-even condition (main text, Fig.~\ref{M-fig:bemap}a) to be tested directly. Each record should give: chemistry and pack rating (V, Ah) as labelled; purchase date and price; date of replacement or, for packs still in use, date of the record; the stated cause of replacement (capacity, BMS fault, cell imbalance, damage, theft, resale); the usual charging time (on arrival or late at night); daily distance or hours of operation; and, for lead-acid, the number of batteries in the set. Dated written price quotes from two or three pack sellers, and a capacity test of cells from one locally sold pack, would complete the minimum dataset.
+
+\paragraph{Full campaign}
+The campaign in Table~\ref{tab:Sfield} would replace the three weakest inputs of the study: the synthetic duty cycle, the quality of the LFP cells in local packs and the cycle life of e-rickshaw lead-acid batteries. It pairs LFP and lead-acid vehicles on similar routes so that both chemistries see the same climate and duty. Twelve months cover a full Dhaka seasonal cycle; a first comparison of fade rates is possible after about six months. The number of vehicles should be fixed after a pilot of two to three months from the observed spread of daily energy and fade rate between vehicles. The campaign would also record set replacements and their causes, so that the break-even set life of the main text can be compared directly with observed lives.
+
+\begin{table}[!htbp]
+\centering
+\caption{Proposed field campaign for Bangladeshi e-rickshaws (a plan, not data from this study).}\label{tab:Sfield}
+\footnotesize
+\begin{tabular}{p{3.4cm}p{4.0cm}p{2.2cm}p{4.9cm}}
+\toprule
+Quantity & Sensor / method & Sampling & Purpose \\
+\midrule
+Pack voltage and current & Hall-effect current sensor and voltage divider on a data logger, or BMS log & 1~Hz & Duty cycle, energy per day, C-rates; circuit-model check on real packs \\
+Pack and ambient temperature & Thermistors on the pack (2--3 points) and in shade & 0.1~Hz & Ageing temperature including solar loading; thermal-model check \\
+Speed and distance & GPS logger & 1~Hz & Specific energy (Wh~km$^{-1}$), daily distance, operating days \\
+SOC & BMS estimate (LFP); coulomb count & 1~Hz & Rest SOC, DoD, charging schedule \\
+Charging events & Logger on charger or station meter & 1~Hz during charge & Start time, energy, power, completeness of lead-acid charge \\
+Capacity & Monthly full discharge at a fixed current at the station & monthly & Measured fade for model validation \\
+Resistance & Current-pulse test during the capacity check & monthly & Resistance growth (not in the current model) \\
+Replacements & Date and stated cause of every battery or pack replacement & per event & Observed set life; fade versus non-fade failures \\
+Vehicles & Matched LFP and lead-acid vehicles; number set after a pilot & -- & Between-vehicle spread; chemistry comparison under one duty \\
+Duration & 12 months (first analysis after about 6 months) & -- & Seasonal coverage; at least one lead-acid replacement cycle \\
+Laboratory cells & Sample cells from locally sold LFP packs cycled under the measured duty & check-up every 2--4 weeks & Direct estimate of the cell-quality multiplier \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+%====================================================================================================
+\clearpage
+\section*{E6. Fade-model fits and test details}
+\addcontentsline{toc}{section}{E6. Fade-model fits and test details}
+Fits of the calendar and cycle terms, fitted parameters, and the detailed results of the external tests summarised in the main text (Sections~\ref{M-sec:res_fade}--\ref{M-sec:res_ext}).
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{fig03_calendar_fit}
+\caption{Calendar term. (a) Measured (markers) and fitted (lines) relative capacity for selected test points of the TUM study \cite{naumann2018}. (b) Parity plot over all 578 observations.}
+\label{fig:cal}
+\end{figure}
+
+\begin{table}[!htbp]
+\centering
+\caption{Fitted fade-model parameters (Eqs.~1--2), with linearised and test-point bootstrap 95\% intervals (351 resamples).}
+\label{tab:params}
+\small
+\begin{tabular}{llrrr}
+\toprule
+Term & Parameter & Estimate & Linearised 95\% CI & Bootstrap 95\% CI \\
+\midrule
+\multirow{5}{*}{Calendar} & $\ln a_c$ & $-8.61$ & $\pm 0.26$ & [$-9.53$, $-8.06$] \\
+ & $E_{a,c}$ (kJ mol$^{-1}$) & 28.4 & $\pm 1.3$ & [18.6, 35.1] \\
+ & $s_1$ & 2.37 & $\pm 0.29$ & [1.71, 4.61] \\
+ & $s_2$ & 0.70 & $\pm 0.08$ & [0.43, 1.84] \\
+ & $z_c$ & 0.482 & $\pm 0.026$ & [0.437, 0.564] \\
+\midrule
+\multirow{5}{*}{Cycle} & $\ln b_0$ & $-8.33$ & $\pm 0.53$ & [$-9.61$, $-6.82$] \\
+ & $E_{a,y}$ (kJ mol$^{-1}$) & 2.5 & $\pm 3.9$ & [$-4.4$, 8.0] \\
+ & $b_1$ (DoD) & $-0.08$ & $\pm 0.18$ & [$-0.44$, 0.84] \\
+ & $b_2$ (C-rate) & 0.35 & $\pm 0.18$ & [$-0.15$, 0.70] \\
+ & $z_y$ & 0.713 & $\pm 0.060$ & [0.542, 0.859] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{fig04_cycle_fit}
+\caption{Cycle term. (a) In-domain static tests, measured (markers) and model (lines), including the calendar contribution. (b) Out-of-domain tests, never fitted. (c) Held-out dynamic PV profiles: measured (markers), prediction band over DoD 40--100\% and mean C-rate 0.2--1C (shaded), and the calendar part alone (dotted).}
+\label{fig:cyc}
+\end{figure}
+
+\begin{table}[!htbp]
+\centering
+\caption{External test on the Sadil et al.\ LiFeYPO$_4$ cells \cite{sadil2022,sadildata}, without refitting. CC = constant-current discharge; WLTC = drive-cycle discharge. Predicted interval = bootstrap 95\% range.}
+\label{tab:ext}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrrrrlr}
+\toprule
+Test & Mode & $T$ set/meas. ($^\circ$C) & Days & FEC & DoD (\%) & Meas. loss (\%) & Predicted loss (\%) & Ratio \\
+\midrule
+C25-1 & CC & 25 / 26.8 & 16.3 & 67 & 59 & 1.70 & 1.14 [0.90, 1.48] & 1.48 \\
+C25-2 & CC & 25 / 27.1 & 16.2 & 67 & 60 & 1.70 & 1.15 [0.91, 1.49] & 1.48 \\
+D25-1 & WLTC & 25 / 26.8 & 22.7 & 77 & 70 & 2.22 & 1.31 [1.09, 1.65] & 1.70 \\
+D25-2 & WLTC & 25 / 27.1 & 30.4 & 78 & 70 & 2.53 & 1.48 [1.24, 1.85] & 1.71 \\
+\midrule
+C45-1 & CC & 45 / 44.7 & 16.6 & 70 & 62 & 1.59 & 1.88 [1.57, 2.19] & 0.85 \\
+D45-1 & WLTC & 45 / 44.7 & 20.5 & 80 & 72 & 1.78 & 2.05 [1.77, 2.34] & 0.87 \\
+C05-1 & CC & 5 / 9.8 & 17.0 & 69 & 62 & 10.60 & 0.76 [0.60, 1.08] & 14.0 \\
+D05-1 & WLTC & 5 / 9.8 & 21.7 & 78 & 71 & 9.28 & 0.82 [0.68, 1.17] & 11.3 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{fig04c_external_bath280}
+\caption{Second external test, on a 280~Ah prismatic LFP cell \cite{bathdata}, without refitting. (a) Capacity loss versus equivalent full cycles: measured at the 0.1C check-ups (markers) and predicted from the hourly measured temperature, SOC and throughput (line, with bootstrap 95\% band); grey lines show the prediction scaled by 1.61 and 1.76; step line (right axis): mean cell temperature per 50-cycle block. (b) Ohmic resistance from the 1C discharge pulse.}
+\label{fig:bath}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{fig05b_pybamm_sei}
+\caption{Physics-based check (PyBaMM single-particle model with SEI growth, A123-type LFP/graphite). (a) Loss of lithium inventory during one year of storage at 10, 50 and 98\% SOC and 25 and 40~$^\circ$C. (b) One-year loss relative to 50\% SOC at 25~$^\circ$C: physics model versus the empirical calendar term with its bootstrap 95\% band. Only shapes are compared.}
+\label{fig:pybamm}
+\end{figure}
+
+\clearpage
+
+\section*{E7. Duty cycle, scenarios and further break-even results}
+\addcontentsline{toc}{section}{E7. Duty cycle, scenarios and further break-even results}
+Supporting figures for the duty cycle, the deterministic scenarios and the break-even analysis (main text, Sections~\ref{M-sec:res_ecm}--\ref{M-sec:res_be}).
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{fig06_duty_cycle}
+\caption{(a) First 20 minutes of the synthetic e-rickshaw cycle: speed and battery power (mean 13.0~km~h$^{-1}$, 34~Wh~km$^{-1}$). (b) Pack round-trip efficiency and daily DoD versus LFP pack energy for one operating day (104~km).}
+\label{fig:duty}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{fig07_capacity_trajectories}
+\caption{Simulated capacity trajectories in Dhaka's climate. (a) Lead-acid sets; vertical jumps are replacements. (b) LFP 5.12~kWh packs with nominal and survey-anchored fade, under uncontrolled and scheduled charging.}
+\label{fig:traj}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{fig12_breakeven_life}
+\caption{Break-even flooded-set life for six LFP cell qualities (scheduled charging; boxes: interquartile range; whiskers: 95\% interval over 4000 Monte Carlo samples of all other inputs). Shading: lives reported in Bangladesh for flooded sets (12--18 months) and sellers' claims (to 24 months) \cite{bdnews2026}.}
+\label{fig:belife}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{fig11_breakeven}
+\caption{Further break-even conditions (base inputs; LFP 5.0~kWh, scheduled; cost-optimal lead-acid set). (a) Highest LFP price at which LFP has the lower LCOS, versus lead-acid $N_{100}$, for four LFP cell qualities; grey band: sampled LFP price range; dotted lines: base LFP price and $N_{100} = 400$. (b) LFP LCOS versus first-pack life (varied through the fade multiplier); horizontal lines: lead-acid LCOS for three $N_{100}$. (c) LCOS advantage of LFP versus tariff; grey band: sampled tariff range.}
+\label{fig:be}
+\end{figure}
+
+\clearpage
+
+\section*{E8. Upper SOC limit, DoD limit, pack size and station load}
+\addcontentsline{toc}{section}{E8. Upper SOC limit, DoD limit, pack size and station load}
+The cost-optimal upper SOC limit and DoD limit lie on the boundary of the search space and depend on pack prices proportional to energy (moved here from the main text to keep it focused on the break-even and the transfer test). The station analysis below is a load-shifting result that does not depend on the ageing model.
+
+\paragraph{Upper SOC limit} A top-of-charge cap is the lever that Wikner and Thiringer \cite{wikner2018} studied, and it was added to the optimisation (Table~\ref{tab:soccap}). With every strategy and both fade levels, the lowest LCOS was reached without a cap. A cap reduces calendar stress, but the narrower usable window forces a larger pack (for example 6.25 instead of 5.0~kWh at an 80\% cap) and the extra capital outweighs the longer life. For an existing 5.12~kWh pack, a 95\% cap shortens life (10.3 to 8.4 years, uncontrolled) because the pack can no longer meet the daily demand once it has faded to about 90\%.
+
+\paragraph{DoD limit} The DoD and SOC-cap results are boundary optima of a search with pack prices proportional to energy, and are of limited weight. With both nominal and survey-anchored fade, the cost-optimal design uses the full 90\% window with the smallest pack that meets the daily demand at end of life (5.0~kWh; Fig.~\ref{fig:lcos}). This optimum lies on the boundary of the search space: it is set by the 90\% bound, by the end-of-life demand constraint and by the assumption that pack price is proportional to energy. Repeating the search for each of the 351 bootstrap parameter sets gave the same boundary optimum in every case; lowering the limit to 80\% raised the optimal LCOS by a median 6.0\% (nominal) and 8.9\% (survey-anchored). This tests parameter uncertainty within one functional form. To probe beyond it, $b_1$ was increased until a lower limit became optimal: this needed $b_1 \approx 5$ for survey-anchored cells and more than 6 for nominal cells, i.e.\ per-throughput fade at 90\% DoD about three times that at 70\% DoD, against a bootstrap upper bound of 0.84. A DoD limit below 90\% is therefore not supported by the available data at 25--40~$^\circ$C; it could become worthwhile under ageing behaviour that the model does not contain, such as a DoD-dependent knee or the inverse DoD effect seen at 55~$^\circ$C \cite{simolka2020}, or with prices that have a large fixed part per pack.
+
+\paragraph{Pack size under uncertain demand} Because the cost-optimal LFP pack lies at the boundary where it just meets the daily demand at end of life, the pack energy (5.0--7.0~kWh) was also chosen to minimise the worst-case relative LCOS penalty (regret) over daily demands of 3.0--4.4~kWh, which spans the synthetic and the measured-duty cases. The 5.0~kWh optimum just meets the base demand at end of life, so it fails early if demand is higher: at 4.4~kWh per day its LCOS is many times the best achievable. Over demands of 3.0--4.4~kWh per day, a 6.0~kWh pack has the smallest worst-case regret, 10\% (nominal cells) and 14\% (survey-anchored), against 36\% and 95\% for 5.5~kWh. At the base demand it costs 10--14\% more than the 5.0~kWh pack, and it tolerates cells with 10\% less capacity than labelled without loss of life. Against a 6.0~kWh pack the break-even flooded-set life is 16 months for survey-anchored cells and 29 months for cells like the 280~Ah test cell (base inputs). The 5.0~kWh result is a boundary optimum for a known demand; the recommended design for an unmeasured duty is the larger pack, or measurement of the demand first.
+
+\paragraph{Station load and feasibility} For 50 vehicles, uncontrolled LFP charging at 0.2C after the evening return creates a 57~kW peak in the evening, above the 40~kW limit; uncontrolled lead-acid charging peaks at 28~kW with 55\% of its larger grid energy (252 against 202~kWh per day) in the evening; scheduled LFP charging spreads 202~kWh evenly over the off-peak window at 25~kW (Fig.~\ref{fig:station}). This 56\% reduction is a load-shifting effect of when the energy is drawn and does not depend on the ageing model, but its size is set mainly by the 0.2C charger assumed for the uncontrolled case: with a 0.1C charger on arrival, the second baseline of the main text, the uncontrolled LFP peak is about 28~kW (50 vehicles $\times$ 0.57~kW), the same as for lead-acid, and scheduling lowers it by only about a tenth. The 40~kW connection limit is an assumption. The two-stage strategy, if all vehicles start at once, recreates peaks of 43~kW in the evening and 57~kW before departure, so it needs staggered start times to fit the connection. Scheduled charging needs 0.45--0.56~kW per vehicle (about 0.09C) for the synthetic and measured duties, leaving a margin of 2.2 to a 0.2C charger, so a late start or short outage can be absorbed (Table~\ref{tab:feas}). Between 18:00 and 23:00 the pack rests at 28--30\% SOC when new but at 10--12\% at 80\% state of health, at the edge of the 10\% reserve. Over five hours, emptying a 10\% reserve of a 100~Ah pack would take a standby drain of 2~A; a drain of 30~mA (an assumed value, not a measurement) would take about 14 days. Overnight over-discharge is therefore unlikely, but a vehicle left unused for days is not. The 20\% rest floor removes this risk at almost no cost in life (12.1 instead of 12.2 years, nominal; 4.35 instead of 4.38, survey-anchored), and it is the recommended form of the schedule; its top-up on arrival occurs only for aged packs and adds about 0.3~kWh per vehicle to the evening load. The schedule also assumes one shift per day and a vehicle that stands at the station from 18:00 to 07:00. Because the battery-charging tariff is flat (main text, Table~\ref{M-tab:inputs}), the schedule earns no price benefit; its value lies only in battery life and station load, and a time-of-use tariff would add a third benefit.
+
+\begin{table}[!htbp]
+\centering
+\caption{Best LFP LCOS (Tk~kWh$^{-1}$) for each upper SOC limit and charging strategy, optimised over pack energy and DoD limit (lowest SOC 10\%). In brackets: optimal pack energy (kWh).}
+\label{tab:soccap}
+\small
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{3}{c}{Nominal cells} & \multicolumn{3}{c}{Survey-anchored cells ($\times$1.76)} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Upper SOC limit & U & S & T & U & S & T \\
+\midrule
+100\% & 26.8 (5.0) & 26.4 (5.0) & 26.5 (5.0) & 40.5 (5.0) & 37.5 (5.0) & 38.2 (5.0) \\
+95\% & 27.3 (5.25) & 26.9 (5.25) & 27.0 (5.25) & 41.8 (5.25) & 38.6 (5.25) & 39.4 (5.25) \\
+90\% & 28.5 (5.75) & 27.4 (5.5) & 27.5 (5.5) & 42.7 (5.75) & 38.9 (5.75) & 40.1 (5.75) \\
+85\% & 28.9 (6.0) & 27.9 (5.75) & 28.7 (6.0) & 42.8 (6.0) & 38.0 (6.0) & 40.2 (6.0) \\
+80\% & 29.4 (6.25) & 29.0 (6.25) & 29.2 (6.25) & 44.0 (6.5) & 39.4 (6.5) & 40.3 (6.5) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{fig08_lcos_maps}
+\caption{(a, b) LFP LCOS over pack energy and DoD limit with scheduled charging and no SOC cap, for nominal and survey-anchored fade; stars mark the optima; white regions cannot meet the demand. (c) Best LCOS over DoD limits versus pack energy for LFP and lead-acid.}
+\label{fig:lcos}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.6\textwidth]{fig09_station_load}
+\caption{Hourly load of a 50-vehicle station for uncontrolled lead-acid, uncontrolled LFP (0.2C on arrival), scheduled LFP (23:00--07:00) and two-stage LFP charging (all vehicles starting together). Dotted line: assumed 40~kW connection limit; shading: assumed evening peak.}
+\label{fig:station}
+\end{figure}
+
+\begin{table}[!htbp]
+\centering
+\caption{Feasibility of scheduled charging (23:00--07:00) per vehicle and for a 50-vehicle station. Rest SOC is the SOC from 18:00 to 23:00 (new / 80\% SOH).}
+\label{tab:feas}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{L{3.0cm}*{7}{>{\centering\arraybackslash}p{1.45cm}}}
+\toprule
+Duty and pack & Energy to pack (kWh) & Charging power (kW) & C-rate & Margin to 0.2C & Rest SOC & Station, sched./\allowbreak unc. (kW) & Max.\ vehicles at 40~kW \\
+\midrule
+Synthetic, 5.0~kWh (S3) & 3.63 & 0.45 & 0.091 & 2.20 & 0.28 / 0.10 & 25.2 / 55.6 & 79 \\
+Synthetic, 5.12~kWh (S2) & 3.63 & 0.45 & 0.089 & 2.26 & 0.30 / 0.12 & 25.2 / 56.9 & 79 \\
+Measured, 48~V, 5.84~kWh & 4.14 & 0.52 & 0.089 & 2.26 & 0.30 / 0.12 & 28.8 / 64.9 & 69 \\
+Measured, 52~V, 6.33~kWh & 4.49 & 0.56 & 0.089 & 2.26 & 0.30 / 0.12 & 31.2 / 70.3 & 64 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\clearpage
+
+\section*{E9. Lead-acid laboratory data}
+\addcontentsline{toc}{section}{E9. Lead-acid laboratory data}
+Comparison of the lead-acid model with the MIT sealed lead-acid data (main text, Section~\ref{M-sec:res_la}).
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{fig_la_mit_validation}
+\caption{Lead-acid model against laboratory data \cite{mitsladata}. (a) Capacity relative to its peak versus charge throughput (5-cycle rolling median) at 25~$^\circ$C (solid) and 45~$^\circ$C (dashed); grey lines: the model's linear decline for $N_{100}$ = 210, 400 and 1020. (b) Throughput to 80\% capacity in rated cycles per battery and protocol; open markers with arrows are lower bounds; shaded band: sampled $N_{100}$ range.}
+\label{fig:la}
+\end{figure}
+
+\clearpage
+
+\section*{E10. Robustness checks}
+\addcontentsline{toc}{section}{E10. Robustness checks}
+The checks summarised in Section~\ref{M-sec:res_rob} of the main text:
+\begin{itemize}
+\item \textbf{Discount rate:} higher rates favour lead-acid, the cheaper-to-buy option. At 40\% the share falls from 0.52 to 0.31 in the model-only case and from 0.58 to 0.38 and from 0.40 to 0.24 in the cases anchored to reported lives; the effect on the break-even life is given in Table~\ref{M-tab:belife} of the main text.
+\item \textbf{Hot packs and cycle-ageing activation energy:} battery temperatures 5 or 10~K above the model, as for a sun-exposed or unventilated enclosure, shorten nominal LFP life from 10.3 to 7.9 or 6.1 years (uncontrolled), and a literature value of $E_{a,y}$ (31.7~kJ~mol$^{-1}$ \cite{wang2011}) to 4.6 years at +10~K. Lead-acid life falls too (14.8 to 11.1 months at +10~K). The share falls from 0.52 to 0.43 (+10~K) and to 0.27 with both changes. The life gain from scheduled charging stays at 15--24\%. Above 40~$^\circ$C the fade model is extrapolated.
+\item \textbf{Re-optimised designs:} choosing the LFP design (DoD limit 70--90\%, five sizes) and the lead-acid set size (4.8--12~kWh) per sample changes the model-only share only from 0.52 to 0.53. The 90\% DoD limit was optimal in every sample.
+\item \textbf{Lead-acid derating:} for the five-battery set, removing the rate and discharge-efficiency derating lengthens life from 14.8 to 17.8 months, and applying only the 10\% reserve used for LFP gives 15.9 months; the model-only share moves to 0.42 and 0.47. The four-battery set is far more sensitive (6.7 against 14.3 months), because its life is set by the margin between usable energy and demand.
+\item \textbf{Operating days and shift length:} with 300 operating days a year, 6~h shifts, or both, lead-acid life rises from 14.8 to 18, 19 and 24 months, but the break-even set life against survey-anchored LFP changes only from 19.6 to 18--19 months (Table~\ref{tab:besens}), because LFP costs per kWh rise as well. With six days a week, LFP LCOS rises by about 8--11\%.
+\item \textbf{Solar heating and calibration domain:} a daytime solar profile of 15~K peak shortens scheduled LFP life from 12.2 to 9.3 years (nominal) and from 4.4 to 3.3 years (survey-anchored), and lead-acid life from 14.8 to 11.8 months; the break-even set life against survey-anchored LFP falls from 19.6 to 15 months, and to 14 months with a further 2~K of ambient warming. The life gain from scheduled charging stays at 16--20\%. Extrapolating the C-rate term below its 0.2C calibration limit changes LFP life by about 1\%. Battery temperatures above 40~$^\circ$C are extrapolations of the fade model.
+\item \textbf{LFP price and relabelled cells:} within the listed range (Tk~16,000--23,000~kWh$^{-1}$) the break-even set life against survey-anchored LFP is 17--27 months; below it, at Tk~12,000, it is 42 months, and above it, at Tk~32,000 and 40,000, 11 and 8.5 months. Cells with 10\% less capacity than labelled halve the life of the 5.12~kWh pack (survey-anchored: 4.4 to 2.1 years; break-even 10 months), and with 20\% less the pack cannot complete the shift for more than a few weeks; a 6.0~kWh pack is unaffected by a 10\% shortfall.
+\item \textbf{Cost horizon and fade-model form:} cost horizons of 8 and 15 years, with prorated or no residual value, give a break-even against survey-anchored LFP of 19--22 months (19.6 at 10 years); the square-root fade form with its own survey anchor gives 19.6 months, and 52 instead of 51 months for nominal cells.
+\end{itemize}
+
+\begin{table}[!htbp]
+\centering
+\caption{Share of the 4000 Monte Carlo samples in which LFP (scheduled charging) has the lower LCOS (flooded-set prices). These shares depend on the sampled ranges and are not probabilities. Model-only: lead-acid life from the cycle-life model, LFP multiplier 1.0--2.5. Reported-life anchor: lead-acid set life drawn from 8--18 or 8--24 months, LFP multiplier 1.76--2.5. ``--'': not computed, because the reported-life anchor is meant to reflect real operating temperatures and designs.}
+\label{tab:rob}
+\small
+\begin{tabular}{p{7.4cm}*{3}{>{\centering\arraybackslash}p{2.1cm}}}
+\toprule
+Case & Model-only & Field, 8--18 months & Field, 8--24 months \\
+\midrule
+Base (discount rate 6--18\%) & 0.52 & 0.58 & 0.40 \\
+Lead-acid set life anchored, LFP multiplier 1.0--2.5 & -- & 0.77 & 0.64 \\
+LFP nominal fade + 43.5-month service life & -- & 0.85 & 0.64 \\
+Discount rate 25\% / 40\% / 60\% & 0.43 / 0.31 / 0.20 & 0.49 / 0.38 / 0.26 & 0.32 / 0.24 / 0.16 \\
+Battery temperature +5 / +10~K & 0.47 / 0.43 & -- & -- \\
+LFP $E_{a,y}$ = 31.7~kJ~mol$^{-1}$; same and +10~K & 0.44; 0.27 & -- & -- \\
+LFP design re-optimised per sample & 0.54 & 0.61 & 0.42 \\
+LFP and lead-acid designs re-optimised per sample & 0.53 & -- & -- \\
+Lead-acid with 10\% reserve only / no derating & 0.47 / 0.42 & -- & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Break-even flooded-set life (months) under further sensitivity cases, at base inputs otherwise (deterministic; five-battery set; LFP 5.12~kWh, scheduled charging, unless stated). Lead-acid life: modelled life of the base set ($N_{100} = 400$). $>$180: beyond the 15-year simulation window.}
+\label{tab:besens}
+\small
+\begin{tabular}{p{7.0cm}*{3}{>{\centering\arraybackslash}p{2.1cm}}}
+\toprule
+Case & Lead-acid life & Survey-anchored LFP & Nominal LFP \\
+\midrule
+Base & 14.8 & 19.6 & 51 \\
+C-rate term extrapolated below 0.2C & 14.8 & 19.6 & 51 \\
+Daytime solar heating, 10~K peak & 12.9 & 17.1 & 49 \\
+Daytime solar heating, 15~K peak & 11.8 & 15.2 & 40 \\
+Solar 15~K peak and ambient +2~K & 11.1 & 13.8 & 36 \\
+300 operating days per year & 17.8 & 19.2 & 48 \\
+6~h shifts & 19.4 & 18.2 & 46 \\
+300 days and 6~h shifts & 23.5 & 18.0 & 44 \\
+LFP price Tk~12,000 / 16,000~kWh$^{-1}$ & 14.8 & 42 / 27 & $>$180 / 82 \\
+LFP price Tk~23,000 / 32,000 / 40,000~kWh$^{-1}$ & 14.8 & 17 / 11 / 8.5 & 40 / 25 / 18.5 \\
+Real capacity 90\% / 80\% of label & 14.8 & 10.2 / 1.2 & 29 / 1.6 \\
+LFP 6.0~kWh & 14.8 & 16.2 & 39 \\
+LFP 6.0~kWh, real capacity 90\% / 80\% of label & 14.8 & 16.4 / 12.5 & 39 / 31 \\
+Cost horizon 8 / 15 years (prorated residual) & 14.8 & 20.5 / 20.5 & 44 / 53 \\
+Cost horizon 8 / 10 / 15 years, no residual value & 14.8 & 22.2 / 19.4 / 20.1 & 48 / 60 / 47 \\
+Square-root fade form (own survey anchor, $\times$1.71) & 14.8 & 19.6 & 52 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\clearpage
+\section*{E11. Further analyses: operating scenarios, lead-acid alternatives, ownership costs, charging conditions, uncertainty sources and observed transfer errors}
+\addcontentsline{toc}{section}{E11. Further analyses}
+{\sloppy These analyses are produced by \texttt{code/s13\_model\_comparison.py} and \texttt{code/s14\_review6.py}; the set-type, voltage, temperature-pattern, fade-form and horizon cases of the main text (Section~\ref{M-sec:res_types}) by \texttt{code/s15\_review7.py}. The pack-resistance, daily-energy, service-life and large-bank cases, and the measured-against-synthetic profile comparison and decision scenarios of the main text, are produced by \texttt{code/s17\_review8.py} and \texttt{code/s18\_duty\_scenarios.py}. In Table~\ref{tab:Secon} the BMS price is a retail listing \cite{bdtronics2026} and the loan rates are reported values \cite{bids2026}; the charger interval, disposal cost and month-6 failure are assumptions. The cell-to-cell spreads in Table~\ref{tab:Sunc} are assumptions: published data give the initial capacity spread of new LFP cells (0.28\% \cite{rumpf2017}) but not the spread of ageing rates in locally assembled packs.\par}
+
+\begin{table}[!htbp]
+\centering
+\caption{Operating scenarios (road-load model with the base scale factor; both packs sized in proportion to daily energy). Stress values from the circuit-thermal model for a new pack. Break-even: flooded-set life (months) at equal LCOS, deterministic. Ratio: LFP pack life of 3 years imposed, divided by the break-even set life. The typical scenario uses a newly generated random cycle and differs from the base case by less than 1\% in daily energy.}
+\label{tab:Sscen}
+\footnotesize
+\begin{tabular}{L{5.6cm}ccc}
+\toprule
+ & Low demand & Typical (base) & High demand \\
+\midrule
+Gross mass (kg); acceleration (m~s$^{-2}$) & 430; 0.5 & 560; 0.5 & 690; 0.8 \\
+Driving hours per day; days per week & 6; 6 & 8; 7 & 10; 7 \\
+Specific energy (Wh~km$^{-1}$) & 27.6 & 34.0 & 40.8 \\
+Distance (km per day) & 78 & 104 & 130 \\
+Daily energy (kWh) & 2.14 & 3.52 & 5.30 \\
+LFP / lead-acid pack (kWh) & 3.1 / 3.6 & 5.1 / 6.0 & 7.7 / 9.0 \\
+Daily DoD, new LFP pack (\%) & 67 & 67 & 67 \\
+Peak / mean discharge rate (C) & 0.66 / 0.12 & 0.51 / 0.09 & 0.57 / 0.07 \\
+Temperature rise (K) & 3.9 & 3.5 & 3.4 \\
+Peak battery power (kW) & 2.03 & 2.58 & 4.38 \\
+LFP equivalent full cycles per year & 220 & 256 & 256 \\
+Lead-acid set life, $N_{100}=400$ (months) & 17.1 & 14.8 & 14.8 \\
+LFP life, nominal / survey-anchored / e-rickshaw cells (y) & 11.8 / 4.2 / 1.8 & 12.2 / 4.4 / 1.9 & 12.6 / 4.5 / 2.0 \\
+Life gain from scheduled charging, survey-anchored (\%) & 17 & 21 & 22 \\
+Break-even set life vs survey-anchored / e-rickshaw cells (months) & 18.2 / 8.1 & 19.6 / 8.8 & 20.8 / 9.2 \\
+Break-even ratio (3-year LFP life) & 2.52 & 2.44 & 2.44 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Alternative lead-acid ageing assumptions (five-battery set, base inputs otherwise). The damage factors for partial-state-of-charge (PSOC) operation and the reduced usable capacity are assumed. Break-even: flooded-set life (months) at which lead-acid and scheduled 5.12~kWh LFP have equal LCOS.}
+\label{tab:Sla}
+\footnotesize
+\begin{tabular}{L{6.2cm}cccc}
+\toprule
+ & Predicted set life & \multicolumn{3}{c}{Break-even set life vs LFP} \\
+\cmidrule(lr){3-5}
+Lead-acid assumption & (months) & Survey-anchored & 280~Ah-type & E-rickshaw cells \\
+\midrule
+Base: throughput, $k = 1$, $T_2 = 25$~K & 14.8 & 19.6 & 38.1 & 8.8 \\
+DoD-weighted, $k = 1.3$ & 15.9 & 19.6 & 38.1 & 8.8 \\
+Strong heat effect, $T_2 = 12$~K & 12.5 & 19.6 & 38.3 & 8.8 \\
+PSOC / sulfation: damage $\times$1.5 (assumed) & 9.7 & 19.6 & 38.1 & 8.8 \\
+PSOC / sulfation: damage $\times$2 (assumed) & 7.4 & 19.6 & 38.1 & 8.8 \\
+Incomplete recharge: usable capacity 0.80 instead of 0.90 & 12.9 & 19.6 & 38.1 & 8.8 \\
+Charging losses: efficiency 0.70 & 14.8 & 21.9 & 48.0 & 9.2 \\
+Charging losses: efficiency 0.65 & 14.8 & 23.8 & 56.8 & 9.5 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Ownership-cost scenarios for LFP (scheduled 5.12~kWh pack; base inputs otherwise; discount rate 12\%). BMS price: retail listing \cite{bdtronics2026}; loan rates: effective NGO rate and moneylender range reported by BIDS \cite{bids2026}; other levels are assumptions. The early-failure case adds one pack purchase at month 6 without shifting later replacements, an upper bound. LCOS in Tk~kWh$^{-1}$; break-even = flooded-set life (months) at equal LCOS. Lead-acid scrap is credited at Tk~80~kg$^{-1}$ (Tk~2,080~kWh$^{-1}$) unless stated.}
+\label{tab:Secon}
+\footnotesize
+\begin{tabular}{L{6.0cm}cccccc}
+\toprule
+ & \multicolumn{2}{c}{Nominal cells} & \multicolumn{2}{c}{280~Ah-type cells} & \multicolumn{2}{c}{Survey-anchored} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Scenario & LCOS & Break-even & LCOS & Break-even & LCOS & Break-even \\
+\midrule
+Base (model as in Section~\ref{M-sec:cost} of the main text) & 26.7 & 51.2 & 29.1 & 38.1 & 38.2 & 19.6 \\
+BMS replaced once per pack, Tk 10,590 & 27.4 & 47.1 & 29.9 & 35.3 & 39.9 & 18.2 \\
+Charger replaced every 3 years & 28.2 & 43.4 & 30.6 & 33.5 & 39.6 & 18.5 \\
+First pack fails at month 6, no warranty & 39.3 & 18.7 & 41.6 & 16.9 & 50.7 & 11.8 \\
+No residual value at year 10 & 27.1 & 48.5 & 32.0 & 29.3 & 40.2 & 18.0 \\
+LFP disposal Tk 2,000 per pack; lead-acid scrap at Tk~160~kg$^{-1}$ & 26.7 & 37.6 & 29.2 & 28.2 & 38.4 & 14.3 \\
+Pack and charger on a 24-month NGO loan at 27\% & 29.0 & 38.3 & 31.4 & 31.6 & 40.5 & 18.0 \\
+Pack and charger on a 24-month moneylender loan at 55\% & 33.6 & 26.5 & 36.0 & 22.2 & 45.1 & 14.8 \\
+All of the above (NGO loan) & 44.1 & 10.4 & 49.2 & 8.8 & 58.5 & 6.7 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Life gain from scheduled charging under other conditions (5.12~kWh pack, deterministic). Rest SOC: SOC at the end of the shift, at which the scheduled pack rests until 23:00. U: on arrival at 0.2C; U$_{0.1}$: on arrival at 0.1C; S20: scheduled with a 20\% rest floor. Gains in \%.}
+\label{tab:Schg}
+\footnotesize
+\begin{tabular}{L{5.4cm}cccccc}
+\toprule
+ & & \multicolumn{2}{c}{Nominal cells} & \multicolumn{3}{c}{Survey-anchored cells} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-7}
+Condition & Rest SOC & S vs U & S vs U$_{0.1}$ & S vs U & S vs U$_{0.1}$ & S20 vs U \\
+\midrule
+Base (Dhaka normals, 3.54 kWh/day, 7 d/week) & 0.30 & 18 & 16 & 21 & 18 & 20 \\
+Ambient -2 K & 0.30 & 18 & 15 & 18 & 14 & 17 \\
+Ambient +2 K & 0.30 & 19 & 16 & 19 & 15 & 17 \\
+Ambient +4 K & 0.30 & 20 & 17 & 23 & 18 & 21 \\
+Daytime solar heating, 10 K peak & 0.30 & 18 & 15 & 18 & 13 & 17 \\
+Daily demand 2.0 kWh & 0.60 & 8 & 8 & 8 & 8 & 8 \\
+Daily demand 2.65 kWh & 0.47 & 12 & 11 & 15 & 14 & 15 \\
+Daily demand 4.04 kWh & 0.20 & 22 & 19 & 20 & 16 & 17 \\
+6 operating days per week & 0.30 & 16 & 14 & 19 & 16 & 18 \\
+Charger efficiency 0.85 & 0.30 & 18 & 16 & 21 & 18 & 20 \\
+Charger efficiency 0.95 & 0.30 & 18 & 16 & 21 & 18 & 20 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Share of samples under the observed transfer errors} The share of samples in which LFP is cheaper is not a probability, because the multiplier range is chosen by the author. As a more defensible alternative, the multiplier was drawn, sample by sample, from the transfer errors actually measured: one of the three external cell types with equal weight, then one of its cells (Sadil 1.48--1.71, four cells; 280~Ah cell 1.19; e-rickshaw cells 2.69--2.81, three cells). Lead-acid life was drawn from the reported 8--18 (or 8--24) months, at the flooded-set price, and all other inputs as in the main text. The share of samples in which LFP is cheaper then estimates $P(L_\mathrm{LFP} > L_\mathrm{be})$, conditional on Bangladeshi cells behaving like one of these three cell types, which is itself unknown. LFP is cheaper in 69\% of samples (63\% for 8--24 months), with a predicted LFP life of 4.9 years (95\% range 1.6--9.7). By cell type the shares are 96\% (Sadil cells), 100\% (280~Ah cell) and 15\% (e-rickshaw cells), and 86\%, 98\% and 9\% for 8--24 months. The pooled value depends on the equal weights and on the reported lead-acid lives; it is not a forecast for Bangladeshi packs. Which of the three types the local cells resemble decides the answer, and only tests of local cells can tell.
+
+\paragraph{Resistance growth} At 80\% capacity and with pack resistance 1.34, 2 or 3 times the fitted value, the round-trip efficiency falls from 97.6\% to 96.8, 95.3 and 93.0\%, adding 0.11, 0.32 and 0.64~Tk~kWh$^{-1}$ (up to about 2\%) to the LFP LCOS if the higher resistance held for the whole life. The lowest cell voltage stays at 2.93~V or more in the typical duty (2.89~V in the high-demand duty), well above a 2.5~V cut-off, so at the low C-rates of this duty resistance growth does not end the pack's life by voltage. The temperature rise during driving grows from 3.5 to 4.7, 7.1 and 10.7~K; this extra heating would accelerate fade late in life, which the model does not include, and its size is bounded by the hot-pack cases of Section~E10.
+
+\begin{table}[!htbp]
+\centering
+\caption{Sources of uncertainty in LFP life (scheduled, 5.12~kWh), cell-to-cell variation and resistance growth. (a) Median and 95\% range; for the transfer errors, the range over the eight external cells. (b) 16 cells in series, lognormal cell multipliers of spread $\sigma$ (assumed), pack capacity set by the fastest-fading cell; 2000 packs. (c) Circuit-thermal model at 80\% capacity, typical duty; $\Delta$LCOS if the higher resistance held for the whole life.}
+\label{tab:Sunc}
+\footnotesize
+\begin{tabular}{L{7.0cm}cc}
+\toprule
+\multicolumn{3}{l}{\textit{(a) LFP life (years) by source}} \\
+Source & Nominal cells & Survey-anchored \\
+\midrule
+Fade parameters (351 bootstrap sets) & 11.7 (9.2--13.9) & 4.3 (3.4--4.8) \\
+Usage and climate inputs (packs scaled) & 12.0 (11.1--13.0) & 4.3 (3.9--4.7) \\
+Observed transfer errors ($\times$1.19--2.81) & \multicolumn{2}{c}{1.8--8.9} \\
+Model form: square-root form instead of free exponents & 12.9 (proposed 12.2) & --  \\
+\quad scheduling gain, square-root form / proposed & 22\% / 18\% & --  \\
+\midrule
+\multicolumn{3}{l}{\textit{(b) Cell-to-cell variation: median pack life (years) and ratio to identical cells}} \\
+$\sigma$ = 0.02 (median pack multiplier 1.03) & 11.5 (0.94) & 4.1 (0.94) \\
+$\sigma$ = 0.05 (median pack multiplier 1.09) & 10.4 (0.85) & 3.7 (0.85) \\
+$\sigma$ = 0.10 (median pack multiplier 1.19) & 8.9 (0.72) & 3.2 (0.73) \\
+$\sigma$ = 0.15 (median pack multiplier 1.30) & 7.6 (0.62) & 2.7 (0.61) \\
+\midrule
+\multicolumn{3}{l}{\textit{(c) Resistance growth at 80\% capacity}} \\
+Resistance factor & \multicolumn{2}{p{7.6cm}}{\centering Efficiency (\%); lowest cell voltage (V);\\ temperature rise (K); $\Delta$LCOS (Tk~kWh$^{-1}$)} \\
+$\times$1.00 & \multicolumn{2}{c}{97.6; 3.15; 3.5; 0.00} \\
+$\times$1.34 & \multicolumn{2}{c}{96.8; 3.11; 4.7; 0.11} \\
+$\times$2.00 & \multicolumn{2}{c}{95.3; 3.04; 7.1; 0.32} \\
+$\times$3.00 & \multicolumn{2}{c}{93.0; 2.93; 10.7; 0.64} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Ageing and failure mechanisms not represented in the LFP fade model, their likely effect on LFP pack life in the rickshaw duty, and how each is bounded in this study.}
+\label{tab:Smech}
+\footnotesize
+\begin{tabular}{L{3.2cm}L{5.4cm}L{6.6cm}}
+\toprule
+Mechanism & Likely effect on LFP life & How it is bounded here \\
+\midrule
+Calendar--cycle interaction & Unknown sign; absorbed in the cycle term at the calibration conditions & Contained in the measured transfer errors (1.2--2.8$\times$) and the cell-quality multiplier \\
+Capacity knee & Shortens life, possibly strongly, late in life & Seen in the 2C test and the e-rickshaw cells; the e-rickshaw multiplier (2.75) is evaluated separately \\
+Lithium plating & Shortens life at low temperature and high charge rate & Dhaka night temperatures stay above 14~$^\circ$C and charging is at 0.1--0.2C; risk judged small (Discussion) \\
+Resistance growth & Small loss of efficiency; more self-heating late in life & Checked in the circuit model (Table~\ref{tab:Sunc}c): up to about 2\% of LCOS, no voltage limit reached; extra heating bounded by the hot-pack cases \\
+Cell imbalance and spread & Shortens pack life: the weakest cell sets capacity & Weakest-cell analysis (Table~\ref{tab:Sunc}b): $-$6 to $-$39\% for $\sigma$ = 0.02--0.15 \\
+BMS failure & Ends pack life independently of fade & Non-fade service-life scenario (43.5 months) and BMS replacement cost scenario (Table~\ref{tab:Secon}) \\
+Thermal non-uniformity in the pack & Hotter cells age faster & Not modelled; bounded only by the uniform +5 and +10~K and solar-heating cases \\
+Relabelled or low-capacity cells & Shorter life and early demand failure & Real capacity 90\% and 80\% of label (Table~E14) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+\clearpage
+
+
+\section*{E12. Method and result details moved from the main text}
+\addcontentsline{toc}{section}{E12. Method and result details moved from the main text}
+This section gives in full the method details and secondary results that the main text summarises. References to sections, tables and figures without the prefix S are to the main text.
+
+\subsection*{E12.1. Fade-model method and test details}
+
+\paragraph{Why the two terms are added} Calendar and cycle ageing can interact: cycling changes the time a cell spends at each SOC and temperature, and the SEI that grows during rest also grows during cycling. Additive superposition is nevertheless the usual form for LFP/graphite \cite{naumann2020,schmalstieg2014,schimpe2018}, for two reasons that also hold here. First, the cycle term was fitted to the cycle tests after the calendar loss accumulated during those tests had been subtracted, so whatever interaction occurred at the calibration conditions is absorbed into the cycle term. Second, in the rickshaw duty 70--74\% of the predicted loss at end of life is calendar loss, so the result is far more sensitive to the calendar term than to how the two terms are combined. An interaction outside the calibration conditions is not represented. Its size is not known, but the external tests include it, because their cells aged under combined calendar and cycle stress; the transfer errors in Section~\ref{M-sec:res_ext} therefore measure the combined effect of interaction and every other model error on those cells, and the cell-quality multiplier carries that error into the cost model. Mechanisms that the model does not contain, and their likely effect on LFP life, are listed in Table~E20.
+
+\paragraph{Tests} Cross-validation (CV) left out one test point at a time for both terms; the same CV was applied to a linear law $q = k\,\mathrm{FEC}$, a power law $q = k\,\mathrm{FEC}^z$ and the square-root (TUM-type) form with both exponents fixed at 0.5. Four held-out tests were made without refitting. (i) The two TUM dynamic photovoltaic profiles, whose DoD and C-rate distributions are not published; the prediction is therefore a band over DoD~$\in$~[0.4,~1] and $\bar C \in$~[0.2,~1], and the RMSE is reported for the middle of the band, a choice made by the author, not fitted. (ii) The Sadil et al.\ LiFeYPO$_4$ cells \cite{sadil2022,sadildata}, with temperature, DoD, mean SOC ($1-\mathrm{DoD}/2$) and $\bar C$ taken from the per-cycle data and loss counted from the first reference test. (iii) The 280~Ah prismatic cell \cite{bathdata}: the 1.1~GB raw log was reduced to hourly time, throughput, surface temperature and coulomb-counted SOC, and the model was stepped hour by hour; capacity was taken from the 0.1C reference discharges. (iv) The e-rickshaw test of Bharathamani et al.\ \cite{bharathamani2025}, for which no data file is available: for each cell, the number of cycles at which the model reaches 80\% capacity was compared with the cycles to end of life printed in the paper, at 25~$^\circ$C, the cell's DoD, mean SOC $1-\mathrm{DoD}/2$, the cycle time of the protocol (615--923~min including the 0.5~A charge) and $\bar C$ clipped to 0.2 (0.14 unclipped); the capacity checks every 50 cycles were ignored. A physics-based model of solid-electrolyte-interphase (SEI) growth (PyBaMM single-particle model \cite{sulzer2021} with the parameters of Prada et al.\ \cite{prada2013} and the ``EC reaction limited'' SEI model \cite{yang2017,okane2022}, rate constants scaled once to match the empirical loss at 25~$^\circ$C and 50\% SOC) was used to check the shape of the time and SOC dependence of the calendar term, not its magnitude. The linear law, the power law and the square-root form, all fitted on the TUM cell only, were applied to tests (ii)--(iv) in the same way as the proposed model, so that the four models are compared on the same data (Table~\ref{M-tab:models}).
+
+\paragraph{Comparison with simpler models} Table~\ref{M-tab:models} compares the four models on the calibration cell and on the three external datasets. The ranking reverses between the two. On the calibration cell the proposed model has the lowest cross-validated cycle error and the lowest errors on the held-out profiles. On the external cells the square-root form, which differs only in fixing both exponents at 0.5, was the most accurate on the two datasets with full fade curves (RMSE 0.39 against 0.60~pp on the Sadil cells and 0.59 against 0.98~pp on the 280~Ah cell, where its end-of-test ratio is 0.99), and the power law was also more accurate than the proposed model. Only on the e-rickshaw cells was the proposed model the least wrong, and there all four models over-predicted the cycles to end of life by a factor of 5.9--8.4. The two free exponents therefore improved the fit to the calibration cell without improving, and on two datasets while worsening, the prediction for other cells. The linear law fails on every dataset. The throughput laws cannot be used for the cost model because they have no calendar term and so cannot represent rest periods, temperature or SOC. The square-root form has the same calendar and SOC terms, and the choice between it and the proposed form makes little difference: it gives similar lives (12.9 against 12.2 years for nominal cells, scheduled) and a scheduling gain of 22\% against 18\%. The proposed form is kept as the reference because it has the lower cycle cross-validation error on the calibration cell, but given its weaker transfer the cost results are repeated with the square-root form (Section~\ref{M-sec:res_be}); the primary result, the break-even map, uses no fade model at all. The bootstrap intervals of the external ratios of the proposed model exclude 1 on the Sadil and 280~Ah cells (1.14--2.04 and 1.03--1.32).
+
+\paragraph{What the external tests show} This is the main modelling result of the study, and it is mixed rather than a simple failure. In absolute terms the errors are small: 0.60~pp on the Sadil cells and 0.98~pp on the 280~Ah cell, below the cross-validation errors on the calibration cell (1.17 and 1.37~pp). In relative terms the picture depends on the test. On the 280~Ah cell, whose logged surface temperature of 31--40~$^\circ$C is close to Dhaka battery temperatures, the end-of-test ratio of 1.19 is a reasonable transfer (after 300 cycles the measured and predicted slopes agree within 1\%). On the Sadil cells at 25~$^\circ$C the ratio of 1.5--1.7 rests on total losses of only 1.7--2.5\%, so it is sensitive to the early-life transient and to small absolute differences. Only the e-rickshaw test, with four cells, no replicates, end points only, low-cost cells 8\% below their label and a knee, shows a large error (2.7--2.8). Across the tests fade was under-predicted at 25~$^\circ$C and over-predicted at 40--45~$^\circ$C (Sadil cells at 45~$^\circ$C, ratio 0.85--0.87; the held-out profiles at 40~$^\circ$C, 1.3--1.5~pp too high), which points to a temperature dependence that is too steep for these cells rather than to a constant multiplier; Section~\ref{M-sec:res_be} tests a temperature-aware multiplier. That different manufacturers and formats do not transfer without refitting is expected; the test shows how large the error is for the cells available, not that laboratory calibration fails in general. The two-parameter power law and the square-root form were nevertheless more accurate on the two datasets with full fade curves. The external tests do exercise the calendar term (it makes up 57--73\% of the predicted loss in them), but at their own temperatures and at mid SOC; none varies SOC appreciably at rest. The Stanford K2 calendar cells (main text, Section~\ref{M-sec:res_k2}) now test the 50 against 100\% SOC part of the SOC dependence on another maker's cells; the 20--30\% end, which sets the size of the scheduling gain, is tested on the calibration cell and, against 30\% SOC at 45--60~$^\circ$C only, in published studies of two other cell types \cite{kassem2012,grolleau2014} (loss ratios 1.2--2.7 against the model's 1.67; time to 20\% loss 1.7 times longer against the model's 2.9). The first two tests are short compared with a rickshaw pack's life (16--30 days and 114 days); the longest, under the rickshaw-like duty, gave the largest ratio, which is consistent with, but cannot show, an error that grows with age, as an unmodelled knee would cause. Whether over-prediction is ``conservative'' depends on the question. Over-predicting fade shortens LFP life and so works against LFP in the cost comparison, but over-predicting the high-SOC calendar loss overstates the benefit of scheduled charging.
+
+\paragraph{Physics-based check of the calendar term} The SEI model supports the time dependence (exponent 0.55--0.60 at 50--98\% SOC, against the fitted 0.48) and the rise of loss from 20 to 50\% SOC (Fig.~E9). Below 20\% SOC its SEI growth nearly stops, and above 50\% SOC it is almost flat (1.04 at 98\% relative to 50\% SOC), whereas the empirical term, following the measured TUM cells, rises to 1.36 (1.22--1.97). With the physics-model SOC curve in place of the empirical one, scheduled charging extends life by 12\% for nominal and 14\% for survey-anchored cells, instead of 18\% and 21\%. The high-SOC penalty in the TUM cells is measured, but it is not explained by SEI growth on graphite alone, and it may differ for other cells.
+
+\subsection*{E12.2. Duty, operating scenarios and the current log}
+
+\paragraph{Operating scenarios} Three operating scenarios are defined by physical quantities instead of by sampled inputs. \emph{Low demand}: driver and one passenger (430~kg gross), 6~h shifts, six days a week. \emph{Typical}: driver and three passengers (560~kg), 8~h, every day (the base case). \emph{High demand}: driver and five passengers (690~kg), harder acceleration (0.8~m~s$^{-2}$), 10~h, every day. Each uses the same micro-trip generator, road-load model and scale factor (0.747) as the base cycle, so the specific energy follows from mass and acceleration; both packs are sized in proportion to the daily energy. The scenarios are illustrations built on assumed vehicle parameters, not measured duties.
+
+\paragraph{Current log repeated over a shift} Repeating the run over an 8~h shift gives 4.04~kWh per day (3.70--4.38~kWh for 44--52~V). This is a sensitivity case, not a measurement of daily demand. With the base pack sizes, the 5.12~kWh LFP pack then reaches its DoD limit after 3.5 years and the 6.0~kWh lead-acid set lasts 12 instead of 15 months. With both packs sized to the higher demand, battery lives and the ratio of LFP to lead-acid LCOS change by about 1\%, and scheduled charging extends LFP life by 19\% instead of 18\%. Packs must therefore be sized to the actual daily demand, which the field campaign proposed in the Supplementary Material (Section~E5) would measure. The current log is a consistency check of the shape of the power trace, not a validation of the vehicle model.
+
+\paragraph{Operating scenarios} The three scenarios (Table~E15) (430, 560 and 690~kg; 6, 8 and 10~h shifts, so 78, 104 and 130~km per day) need 27.6, 34.0 and 40.8~Wh~km$^{-1}$, or 2.1, 3.5 and 5.3~kWh per operating day. The high-demand scenario cannot be served by the base packs: it needs a 7.7~kWh LFP pack or a 9.0~kWh lead-acid set. With packs sized to demand, the daily DoD (67\%), the mean discharge rate (0.07--0.12C) and the temperature rise (3.4--3.9~K) change little, the peak rate rises to 0.66C in the low-demand case, and nominal LFP life stays at 11.8--12.6 years. The break-even ratio stays at 2.4--2.5 and the break-even set life against survey-anchored LFP at 18--21 months, because both chemistries scale with demand. Demand therefore matters through pack sizing, not through the comparison, as long as both packs are sized for it.
+
+\paragraph{Current log at 60~V} The vehicle was a four-battery 48~V vehicle (Section~\ref{M-sec:ecm}). If the same current were drawn by a five-battery 60~V vehicle, the log would imply a mean power of 631~W and 5.05~kWh per 8~h shift, 43\% above the synthetic duty, which neither base pack could serve (7.3~kWh of LFP and 8.6~kWh of lead-acid would be needed). With both packs sized to this demand, the break-even against survey-anchored LFP is 21 months (ratio 2.4), because both chemistries scale with demand, as in the operating scenarios. This 60~V reading is a hypothetical upper case; the 48~V reading (4.04~kWh) is the measured-duty case.
+
+\subsection*{E12.3. Lead-acid alternatives}
+
+\paragraph{Alternative lead-acid assumptions} Because the Miner rule omits partial-state-of-charge (PSOC) effects, it was replaced in turn by: a DoD-weighted rule ($k = 1.3$); a strong heat effect ($T_2 = 12$~K); PSOC and sulfation damage represented by multiplying the damage rate by 1.5 or 2 (assumed factors); incomplete recharge represented by a usable capacity of 0.80 instead of 0.90; and higher charging losses (round-trip efficiency 0.70 or 0.65). For each, the predicted set life and the break-even set life were recomputed.
+
+\paragraph{Alternative lead-acid assumptions} The alternative ageing rules change the predicted life of the base set from 14.8 months to 7.4--15.9 months: PSOC damage of 1.5 or 2 times gives 9.7 and 7.4 months, a strong heat effect 12.5 months and incomplete recharge 12.9 months (Table~E16). They change the break-even set life by less than 1\% (19.6 months against survey-anchored LFP, 38 against the 280~Ah cell, 8.8 against the e-rickshaw cells), because the LCOS of a set depends on when it is replaced, not on why. Only the energy wasted in charging moves it: at round-trip efficiencies of 0.70 and 0.65 the break-even against survey-anchored LFP rises to 22 and 24 months. The comparison is therefore not biased by the simpler lead-acid model, provided lead-acid life is taken from replacement records rather than from that model; the PSOC effects shorten the predicted lead-acid life and so, if anything, favour LFP.
+
+\subsection*{E12.4. Driver costs, ownership costs and the Delhi survey}
+
+\paragraph{Costs seen by the driver} The LCOS hides the up-front cost. The undiscounted monthly cash outlay of a driver was therefore computed for a lead-acid set bought for cash and replaced every 12 or 18 months, and for a scheduled, survey-anchored LFP pack and charger bought for cash or with a 24-month loan at 25\% or 40\% a year. The lower rate is close to the 24\% ceiling set by the Microcredit Regulatory Authority (reducing balance) \cite{mra2019} and to the 27\% effective rate found for NGO loans advertised at 15\% flat \cite{bids2026}; the higher one lies between NGO rates and the 50--60\% charged by moneylenders \cite{bids2026}. Most battery-rickshaw owners in Dhaka who own their vehicle financed it with NGO or microfinance loans (59.7\%, mean loan about Tk~80,000) \cite{innovision2026}. Costs that only LFP carries and that the model does not contain (BMS failure, theft risk, charger replacement, fire-safety measures) were expressed as a break-even: the largest level annual amount that could be added to the LFP costs before LFP loses its LCOS advantage. They were also costed explicitly, one at a time and together: a BMS replacement half-way through each pack's life (Tk~10,590, the retail price of a 16S 100~A LiFePO$_4$ BMS \cite{bdtronics2026}); charger replacement every three years at the base charger price of Tk~7,200, from a retail listing of Tk~7,190 for a 60~V lithium charger \cite{bdstallcharger2026}; failure of the first pack at month 6 without warranty cover (an upper bound, because later replacements are not shifted); no residual value at year 10; a disposal cost of Tk~2,000 per retired LFP pack together with lead-acid scrap at the highest reported price (Tk~160~kg$^{-1}$); and the LFP pack and charger bought on a 24-month loan at 27\%, the effective NGO rate \cite{bids2026}, or at 55\%, the middle of the moneylender range \cite{bids2026}. The BMS and loan levels are retail or reported values; the charger interval, the disposal cost and the month-6 failure are assumptions. The scrap credit follows from reported prices: used batteries sell for Tk~80--160~kg$^{-1}$ in Dhaka \cite{bdnews2026}, so a 6~kWh set of about 156~kg is worth Tk~12,500--25,000 as scrap; the base uses the lower price. Because the credit is a large share of a cheap set's price, it is modelled in taka per kWh, not as a fraction of the price.
+
+\paragraph{Replacement intervals reported in Delhi} The closest field data found on e-rickshaw battery replacement come from a survey of 325 owner-drivers in Delhi \cite{das2026}: lead-acid sets were replaced every 0.5--2 years (mean 1 year) and lithium-ion packs every 2--4 years (mean 2.5 years, median 2). The lithium-ion chemistry and the reasons for replacement were not reported, and Delhi's duty and prices differ from Dhaka's, so these intervals are not used as inputs. They support two points. First, the reported lithium-ion intervals are far below the nominal model lives of about 12 years and lie between the 1.6--1.8 years obtained with the e-rickshaw test multiplier and the survey-anchored 3.6--4.4 years, which supports reading the nominal lives as upper bounds. Second, the ratio of the reported intervals, 2.5 from the means (2.0 from the medians), is of the same order as the ratio of the survey's own net prices: a lithium-ion pack cost INR~48,000 net of scrap (78,000 less 30,000) and a lead-acid set INR~18,000 (30,000 less 12,000), a ratio of 2.7. The survey's nearly equal life-cycle costs (INR~3.97 and 3.99 per km) follow arithmetically from a life ratio close to the price ratio. This is only a consistency check of the framework's logic, not validation: with the median intervals lithium-ion would be the dearer option, and intervals reported to the nearest half-year cannot distinguish a ratio of 2 from one of 3.
+
+\paragraph{LFP price} No supplier quote was obtained. Three public retail listings for 48~V 100~Ah LiFePO$_4$ packs (4.8--5.1~kWh), accessed on 13 December 2026, were priced at Tk~85,000, 90,000 and 110,000 \cite{hyperenergy2026a,hyperenergy2026b,ensysco2026}, about Tk~16,600--22,900~kWh$^{-1}$ without charger, depending on whether the packs hold 5.12 or 4.8~kWh; one is listed for easy-bikes. The base price of Tk~20,000~kWh$^{-1}$ lies in the middle of this range. Within the listed range (sampled as Tk~16,000--23,000), the break-even flooded-set life against survey-anchored LFP is 17--27 months; at Tk~12,000, 32,000 and 40,000~kWh$^{-1}$, tested outside it, it is 42, 11 and 8.5 months (deterministic; Table~E14). The LFP price therefore moves the break-even strongly if it leaves the listed range, but within that range it explains less of the variance than lead-acid life, LFP cell quality and the scrap value of the old set (Section~\ref{M-sec:res_uq}). Listings are not transaction prices, and dated quotes from local pack sellers would narrow this input.
+
+\paragraph{Costs that only LFP carries} BMS failures, theft risk, charger replacement and fire-safety measures are not costed. LFP keeps its LCOS advantage over flooded sets as long as these add less than about Tk~16,000 a year against 12-month sets and Tk~3,000 against 18-month sets (survey-anchored LFP; Tk~31,000 and 18,000 for nominal cells); against sellers' 24-month claims survey-anchored LFP has no advantage left to spend (nominal cells: Tk~11,000). Against 12-month sets the margin is about a sixth of the pack price each year; against 18-month sets it is small.
+
+\paragraph{Ownership-cost scenarios} Costed one at a time (Table~E17), a BMS replacement at the retail price, charger replacement every three years, no residual value, or a 24-month NGO loan at 27\% each lower the break-even flooded-set life against survey-anchored LFP by 1--2 months, from 19.6 to 18--18.5 months. Three items matter more: lead-acid scrap at the highest reported price together with an LFP disposal cost (14.3 months), a moneylender loan at 55\% (14.8 months) and a first pack that fails at month 6 without warranty cover (11.8 months; an upper bound). With all items together, including the NGO loan, the break-even falls to 7 months, below the reported lives of every set type, and to 9 and 10 months for cells like the 280~Ah cell and for nominal cells. Warranty cover against early failure, access to cheaper credit and the scrap value of the old set therefore matter as much as the cell chemistry.
+
+\subsection*{E12.5. Uncertainty sources, cell-to-cell variation and further checks}
+
+\paragraph{Separate sources of uncertainty} The spread of LFP life was computed separately for the fade parameters (351 bootstrap sets), the usage and climate inputs, the observed transfer errors, and the model form (square-root form instead of free exponents). Two pack-level effects were added: cell-to-cell variation, as a 16-cell series string whose capacity is set by its fastest-fading cell, with lognormal cell multipliers of spread $\sigma$ = 0.02--0.15 (assumed; the spread of ageing rates in locally assembled packs is not documented); and resistance growth, as pack resistance 1.34, 2 and 3 times the fitted value at 80\% capacity in the circuit model (1.34 is the growth measured on the 280~Ah cell).
+
+\paragraph{Fade-model form, temperature pattern and horizon} Three further checks concern the LFP side. With the square-root form in place of the proposed form, and its own survey anchor (multiplier 1.71), the break-even against survey-anchored LFP is unchanged (19.6 months) and against nominal cells it moves from 51 to 52 months (base inputs). Because the external tests under-predicted fade at 25~$^\circ$C but over-predicted it at 45~$^\circ$C, a constant multiplier overstates fade in Dhaka's warm months: with the temperature-aware multiplier of Section~\ref{M-sec:uq} and base inputs, Sadil-type cells last 6.5 instead of 5.2 years (equivalent constant multiplier 1.41 instead of 1.61; break-even 29 instead of 25 months), and cells like the e-rickshaw test cells, if their error followed the same temperature pattern, 2.4 instead of 1.9 years (break-even 11 instead of 9 months). For the Sadil cells, the only cells tested on both sides of 25~$^\circ$C with the same protocol, a constant multiplier therefore errs against LFP; the K2 cells, under-predicted more at higher temperature, point the other way. Cost horizons of 8 and 15 years, with prorated or no residual value, keep the break-even against survey-anchored LFP within 19--22 months.
+
+\paragraph{Charging under other conditions} Table~E18 repeats the comparison under other conditions. The gain depends mainly on the SOC at which the pack would otherwise rest: with daily demands of 2.0, 2.65, 3.54 and 4.04~kWh on the 5.12~kWh pack (end-of-shift SOC 0.60, 0.47, 0.30 and 0.20), scheduled charging extends life by 8, 12--15, 18--21 and 20--22\%. Ambient temperatures 2~K lower to 4~K higher, daytime solar heating and six operating days a week keep the gain at 16--23\% (15--24\% with the hotter-pack and activation-energy checks of Section~E10). Charger efficiency does not change it, because both schedules draw the same energy. The test proposed in the Discussion should therefore cover low and high rest SOC rather than only temperature.
+
+\paragraph{Sources of uncertainty separated} Table~E19 separates the sources. For nominal cells, the fade-parameter uncertainty spreads the scheduled LFP life over 9.2--13.9 years (median 11.7) and the usage and climate inputs over 11.1--13.0 years; the model form (square-root form) moves it from 12.2 to 12.9 years. The transfer errors measured on the eight external cells spread it over 1.8--8.9 years at base inputs, far more than all the other sources together. Economic inputs act on the other side of the comparison, the break-even ratio (1.4--4.2 for flooded sets, Fig.~\ref{M-fig:bemap}a). The parameters of the cycle term are poorly identified: in the bootstrap, $\ln b_0$ and $z_y$ are perfectly correlated ($r = -1.00$), and $b_1$, $b_2$, $\ln b_0$ and $z_y$ are correlated with $|r|$ = 0.72--0.79; in the calendar term only $\ln a_c$ and $s_1$ are correlated ($r = -0.70$). These correlations widen the individual intervals but are carried through the propagation, because whole bootstrap sets are used.
+
+\paragraph{Cell-to-cell variation} In a series pack without capacity balancing the fastest-fading cell sets the capacity. With lognormal cell multipliers of spread $\sigma$ = 0.02, 0.05, 0.10 and 0.15 across 16 cells, the median pack life falls by 6, 15, 27--28 and 38--39\% relative to identical cells (Table~E19). The external tests suggest small spreads for laboratory cells (replicate cells of the Sadil tests differed by less than 0.5\% in their ratio; the three e-rickshaw cells, at different DoD, by 4--5\%). For new cells the initial spread is smaller still: 1,100 production-fresh LFP cells from two batches had a relative capacity variation of 0.28\% and an impedance variation of 0.72\% \cite{rumpf2017}. Ageing widens the spread, however: 48 cells cycled under identical conditions diverged increasingly in capacity towards end of life \cite{baumhofer2014}. No data exist for cells in locally assembled packs, where spreads of 10\% or more would shorten pack life by a quarter or more.
+
+\subsection*{E12.6. Design limits}
+
+\paragraph{DoD and SOC limits} The common rule ``avoid deep discharge'' comes from lead-acid. In this model a lower DoD limit does lengthen LFP life, but it needs a larger pack, and with pack prices proportional to energy the extra capacity costs more than the life it buys (Supplementary Material, Section~E8). This concerns cost under linear prices, not ageing: the optimum lies on the boundary of the search, the data cannot resolve a DoD effect, and a price with a large fixed part per pack, or a fade that rises steeply with DoD near a knee, could reverse it. Because the boundary optimum just meets the base demand, the practical advice is a pack with margin (about 6~kWh) unless the daily demand has been measured.
+
+\clearpage
+\section*{E13. Tables and figures moved from the main text}
+\addcontentsline{toc}{section}{E13. Tables and figures moved from the main text}
+To keep the main text short, the following tables and figures were moved here. They are cited in the main text as Figs.~E17--E18 and Tables~E21--E25.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{fig05c_thevenin_circuit}
+\caption{First-order Thevenin equivalent circuit used for the pack, with the parameters of a 16-series, 5~kWh LFP pack (cell values identified on the CALCE A123 DST data and scaled to the pack) and the equations solved at each time step. In the pack model the current is positive on discharge.}
+\label{fig:Sthev}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.7\textwidth]{fig06b_measurement_setup.jpg}
+\caption{Measurement of the battery current on a running e-rickshaw: a clamp meter on the battery cable, with its display recorded by a mobile phone. The person taking the measurement is the author; the face is blurred.}
+\label{fig:Ssetup}
+\end{figure}
+
+\begin{table}[!htbp]
+\centering
+\caption{Duty-cycle inputs by evidence. Measured: by the author or in the cited study; reported: published value; assumed: the author's choice.}
+\label{tab:Sduty}
+\footnotesize
+\begin{tabular}{L{4.6cm}L{4.2cm}L{5.4cm}}
+\toprule
+Input & Value & Evidence \\
+\midrule
+Mean speed & 13~km~h$^{-1}$ & Reported \cite{hasan2020} \\
+Cruise speed, acceleration, stops & 15--25~km~h$^{-1}$; 0.5/0.8~m~s$^{-2}$; 10--90~s & Assumed \\
+Gross mass, rolling coefficient, $C_dA$, drivetrain efficiency & 560~kg; 0.015; 1.4~m$^2$; 0.75 & Assumed; set the shape of the power trace only \\
+Specific energy & 34 (30--50)~Wh~km$^{-1}$ & Assumed; 31.17 measured on an Indian e-rickshaw \cite{lairenlakpam2017} \\
+Driving hours, distance, operating days & 8~h, 104 (80--130)~km, 365~d & Assumed; 6~h and 300~d tested \\
+Daily energy & 3.54 (2.8--5.9)~kWh & Derived from the rows above \\
+Battery current, one vehicle, 72~min & Mean 10.5~A, maximum 32~A & Measured (this work); not used for calibration \\
+Pack voltage at start and end of the run & 54.5 and 48.5~V & Measured, read twice \\
+Battery temperature & Climate plus modelled rise & Assumed thermal parameters; not measured \\
+Seasonal and day-to-day variation & Not represented & No data \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Measured and synthetic battery current at 48~V. Motor off: current at or below 0.85~A. Equivalent full cycles (EFC): an 8~h shift of each profile on a 5.12~kWh pack.}
+\label{tab:Sdutycmp}
+\footnotesize
+\begin{tabular}{lrr}
+\toprule
+Quantity & Measured (72~min) & Synthetic (1~h) \\
+\midrule
+Mean / RMS current (A) & 10.5 / 13.6 & 9.2 / 12.2 \\
+95th percentile / maximum current (A) & 25.9 / 32.1 & 20.3 / 53.7 \\
+Coefficient of variation & 0.81 & 0.87 \\
+Time with motor off (\%) & 21 & 29 \\
+Motor-off periods per hour; median length (s) & 206; 2 & 30; 36 \\
+Median drive burst (s) & 7 & 88 \\
+Energy above 1~kW / 1.5~kW (\% of total) & 30 / 0.3 & 18 / 9 \\
+EFC per day, 5.12~kWh pack & 0.79 & 0.69 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Lead-acid model compared with laboratory data \cite{mitsladata} and with set lives reported in Bangladesh \cite{bdnews2026}. Rated cycles = charge discharged divided by rated capacity.}
+\label{tab:Slab}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{L{4.0cm}L{5.0cm}L{6.9cm}}
+\toprule
+Quantity & This model & Measured or reported \\
+\midrule
+\multicolumn{3}{l}{\textit{(a) Laboratory tests at MIT: 18 sealed batteries, 12~V 10~Ah}} \\
+Life to 80\% capacity at 25~$^\circ$C & $N_{100}$ = 400 (210--1020) rated cycles & 38--200 full cycles = 27--123 rated cycles \\
+Ageing speed-up from 25 to 45~$^\circ$C & $\times$1.7 ($T_2$ = 25~K; 12--34~K) & $\times$1.5--3.2 ($T_2$ = 12--34~K; median 25~K) \\
+Round-trip energy efficiency & 0.78 (0.70--0.85) & 0.79--0.89 (median 0.876) \\
+Shape of capacity loss & Straight line versus throughput & 45~$^\circ$C: fast drop, then plateau; 25~$^\circ$C: steady decline, sometimes sudden collapse \\
+\midrule
+\multicolumn{3}{l}{\textit{(b) Set lives reported in Bangladesh (interviews, not measurements)}} \\
+Life of a set & 14.8 months (6.0~kWh, E1); 6.7 months (4.8~kWh) & 8--12 months (``powder''); 12--18 months (flooded); up to 24 months (sellers) \\
+\midrule
+\multicolumn{3}{l}{\textit{(c) $N_{100}$ needed to reproduce the reported lives (base temperature rule)}} \\
+Set & 8 / 12 / 18 / 24 months & \\
+\cmidrule(lr){1-2}
+6.0~kWh (five batteries) & 220 / 330 / 490 / 660 & \\
+4.8~kWh (four batteries) & 480 / 720 / 1070 / 1440 & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Principal results, the evidence behind them and whether they depend on the LFP fade model. Measured: data measured by the author or in the cited studies; reported: interviews or surveys, not measurements; market: public retail listings; assumed: the author's assumption; simulated: output of the models of Section~\ref{M-sec:methods}.}
+\label{tab:Sevid}
+\footnotesize
+\begin{tabular}{L{4.4cm}L{6.4cm}L{3.4cm}}
+\toprule
+Result & Evidence & Needs the fade model? \\
+\midrule
+Break-even at about 2.3 times the flooded-set life (1.4--4.2); about 8 and 1.3 times for powder and branded sets & Market (prices), reported (set prices, lives and scrap prices), assumed (charger, discount rate, efficiencies), simulated (cost model) & No \\
+Price and scrap sensitivity of the break-even & Market (three LFP listings), reported (scrap prices), simulated & Only for the survey-anchored LFP life used as reference \\
+System voltage (48/60~V pairs) & Market (pack configurations), simulated (circuit and cost models) & Only for the survey-anchored LFP life used as reference \\
+Mixed transfer (1.2--2.8$\times$) & Measured (public ageing data of three cell types; printed end points for one) & It is a test of the model \\
+LFP life estimates (1.8--8.9 years) & Simulated, scaled by measured transfer errors; reported (driver survey) & Yes \\
+Lead-acid set life by set type (4--24 months) & Reported (press, a peer-reviewed driver survey \cite{pramanik2024}, a UNCTAD review and a Pure Earth factsheet \cite{pureearth2026}; not measured); one author-observed set too weak to drive after 12.6~Ah at 3.5 months & No \\
+Night-charging gain (23\% in life) & Simulated; SOC dependence measured on one cell type & Yes (hypothesis) \\
+DoD and SOC-cap optima (Supplementary Material) & Simulated, linear prices assumed & Yes \\
+Daily demand (3.54~kWh) & Assumed specific energy; consistency check against one 72-min current log & No \\
+Driver cash outlay & Market and assumed loan terms & Only through the LFP life used \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Battery-life figures by kind of evidence. EFC = equivalent full cycles.}
+\label{tab:Slifeevid}
+\footnotesize
+\begin{tabular}{L{5.6cm}L{2.8cm}L{5.6cm}}
+\toprule
+Figure & Source & Kind of evidence \\
+\midrule
+\multicolumn{3}{l}{\textit{Lead-acid}} \\
+Powder 8--12, flooded 12--18 months; up to 24 (sellers) & \cite{bdnews2026} & Press report of interviews; sellers' claims \\
+Annual replacement (Rangpur, 400 drivers and users) & \cite{pramanik2024} & Peer-reviewed survey; method of the interval not stated \\
+0.5--2 years (Delhi, 325 owner-drivers) & \cite{das2026} & Peer-reviewed survey \\
+Under one year, sometimes 4--6 months & \cite{hasan2020} & Peer-reviewed article; reported, not measured \\
+About two years, some six months & \cite{unctad2025} & Agency review \\
+8--11 months, set of Tk~72,000+ & \cite{pureearth2026} & NGO factsheet; method not stated \\
+Many drivers replace sets every 3--6 months & \cite{ila2020} & Report for UNEP; drivers' feedback, method not stated \\
+About 12 months, formerly 18 (Kathmandu) & \cite{gautam2020} & Thesis; operator reports \\
+800--1,000 cycles & \cite{dhakatribune2026b} & Press summary of a consultancy study; unattributed \\
+One set too weak to drive after 12.6~Ah at 3.5 months & This work & Single observation; rating unknown \\
+\midrule
+\multicolumn{3}{l}{\textit{LFP}} \\
+739--793 EFC to end of life (four 6~Ah cells) & \cite{bharathamani2025} & Measured; laboratory, e-rickshaw protocol \\
+2--4 years (Delhi, lithium-ion packs) & \cite{das2026} & Peer-reviewed survey \\
+No deterioration after more than two years (Kathmandu) & \cite{spotlight2019} & Press report of an NGO survey; lower bound \\
+43.5 months expected (4 LFP users) & \cite{survey2026} & Unreviewed survey of expectations \\
+3-year warranty; 3,500 cycles at 80\% DoD (51.2~V, 107~Ah, India) & \cite{utl2025} & Seller listing; claim \\
+3,000--5,500 cycles & \cite{dhakatribune2026b} & Press summary; unattributed \\
+72 months (Kathmandu) & \cite{gautam2020} & Assumption in the thesis \\
+1.8--8.9 years at this duty & This work & Simulated, scaled by measured transfer ratios \\
+Measured LFP pack life in an e-rickshaw & -- & None found \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+\section*{E14. Machine-learning check of the calendar term on independent cells}
+\addcontentsline{toc}{section}{E14. Machine-learning check of the calendar term on independent cells}
+\label{sec:Sml}
+\paragraph{Data} Three calendar-ageing sets were used: the Stanford study \cite{lam2025,stanfordk2data} (K2 Energy LFP18650E and LFP18650P cells, 80 cells with data, 24/45/60/85~$^\circ$C at 50 and 100\% SOC, C/5 discharge capacity at each check-up, up to 7.8 years; no licence is stated, so the data were analysed and not redistributed), the TUM set on which the paper's calendar term was calibrated \cite{naumann2018,tumcaldata} (17 test points) and six 228~Ah prismatic cells stored for nine 7-day periods at 25--60~$^\circ$C and 30--100\% SOC \cite{feng2026data}. In the 228~Ah set the capacity at each check-up is the largest full-discharge capacity of the characterisation file; the 0-day baseline of three cells was recorded with a different file layout, the time-metadata file named in its README is not in the archive, and only one cell was tested per condition. Losses are relative to the first check-up of each cell. Up to 25 check-ups per cell, evenly spaced in time, were kept (1955 K2 and 425 TUM points).
+
+\paragraph{Models} M0 is the paper's calendar term with its TUM parameters, unchanged. M1 refits the same physics, $Q=A\,\exp[-E_a/R\,(1/T-1/T_\mathrm{ref})]\exp(\beta\,\mathrm{SOC})\,t^z$, by least squares on the training data. M2 is a Gaussian-process regression \cite{rasmussen2006} (scikit-learn \cite{pedregosa2011}) on $\sqrt{t}$, $1000/T$ and SOC with a scaled anisotropic squared-exponential kernel plus white noise, hyperparameters by maximum marginal likelihood. M3 (hybrid) uses M1 as the mean function and a GP of the same form on its residuals, following the use of explicit mean functions for battery GPs \cite{richardson2017} and GP calendar-ageing models \cite{lucu2020}. Folds are grouped by cell, so no cell contributes to both training and test. Trained on the K2 (24--60~$^\circ$C) and TUM cells, M1 gives $E_a=31.0$~kJ~mol$^{-1}$, $\beta=0.50$ and $z=0.64$ (paper: 28.4~kJ~mol$^{-1}$, $z=0.48$).
+
+\begin{table}[!htbp]
+\centering
+\caption{Mean absolute error (bias) of the predicted capacity loss, pp, excluding the zero-time points. Negative bias: loss under-predicted. $^a$M0 is in-sample on TUM (its calibration set).}
+\label{tab:Smlfolds}
+\footnotesize
+\begin{tabular}{p{4.6cm}rcccc}
+\toprule
+Test & Points & M0 paper & M1 refit & M2 GP & M3 hybrid \\
+\midrule
+K2, leave out 24~$^\circ$C & 480 & 1.92 (-1.27) & 1.72 (-0.29) & 11.26 (+11.26) & 1.76 (-0.41) \\
+K2, leave out 45~$^\circ$C & 480 & 3.24 (-2.89) & 2.30 (-0.29) & 7.67 (+5.53) & 2.30 (-0.36) \\
+K2, leave out 60~$^\circ$C & 456 & 4.88 (-4.74) & 2.22 (+2.15) & 8.64 (-5.13) & 2.07 (+1.97) \\
+K2, leave out 85~$^\circ$C & 459 & 9.70 (-9.70) & 6.35 (-6.34) & 17.37 (-16.90) & 6.46 (-6.46) \\
+K2, leave out design E & 939 & 5.45 (-5.39) & 2.56 (-1.16) & 2.56 (-1.22) & 2.68 (-1.34) \\
+K2, leave out design P & 936 & 4.31 (-3.79) & 2.85 (+0.98) & 2.26 (+0.65) & 2.26 (+0.67) \\
+Train TUM, test K2 (24--60~$^\circ$C) & 1416 & 3.32 (-2.94) & 3.37 (-2.92) & 4.42 (-3.73) & 3.47 (-2.72) \\
+Train K2, test TUM$^a$ & 408 & 0.67 (-0.05) & 1.91 (+1.42) & 5.78 (+5.13) & 1.83 (+1.22) \\
+Train K2, test 228~Ah & 48 & 0.80 (+0.68) & 0.61 (+0.25) & 8.16 (+8.15) & 0.66 (+0.09) \\
+Train K2+TUM, test 228~Ah & 48 & 0.80 (+0.68) & 0.60 (+0.09) & 4.56 (+4.14) & 0.66 (-0.02) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Results} The GP alone (M2) interpolated well between the two K2 designs but did not extrapolate in temperature or across datasets: left without a physical mean it reverts towards the training average. With the physical mean (M3) the errors equal those of the refitted physics model (M1) within 0.6~pp, so the GP adds an uncertainty band rather than accuracy. The paper's calendar term (M0) under-predicted the K2 cells, increasingly with temperature (bias $-1.3$~pp at 24~$^\circ$C, $-4.7$~pp at 60~$^\circ$C), the opposite of the Sadil cells, which were over-predicted at 45~$^\circ$C (Section~\ref{M-sec:res_ext}); the temperature pattern of the transfer error therefore differs between cell types, and was within 0.8~pp on the 228~Ah cells. Fig.~\ref{fig:Sml}c compares the projections at 30~$^\circ$C.
+
+\begin{table}[!htbp]
+\centering
+\caption{SOC effect at rest: median capacity loss of the K2 cells stored at 50 and 100\% SOC, compared at the same storage time (each cell's loss interpolated to the last time at which all ten cells of the pair were measured), and the ratio measured and predicted by the paper's calendar term.}
+\label{tab:Ssoc}
+\footnotesize
+\begin{tabular}{lccccc}
+\toprule
+Cells, temperature & Years & Loss 50\% (\%) & Loss 100\% (\%) & Ratio meas. & Ratio model \\
+\midrule
+K2 design E 24~$^\circ$C & 7.8 & 14.8 & 18.2 & 1.23 & 1.37 \\
+K2 design E 45~$^\circ$C & 4.1 & 24.5 & 30.2 & 1.23 & 1.37 \\
+K2 design P 24~$^\circ$C & 7.7 & 8.2 & 13.9 & 1.69 & 1.37 \\
+K2 design P 45~$^\circ$C & 1.9 & 11.7 & 15.9 & 1.36 & 1.37 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{SOC effect} At 24 and 45~$^\circ$C every K2 pair aged faster at 100\% than at 50\% SOC (Table~\ref{tab:Ssoc}), by 1.23--1.69 times against the model's 1.37. At 60 and 85~$^\circ$C several cells ended early, so the common check-up falls within months and those pairs are not used. The 228~Ah cells at 45~$^\circ$C lost 1.7, 2.9, 3.6, 2.0\% at 30, 50, 80 and 100\% SOC after 63 nominal days (model 2.6, 3.1, 3.9, 4.3\%); the cell at 100\% SOC lost less than those at 50 and 80\%. With one cell per condition and losses of 2--4\% this does not separate the SOC effect from cell-to-cell variation, and it is reported as a contrary point. Kassem et al.\ \cite{kassem2012} stored 27 LiFeBatt 8~Ah LFP/graphite cells (three per condition) at 30, 45 and 60~$^\circ$C and 30, 65 and 100\% SOC for up to 8 months; no data file is published, so their reported values are compared here, not refitted. The 1C capacity loss at 100, 65 and 30\% SOC was 5.7, 4.9 and 2.1\% at 45~$^\circ$C (214--247 days) and 26.9, 23.7 and 18.1\% at 60~$^\circ$C (about 155--188 days), giving 100\%/30\% ratios of 2.7 and 1.5 against the model's 1.67; the end-of-test low-rate capacities, measured against a separate fresh cell, give 1.2--1.3. At 30~$^\circ$C the 1C capacity rose slightly (1.0--1.8\%), which the authors attribute to relaxation during storage. The conditions were not checked at equal times, so these ratios are approximate. Grolleau et al.\ \cite{grolleau2014} (a 15~Ah cell from the same programme, at least 450 days, values from the text only) report 20\% loss at 60~$^\circ$C after about 60 days at 100\% and 100 days at 30\% SOC, a time ratio of 1.7 where the model's SOC factor and time exponent give 2.9; the 30\% cells drifted to a lower SOC, so the measured ratio is if anything an upper bound. At 30~$^\circ$C all cells lost less than 10\% in 450 days; the authors' fit gives SOC little influence below 30~$^\circ$C, though their 30~$^\circ$C rates differed by SOC with large cell-to-cell spread. Neither study resolves the SOC effect near 30~$^\circ$C, the range of a Dhaka pack.
+
+\paragraph{Cell-to-cell spread} Within one K2 design and condition the five cells differed little (10th--90th percentile of loss within 2.5~pp at every condition up to 60~$^\circ$C), whereas the two designs differed strongly: at 24~$^\circ$C and 50\% SOC design E lost 14.8\% and design P 8.2\% after 7.7--7.8 years (Table~\ref{tab:Ssoc}). In the HUST set \cite{ma2022hust,hustdata}, 77 A123-type 1.1~Ah LFP cells cycled at 30~$^\circ$C with the same charge and different discharge protocols lasted 1,142--2,689 cycles (median 1,875) to the end of test at 24--28\% loss. The spread of LFP life is therefore dominated by cell design, maker and use, not by variation within a lot, which supports treating cell quality as a multiplier between designs (Section~\ref{M-sec:uq}).
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{fig_ml_calendar}
+\caption{Machine-learning check of the calendar term. (a) Predicted against measured loss on the K2 cells when each temperature is left out in turn (M1 lies under M3 and is omitted). (b) 228~Ah cells: measured loss (dots; red: cell B4 at 60~$^\circ$C, failed after 28 days), hybrid trained on K2 and TUM (solid) and the paper's calendar term (dashed). (c) Projected calendar loss at 30~$^\circ$C: hybrid with 95\% GP band and the paper's term, at 50 and 100\% SOC.}
+\label{fig:Sml}
+\end{figure}
+
+
+\bibliographystyle{elsarticle-num}
+\bibliography{refs}
+\end{document}

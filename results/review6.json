@@ -20,20 +20,20 @@
       "P_peak_W": 2030.9885457144785,
       "annual_fec": 219.6054659173314,
       "la_life_mo": 17.076923076923077,
-      "lcos_la": 61.87276057194417,
+      "lcos_la": 45.25328831476165,
       "life_nom": 11.76923076923077,
-      "lcos_nom": 31.007719513509635,
+      "lcos_nom": 29.80180992098847,
       "gain_nom": 0.14179104477611948,
-      "be_nom_mo": 70.38461538461539,
+      "be_nom_mo": 44.769230769230774,
       "life_svy": 4.1923076923076925,
-      "lcos_svy": 46.67247108557287,
+      "lcos_svy": 44.042493168318686,
       "gain_svy": 0.17204301075268824,
-      "be_svy_mo": 27.23076923076923,
+      "be_svy_mo": 18.23076923076923,
       "life_erk": 1.7692307692307692,
-      "lcos_erk": 78.26201220215182,
+      "lcos_erk": 72.7602578197541,
       "gain_erk": 0.1499999999999999,
-      "be_erk_mo": 12.23076923076923,
-      "be_ratio_L3": 1.7333333333333332
+      "be_erk_mo": 8.076923076923077,
+      "be_ratio_L3": 2.5161290322580645
     },
     {
       "scenario": "Typical (base)",
@@ -55,20 +55,20 @@
       "P_peak_W": 2575.556369214863,
       "annual_fec": 256.2063769035533,
       "la_life_mo": 14.76923076923077,
-      "lcos_la": 61.25430887303516,
+      "lcos_la": 44.805834334692854,
       "life_nom": 12.211538461538462,
-      "lcos_nom": 27.842817687916362,
+      "lcos_nom": 26.715776744399935,
       "gain_nom": 0.18249534450651783,
-      "be_nom_mo": 80.3076923076923,
+      "be_nom_mo": 51.230769230769226,
       "life_svy": 4.384615384615385,
-      "lcos_svy": 40.43539882803128,
+      "lcos_svy": 38.16357778086807,
       "gain_svy": 0.2127659574468086,
-      "be_svy_mo": 29.53846153846154,
+      "be_svy_mo": 19.615384615384613,
       "life_erk": 1.8846153846153846,
-      "lcos_erk": 65.8743406866627,
+      "lcos_erk": 61.28988856144204,
       "gain_erk": 0.19512195121951215,
-      "be_erk_mo": 13.384615384615385,
-      "be_ratio_L3": 1.6774193548387095
+      "be_erk_mo": 8.769230769230768,
+      "be_ratio_L3": 2.4375
     },
     {
       "scenario": "High demand",
@@ -90,170 +90,170 @@
       "P_peak_W": 4384.507177568757,
       "annual_fec": 256.2063769035533,
       "la_life_mo": 14.76923076923077,
-      "lcos_la": 61.254308873035114,
+      "lcos_la": 44.80583433469287,
       "life_nom": 12.557692307692308,
-      "lcos_nom": 27.5081908784139,
+      "lcos_nom": 26.335464331763788,
       "gain_nom": 0.19160583941605847,
-      "be_nom_mo": 84.46153846153845,
+      "be_nom_mo": 53.53846153846154,
       "life_svy": 4.519230769230769,
-      "lcos_svy": 39.47634679096884,
+      "lcos_svy": 37.2156060704501,
       "gain_svy": 0.21761658031088071,
-      "be_svy_mo": 31.153846153846153,
+      "be_svy_mo": 20.76923076923077,
       "life_erk": 1.9615384615384615,
-      "lcos_erk": 63.63696292840975,
+      "lcos_erk": 59.17980255903275,
       "gain_erk": 0.2142857142857142,
-      "be_erk_mo": 14.076923076923077,
-      "be_ratio_L3": 1.6595744680851063
+      "be_erk_mo": 9.230769230769232,
+      "be_ratio_L3": 2.4375
     }
   ],
   "leadacid_variants": [
     {
       "variant": "Base: throughput, k = 1, T2 = 25 K",
       "la_life_mo": 14.76923076923077,
-      "lcos_la": 61.254308873035164,
-      "be_svy_mo": 29.53846153846154,
-      "be_bath_mo": 57.69230769230769,
-      "be_erk_mo": 13.384615384615385
+      "lcos_la": 44.80583433469287,
+      "be_svy_mo": 19.615384615384613,
+      "be_bath_mo": 38.07692307692307,
+      "be_erk_mo": 8.769230769230768
     },
     {
       "variant": "DoD-weighted, k = 1.3",
       "la_life_mo": 15.923076923076923,
-      "lcos_la": 58.42411104600863,
-      "be_svy_mo": 29.53846153846154,
-      "be_bath_mo": 57.69230769230769,
-      "be_erk_mo": 13.384615384615385
+      "lcos_la": 43.19398281860353,
+      "be_svy_mo": 19.615384615384613,
+      "be_bath_mo": 38.07692307692307,
+      "be_erk_mo": 8.769230769230768
     },
     {
       "variant": "Strong heat effect, T2 = 12 K",
       "la_life_mo": 12.461538461538463,
-      "lcos_la": 68.52662326184179,
-      "be_svy_mo": 29.53846153846154,
-      "be_bath_mo": 57.46153846153846,
-      "be_erk_mo": 13.384615384615385
+      "lcos_la": 49.44723571395231,
+      "be_svy_mo": 19.615384615384613,
+      "be_bath_mo": 38.30769230769231,
+      "be_erk_mo": 8.769230769230768
     },
     {
       "variant": "PSOC / sulfation: damage x1.5 (assumed)",
       "la_life_mo": 9.692307692307693,
-      "lcos_la": 81.23288797343784,
-      "be_svy_mo": 29.53846153846154,
-      "be_bath_mo": 57.69230769230769,
-      "be_erk_mo": 13.384615384615385
+      "lcos_la": 57.13821961399483,
+      "be_svy_mo": 19.615384615384613,
+      "be_bath_mo": 38.07692307692307,
+      "be_erk_mo": 8.769230769230768
     },
     {
       "variant": "PSOC / sulfation: damage x2 (assumed)",
       "la_life_mo": 7.384615384615385,
-      "lcos_la": 101.70241083891447,
-      "be_svy_mo": 29.53846153846154,
-      "be_bath_mo": 57.69230769230769,
-      "be_erk_mo": 13.384615384615385
+      "lcos_la": 69.80617921411441,
+      "be_svy_mo": 19.615384615384613,
+      "be_bath_mo": 38.07692307692307,
+      "be_erk_mo": 8.769230769230768
     },
     {
       "variant": "Incomplete recharge: usable capacity 0.80 instead of 0.90",
       "la_life_mo": 12.923076923076923,
-      "lcos_la": 66.47934820999137,
-      "be_svy_mo": 29.53846153846154,
-      "be_bath_mo": 57.46153846153846,
-      "be_erk_mo": 13.384615384615385
+      "lcos_la": 48.04336505740677,
+      "be_svy_mo": 19.615384615384613,
+      "be_bath_mo": 38.07692307692307,
+      "be_erk_mo": 8.769230769230768
     },
     {
       "variant": "Charging losses: efficiency 0.70",
       "la_life_mo": 14.76923076923077,
-      "lcos_la": 63.103718722444995,
-      "be_svy_mo": 32.53846153846154,
-      "be_bath_mo": 73.38461538461539,
-      "be_erk_mo": 13.846153846153845
+      "lcos_la": 46.65524418410271,
+      "be_svy_mo": 21.923076923076923,
+      "be_bath_mo": 48.0,
+      "be_erk_mo": 9.230769230769232
     },
     {
       "variant": "Charging losses: efficiency 0.65",
       "la_life_mo": 14.76923076923077,
-      "lcos_la": 64.49077610950238,
-      "be_svy_mo": 35.07692307692307,
-      "be_bath_mo": 87.92307692307692,
-      "be_erk_mo": 14.307692307692307
+      "lcos_la": 48.042301571160095,
+      "be_svy_mo": 23.76923076923077,
+      "be_bath_mo": 56.769230769230774,
+      "be_erk_mo": 9.461538461538462
     }
   ],
   "economic_scenarios": {
     "rows": [
       {
         "scenario": "Base (model as in Section 3.6)",
-        "lcos_nom": 27.83801532846524,
-        "be_nom_mo": 80.53846153846155,
-        "lcos_bath": 30.43698240950835,
-        "be_bath_mo": 57.69230769230769,
-        "lcos_svy": 40.43094489307098,
-        "be_svy_mo": 29.53846153846154
+        "lcos_nom": 26.710308181074023,
+        "be_nom_mo": 51.230769230769226,
+        "lcos_bath": 29.073005527476848,
+        "be_bath_mo": 38.07692307692307,
+        "lcos_svy": 38.15842596707919,
+        "be_svy_mo": 19.615384615384613
       },
       {
         "scenario": "BMS replaced once per pack, Tk 10,590",
-        "lcos_nom": 28.52405241502272,
-        "be_nom_mo": 73.84615384615385,
-        "lcos_bath": 31.26444169036554,
-        "be_bath_mo": 53.769230769230774,
-        "lcos_svy": 42.15214370008009,
-        "be_svy_mo": 27.46153846153846
+        "lcos_nom": 27.396345267631503,
+        "be_nom_mo": 47.07692307692307,
+        "lcos_bath": 29.90046480833404,
+        "be_bath_mo": 35.30769230769231,
+        "lcos_svy": 39.8796247740883,
+        "be_svy_mo": 18.23076923076923
       },
       {
         "scenario": "Charger replaced every 3 years",
-        "lcos_nom": 29.06539248776479,
-        "be_nom_mo": 68.76923076923077,
-        "lcos_bath": 31.6643595688079,
-        "be_bath_mo": 52.153846153846146,
-        "lcos_svy": 41.65832205237053,
-        "be_svy_mo": 27.923076923076927
+        "lcos_nom": 28.18316077223348,
+        "be_nom_mo": 43.38461538461539,
+        "lcos_bath": 30.545858118636307,
+        "be_bath_mo": 33.46153846153846,
+        "lcos_svy": 39.63127855823865,
+        "be_svy_mo": 18.461538461538463
       },
       {
         "scenario": "First pack fails at month 6, no warranty",
-        "lcos_nom": 41.62668612293121,
-        "be_nom_mo": 27.923076923076927,
-        "lcos_bath": 44.22565320397432,
-        "be_bath_mo": 25.153846153846153,
-        "lcos_svy": 54.21961568753695,
-        "be_svy_mo": 17.76923076923077
+        "lcos_nom": 39.245463448770366,
+        "be_nom_mo": 18.692307692307693,
+        "lcos_bath": 41.60816079517319,
+        "be_bath_mo": 16.846153846153847,
+        "lcos_svy": 50.69358123477553,
+        "be_svy_mo": 11.769230769230768
       },
       {
         "scenario": "No residual value at year 10",
-        "lcos_nom": 28.314765763443376,
-        "be_nom_mo": 75.6923076923077,
-        "lcos_bath": 33.62652798503588,
-        "be_bath_mo": 44.769230769230774,
-        "lcos_svy": 42.6497217301367,
-        "be_svy_mo": 27.0
+        "lcos_nom": 27.143717667417782,
+        "be_nom_mo": 48.46153846153846,
+        "lcos_bath": 31.972592414320054,
+        "be_bath_mo": 29.30769230769231,
+        "lcos_svy": 40.17549581895712,
+        "be_svy_mo": 18.0
       },
       {
-        "scenario": "LFP disposal Tk 2,000 per pack; lead-acid scrap credit 25%",
-        "lcos_nom": 27.83801532846524,
-        "be_nom_mo": 73.84615384615385,
-        "lcos_bath": 30.531234841655596,
-        "be_bath_mo": 51.230769230769226,
-        "lcos_svy": 40.68449513090007,
-        "be_svy_mo": 25.384615384615387
+        "scenario": "LFP disposal Tk 2,000 per pack; lead-acid scrap at Tk 160/kg",
+        "lcos_nom": 26.710308181074023,
+        "be_nom_mo": 37.61538461538461,
+        "lcos_bath": 29.167257959624095,
+        "be_bath_mo": 28.153846153846153,
+        "lcos_svy": 38.41197620490828,
+        "be_svy_mo": 14.307692307692307
       },
       {
         "scenario": "Pack and charger on a 24-month NGO loan at 27%",
-        "lcos_nom": 30.332250959384567,
-        "be_nom_mo": 58.153846153846146,
-        "lcos_bath": 32.93121804042768,
-        "be_bath_mo": 47.07692307692307,
-        "lcos_svy": 42.925180523990306,
-        "be_svy_mo": 26.53846153846154
+        "lcos_nom": 29.014490793588852,
+        "be_nom_mo": 38.30769230769231,
+        "lcos_bath": 31.377188139991677,
+        "be_bath_mo": 31.615384615384613,
+        "lcos_svy": 40.46260857959402,
+        "be_svy_mo": 18.0
       },
       {
         "scenario": "Pack and charger on a 24-month moneylender loan at 55%",
-        "lcos_nom": 35.31949439855151,
-        "be_nom_mo": 39.46153846153846,
-        "lcos_bath": 37.918461479594626,
-        "be_bath_mo": 33.46153846153846,
-        "lcos_svy": 47.91242396315725,
-        "be_svy_mo": 21.461538461538463
+        "lcos_nom": 33.621721752225874,
+        "be_nom_mo": 26.53846153846154,
+        "lcos_bath": 35.9844190986287,
+        "be_bath_mo": 22.153846153846153,
+        "lcos_svy": 45.069839538231044,
+        "be_svy_mo": 14.76923076923077
       },
       {
         "scenario": "All of the above",
-        "lcos_nom": 46.51108643468571,
-        "be_nom_mo": 19.384615384615387,
-        "lcos_bath": 52.05852328272516,
-        "be_bath_mo": 16.153846153846153,
-        "lcos_svy": 62.13475435965974,
-        "be_svy_mo": 12.23076923076923
+        "lcos_nom": 44.14194522534589,
+        "be_nom_mo": 10.384615384615385,
+        "lcos_bath": 49.20649459869512,
+        "be_bath_mo": 8.769230769230768,
+        "lcos_svy": 58.462435335165935,
+        "be_svy_mo": 6.6923076923076925
       }
     ],
     "assumptions": {
@@ -276,7 +276,7 @@
       "gain_S_vs_U": 0.1843575418994412,
       "gain_S_vs_U01": 0.15636363636363626,
       "gain_S20_vs_U": 0.16945996275605224,
-      "lcos_gain_S_vs_U": 0.014453339551735445
+      "lcos_gain_S_vs_U": 0.013704548459793076
     },
     {
       "condition": "Base (Dhaka normals, 3.54 kWh/day, 7 d/week)",
@@ -287,7 +287,7 @@
       "gain_S_vs_U": 0.2127659574468086,
       "gain_S_vs_U01": 0.18134715025906734,
       "gain_S20_vs_U": 0.20212765957446788,
-      "lcos_gain_S_vs_U": 0.0762669257932238
+      "lcos_gain_S_vs_U": 0.07366930245473158
     },
     {
       "condition": "Ambient -2 K",
@@ -298,7 +298,7 @@
       "gain_S_vs_U": 0.17537942664418216,
       "gain_S_vs_U01": 0.1482701812191103,
       "gain_S20_vs_U": 0.16526138279932545,
-      "lcos_gain_S_vs_U": 0.013392068582234296
+      "lcos_gain_S_vs_U": 0.012692345700832663
     },
     {
       "condition": "Ambient -2 K",
@@ -309,7 +309,7 @@
       "gain_S_vs_U": 0.18483412322274884,
       "gain_S_vs_U01": 0.14155251141552494,
       "gain_S20_vs_U": 0.17061611374407581,
-      "lcos_gain_S_vs_U": 0.08826363039996687
+      "lcos_gain_S_vs_U": 0.08512236549114427
     },
     {
       "condition": "Ambient +2 K",
@@ -320,7 +320,7 @@
       "gain_S_vs_U": 0.18762886597938144,
       "gain_S_vs_U01": 0.15895372233400384,
       "gain_S20_vs_U": 0.17113402061855676,
-      "lcos_gain_S_vs_U": 0.061663835204623374
+      "lcos_gain_S_vs_U": 0.05863842053198376
     },
     {
       "condition": "Ambient +2 K",
@@ -331,7 +331,7 @@
       "gain_S_vs_U": 0.1871345029239766,
       "gain_S_vs_U01": 0.15340909090909083,
       "gain_S20_vs_U": 0.16959064327485396,
-      "lcos_gain_S_vs_U": 0.09347732944807052
+      "lcos_gain_S_vs_U": 0.09049371623104763
     },
     {
       "condition": "Ambient +4 K",
@@ -342,7 +342,7 @@
       "gain_S_vs_U": 0.19724770642201817,
       "gain_S_vs_U01": 0.1651785714285714,
       "gain_S20_vs_U": 0.18119266055045857,
-      "lcos_gain_S_vs_U": 0.09447242771834385
+      "lcos_gain_S_vs_U": 0.09002820159237546
     },
     {
       "condition": "Ambient +4 K",
@@ -353,7 +353,7 @@
       "gain_S_vs_U": 0.22666666666666657,
       "gain_S_vs_U01": 0.17948717948717952,
       "gain_S20_vs_U": 0.21333333333333337,
-      "lcos_gain_S_vs_U": 0.11988625301828648
+      "lcos_gain_S_vs_U": 0.1163117476229727
     },
     {
       "condition": "Daytime solar heating, 10 K peak",
@@ -364,7 +364,7 @@
       "gain_S_vs_U": 0.17660044150110377,
       "gain_S_vs_U01": 0.1487068965517242,
       "gain_S20_vs_U": 0.16556291390728473,
-      "lcos_gain_S_vs_U": 0.08102333797812389
+      "lcos_gain_S_vs_U": 0.07715221954731244
     },
     {
       "condition": "Daytime solar heating, 10 K peak",
@@ -375,7 +375,7 @@
       "gain_S_vs_U": 0.1761006289308178,
       "gain_S_vs_U01": 0.13333333333333353,
       "gain_S20_vs_U": 0.16981132075471717,
-      "lcos_gain_S_vs_U": 0.10296234653418412
+      "lcos_gain_S_vs_U": 0.0998128226633821
     },
     {
       "condition": "Daily demand 2.0 kWh (rest SOC 0.61)",
@@ -386,7 +386,7 @@
       "gain_S_vs_U": 0.07815275310834813,
       "gain_S_vs_U01": 0.08199643493761144,
       "gain_S20_vs_U": 0.07815275310834813,
-      "lcos_gain_S_vs_U": 0.00766610697195147
+      "lcos_gain_S_vs_U": 0.00734590492894871
     },
     {
       "condition": "Daily demand 2.0 kWh (rest SOC 0.61)",
@@ -397,7 +397,7 @@
       "gain_S_vs_U": 0.08376963350785349,
       "gain_S_vs_U01": 0.08376963350785349,
       "gain_S20_vs_U": 0.08376963350785349,
-      "lcos_gain_S_vs_U": 0.03479839068724133
+      "lcos_gain_S_vs_U": 0.033919700113275164
     },
     {
       "condition": "Daily demand 2.65 kWh (rest SOC 0.47)",
@@ -408,7 +408,7 @@
       "gain_S_vs_U": 0.11904761904761907,
       "gain_S_vs_U01": 0.11090909090909085,
       "gain_S20_vs_U": 0.11904761904761907,
-      "lcos_gain_S_vs_U": 0.011098974861096345
+      "lcos_gain_S_vs_U": 0.010582328072905933
     },
     {
       "condition": "Daily demand 2.65 kWh (rest SOC 0.47)",
@@ -419,7 +419,7 @@
       "gain_S_vs_U": 0.14893617021276606,
       "gain_S_vs_U01": 0.1368421052631581,
       "gain_S20_vs_U": 0.14893617021276606,
-      "lcos_gain_S_vs_U": 0.056196080114520264
+      "lcos_gain_S_vs_U": 0.054556500878268244
     },
     {
       "condition": "Daily demand 4.04 kWh (rest SOC 0.20)",
@@ -430,7 +430,7 @@
       "gain_S_vs_U": 0.2222222222222221,
       "gain_S_vs_U01": 0.18918918918918926,
       "gain_S20_vs_U": 0.18333333333333313,
-      "lcos_gain_S_vs_U": 0.06308176544298139
+      "lcos_gain_S_vs_U": 0.06072516178380982
     },
     {
       "condition": "Daily demand 4.04 kWh (rest SOC 0.20)",
@@ -441,7 +441,7 @@
       "gain_S_vs_U": 0.19999999999999996,
       "gain_S_vs_U01": 0.16417910447761197,
       "gain_S20_vs_U": 0.16923076923076907,
-      "lcos_gain_S_vs_U": 0.16070789573502953
+      "lcos_gain_S_vs_U": 0.15778977281248607
     },
     {
       "condition": "6 operating days per week",
@@ -452,7 +452,7 @@
       "gain_S_vs_U": 0.16455696202531644,
       "gain_S_vs_U01": 0.13780918727915203,
       "gain_S20_vs_U": 0.15551537070524413,
-      "lcos_gain_S_vs_U": 0.0133110178088518
+      "lcos_gain_S_vs_U": 0.01265752720848523
     },
     {
       "condition": "6 operating days per week",
@@ -463,7 +463,7 @@
       "gain_S_vs_U": 0.18652849740932642,
       "gain_S_vs_U01": 0.1624365482233503,
       "gain_S20_vs_U": 0.17616580310880803,
-      "lcos_gain_S_vs_U": 0.07124805676039758
+      "lcos_gain_S_vs_U": 0.06898754354082526
     },
     {
       "condition": "Charger efficiency 0.85",
@@ -474,7 +474,7 @@
       "gain_S_vs_U": 0.1843575418994412,
       "gain_S_vs_U01": 0.15636363636363626,
       "gain_S20_vs_U": 0.16945996275605224,
-      "lcos_gain_S_vs_U": 0.014073905897223793
+      "lcos_gain_S_vs_U": 0.013329720936213207
     },
     {
       "condition": "Charger efficiency 0.85",
@@ -485,7 +485,7 @@
       "gain_S_vs_U": 0.2127659574468086,
       "gain_S_vs_U01": 0.18134715025906734,
       "gain_S20_vs_U": 0.20212765957446788,
-      "lcos_gain_S_vs_U": 0.07496267838369697
+      "lcos_gain_S_vs_U": 0.07233212479468709
     },
     {
       "condition": "Charger efficiency 0.95",
@@ -496,7 +496,7 @@
       "gain_S_vs_U": 0.1843575418994412,
       "gain_S_vs_U01": 0.15636363636363626,
       "gain_S20_vs_U": 0.16945996275605224,
-      "lcos_gain_S_vs_U": 0.014810603574409331
+      "lcos_gain_S_vs_U": 0.014058250040015374
     },
     {
       "condition": "Charger efficiency 0.95",
@@ -507,7 +507,7 @@
       "gain_S_vs_U": 0.2127659574468086,
       "gain_S_vs_U01": 0.18134715025906734,
       "gain_S20_vs_U": 0.20212765957446788,
-      "lcos_gain_S_vs_U": 0.07747296206310406
+      "lcos_gain_S_vs_U": 0.07490833685622145
     }
   ],
   "probability_observed_transfer": {
@@ -518,7 +518,7 @@
           18
         ],
         "lfp_multiplier": "pooled",
-        "p_lfp_cheaper": 0.7705,
+        "p_lfp_cheaper": 0.6915,
         "lfp_life_y": {
           "median": 4.89423076923077,
           "lo95": 1.5769230769230769,
@@ -536,7 +536,7 @@
           18
         ],
         "lfp_multiplier": "Sadil cells",
-        "p_lfp_cheaper": 0.9805,
+        "p_lfp_cheaper": 0.961,
         "lfp_life_y": {
           "median": 5.0,
           "lo95": 4.019230769230769,
@@ -554,7 +554,7 @@
           18
         ],
         "lfp_multiplier": "280 Ah cell",
-        "p_lfp_cheaper": 0.99975,
+        "p_lfp_cheaper": 0.99925,
         "lfp_life_y": {
           "median": 8.5,
           "lo95": 6.711538461538462,
@@ -572,7 +572,7 @@
           18
         ],
         "lfp_multiplier": "e-rickshaw cells",
-        "p_lfp_cheaper": 0.34625,
+        "p_lfp_cheaper": 0.1485,
         "lfp_life_y": {
           "median": 1.8269230769230769,
           "lo95": 1.5,
@@ -590,7 +590,7 @@
           24
         ],
         "lfp_multiplier": "pooled",
-        "p_lfp_cheaper": 0.70075,
+        "p_lfp_cheaper": 0.63325,
         "lfp_life_y": {
           "median": 4.89423076923077,
           "lo95": 1.5769230769230769,
@@ -608,7 +608,7 @@
           24
         ],
         "lfp_multiplier": "Sadil cells",
-        "p_lfp_cheaper": 0.90875,
+        "p_lfp_cheaper": 0.85775,
         "lfp_life_y": {
           "median": 5.0,
           "lo95": 4.019230769230769,
@@ -626,7 +626,7 @@
           24
         ],
         "lfp_multiplier": "280 Ah cell",
-        "p_lfp_cheaper": 0.98925,
+        "p_lfp_cheaper": 0.98425,
         "lfp_life_y": {
           "median": 8.5,
           "lo95": 6.711538461538462,
@@ -644,7 +644,7 @@
           24
         ],
         "lfp_multiplier": "e-rickshaw cells",
-        "p_lfp_cheaper": 0.22225,
+        "p_lfp_cheaper": 0.0925,
         "lfp_life_y": {
           "median": 1.8269230769230769,
           "lo95": 1.5,

@@ -175,10 +175,10 @@ ECON = [
     ("Charger replaced every 3 years", ["charger"], {}),
     ("First pack fails at month 6, no warranty", ["infant"], {}),
     ("No residual value at year 10", ["no_residual"], {}),
-    ("LFP disposal Tk 2,000 per pack; lead-acid scrap credit 25%", ["disposal"], dict(scrap_la=0.25)),
+    ("LFP disposal Tk 2,000 per pack; lead-acid scrap at Tk 160/kg", ["disposal"], dict(scrap_la=4160.0)),
     ("Pack and charger on a 24-month NGO loan at 27%", ["loan"], {}),
     ("Pack and charger on a 24-month moneylender loan at 55%", ["loan_hi"], {}),
-    ("All of the above", ["bms", "charger", "infant", "no_residual", "disposal", "loan"], dict(scrap_la=0.25)),
+    ("All of the above", ["bms", "charger", "infant", "no_residual", "disposal", "loan"], dict(scrap_la=4160.0)),
 ]
 econ = []
 for lab, items, la_kw in ECON:

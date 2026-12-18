@@ -32,10 +32,11 @@ This repository contains the complete analysis pipeline behind a study of whethe
 
 ## Main findings
 
-- **Break-even.** An LFP pack has the lower 10-year LCOS if it lasts about twice as long as the five-battery lead-acid set it replaces (Monte Carlo median; 95% range about 0.9-3.7 times). For the 8-18 months reported for lead-acid sets, LFP packs must last about 1.3-3 years. The LFP life estimates disagree. The survey anchor (4.4 years) and two tested cell types (about 5 and 8.5 years) meet this condition. Cells that age like those of a published e-rickshaw cycling test (end of life after about 780 equivalent full cycles at 25 degC) last only about 1.8 years in the Dhaka field model and beat only lead-acid sets that last less than about 11 months (95% range 6-21). The conclusion is therefore conditional on field LFP life.
-- **The fade model failed its absolute external tests.** It under-predicted fade on three other cell types (x1.2, x1.5-1.7 and, under the e-rickshaw protocol of Bharathamani et al. 2025, x2.7-2.8); on the first two a throughput power law was at least as accurate. Absolute LFP life is therefore treated as uncertain.
+- **Break-even, by set type.** Price and life are linked across the lead-acid sets sold, so the break-even is computed for each set type at its own price. An LFP pack has the lower 10-year LCOS if it lasts about 2.3 times as long as a five-battery flooded set (Monte Carlo median; 95% range about 1.4-4.2 times), i.e. 2.3-3.5 years for the reported 12-18-month sets; against cheap powder sets (8-12 months) it must last 5.2-7.8 years, and against branded batteries, if they last the 18-24 months sellers claim, 2.0-2.6 years. To first order the ratio follows from each set's price net of scrap and needs no fade model; within its listed range the LFP price matters less than lead-acid life, LFP cell quality and scrap value.
+- **LFP life estimates disagree.** The survey anchor (4.4 years) and two tested cell types (about 5 and 8.5 years) meet the condition for flooded sets. Cells that age like those of a published e-rickshaw cycling test (end of life after about 780 equivalent full cycles at 25 degC) last only about 1.8 years in the Dhaka field model and beat only flooded sets that last less than about 9 months (95% range 5-15). The conclusion is therefore conditional on field LFP life.
+- **The fade model did not transfer without refitting.** At 25-40 degC it under-predicted fade on three other cell types (x1.2, x1.5-1.7 and, under the e-rickshaw protocol of Bharathamani et al. 2025, x2.7-2.8), but over-predicted it at 45 degC; on the two datasets with full fade curves a throughput power law and the same form with fixed square-root exponents were more accurate. Absolute LFP life is therefore treated as uncertain.
 - **Scheduled charging:**
-  - extends modelled LFP life by a median 23% (11-45%) and lowers LCOS by 10% (3-21%), or 1.5% for nominal cells in the optimised design; against a slower 0.1C on-arrival charger the gains are 18% and 8%;
+  - extends modelled LFP life by a median 23% (11-45%) and lowers LCOS by 9% (3-20%), or 1.4% for nominal cells in the optimised design; against a slower 0.1C on-arrival charger the gains are 18% and 8%;
   - a 20% rest-SOC floor keeps almost all of the gain and protects aged packs from over-discharge;
   - the life gain falls to 12-14% with an SEI-only SOC dependence, and to zero if packs are retired for reasons other than fade;
   - it lowers a 50-vehicle station's peak from 57 to 25 kW. This is a load-shifting effect that does not depend on battery ageing.
@@ -101,12 +102,20 @@ The robustness step (`s10_robustness.py`) is the slowest, at about 10-15 minutes
 | `s06_uncertainty.py` | Monte Carlo and Sobol analysis |
 | `s06b_correlation.py` | Monte Carlo with correlated inputs (Gaussian copula) |
 | `s05c_leadacid_mit.py` | Lead-acid model compared with MIT sealed lead-acid cycling data |
-| `s06c_leadacid_evidence.py` | Field-anchored lead-acid scenarios and break-even lead-acid life |
+| `s06c_leadacid_evidence.py` | Lead-acid scenarios anchored to reported lives and break-even lead-acid life |
 | `s10_robustness.py` | Discount rate, hot packs, cycle-ageing activation energy, DoD optimum per bootstrap set, per-sample re-optimisation, lead-acid derating |
 | `s11_breakeven_life_sobol.py` | Break-even lead-acid set life under uncertainty, Sobol with set-life input, DoD-coefficient threshold, operating days |
 | `s12_review5.py` | Break-even map, e-rickshaw cycling-study reading, charging baselines and rest floor, solar heating, C-rate extrapolation, sizing regret, operating intensity, LFP price, relabelled cells, LFP-only costs, driver cash flow |
 | `s13_model_comparison.py` | Calibration error, external error and complexity of the linear, power-law, square-root and proposed fade models on all external datasets |
 | `s14_review6.py` | Low/typical/high operating scenarios, alternative lead-acid ageing rules, ownership-cost scenarios, charging under other conditions, probability under the observed transfer errors, separated uncertainty sources, cell-to-cell variation, resistance growth |
+| `s15_review7.py` | Break-even by lead-acid set type (powder, flooded, branded) at each type's own price, voltage-matched pairs and voltage invariance of the circuit model, current log read at 60 V, temperature-aware fade multiplier, square-root form in the cost model, cost horizon and residual value |
+| `s16_field_reports.py` | Published field reports used as external checks: Kathmandu price ratio and reported lead-acid lives (Gautam 2020), Pure Earth set |
+| `s17_review8.py` | Measured against synthetic power distributions, spread of daily energy, pack-level resistance bounds, circuit-model errors |
+| `s18_duty_scenarios.py` | Measured against synthetic current comparison figure; optimistic, central and conservative decision scenarios |
+| `s19_ml_calendar.py` | Independent calendar test on the Stanford K2 and 228 Ah cells: refitted calendar term, Gaussian-process regression, SOC effect at a common storage time |
+| `s20_quality_hust_socband.py` | HUST high-rate cycle test, data-based cell-quality distribution and its sensitivity to the cell groups admitted, SOC-penalty band from the K2 cells, service-life cases |
+| `s21_duty_ml.py` | Data-driven check of the duty cycle on the measured current log: K-means current regimes, Markov and semi-Markov regime models, generated profiles, statistical comparison with the log and the synthetic cycle, propagation to LFP life, LCOS and break-even (generated profiles are resamplings, not measurements) |
+| `s22_domain_contour.py` | Calibration domain against the rickshaw duty, conservative extrapolation beyond the longest tests, break-even contour of required LFP life against LFP price and lead-acid set life |
 | `s08_breakeven_charging.py` | Break-even LFP price and life, tariff effect, charging feasibility |
 | `s09_literature.py` | Literature database and comparison tables |
 | `check_mc_corner.py` | Characterises the samples in which LFP is more expensive |
@@ -115,9 +124,10 @@ The robustness step (`s10_robustness.py`) is the slowest, at about 10-15 minutes
 
 ## Limitations
 
-- The fade model is calibrated on one 3 Ah cylindrical LFP cell. On every other cell tested it under-predicted fade (by factors of 1.2-1.7), so absolute LFP lives are treated as uncertain.
+- The fade model is calibrated on one 3 Ah cylindrical LFP cell. Without refitting it under-predicted fade on three other cell types under cycling (by factors of 1.2-2.8), over-predicted it at 45 C and over-predicted the cycle life of fast-charged cells, so absolute LFP lives are treated as uncertain.
+- Modelled lives beyond 2.4 years extrapolate the longest calibration tests in time; a linear continuation beyond them shortens nominal lives by about a quarter (s22).
 - The lead-acid cycle life is not fitted to e-rickshaw batteries. The laboratory data available (10 Ah standby batteries) cannot test it.
-- The duty cycle is synthetic. It was checked against a single 72-minute current log.
+- The duty cycle is synthetic. It was checked against a single 72-minute current log from one vehicle, and profiles resampled from that log (s21) test only the current pattern, not speed, distance, load, temperature or a full day's energy.
 - Battery temperature is modelled from monthly climate normals; solar loading is covered only by assumed offsets and a daytime profile.
 - The rickshaw duty lies partly outside the calibration domain (mean rate about 0.09C), and the model has no knee, plating or resistance growth.
 - The field evidence on both chemistries (a driver survey and a press report) is grey literature; this is why the primary result is a break-even rather than a verdict.

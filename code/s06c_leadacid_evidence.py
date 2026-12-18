@@ -77,6 +77,20 @@ for mult, tl, extra in lfp_cases:
             be.append(dict(mult=mult, lfp_case=tl, strategy=sl, lfp_life_y=float(f["first_life"][0]), lcos_lfp=tgt, E_la=E,
                            la_case=lab, N100_be=float(Nf[i]), life_be_mo=float(12 * o["first_life"][i])))
 be = pd.DataFrame(be); print(be.round(2).to_string(index=False))
+# the same deterministic break-even at the high discount rates of informal credit (nominal and survey-anchored cells)
+be_r = []
+for rr in (0.25, 0.40):
+    curves_r = {(E, lab): sim_la(np.full(Nf.size, E), N100=Nf, r=rr, **kw)
+                for E in (E_LA_STD, E_LA_OPT) for lab, kw in (("eta 0.78 (base)", {}), ("eta 0.876 (MIT)", dict(eta_la=ETA_MIT)))}
+    for mult, tl in ((1.0, "nominal"), (1.76, "field-anchored")):
+        for s, sl in ((0, "uncontrolled"), (1, "scheduled")):
+            f = sim_lfp(E_LFP_STD, 0.9, s, f_cal=mult, f_cyc=mult, r=rr)
+            tgt = float(f["lcos"][0])
+            for (E, lab), o in curves_r.items():
+                i = int(np.argmax(o["lcos"] <= tgt))
+                be_r.append(dict(r=rr, mult=mult, lfp_case=tl, strategy=sl, lfp_life_y=float(f["first_life"][0]), lcos_lfp=tgt, E_la=E,
+                                 la_case=lab, life_be_mo=float(12 * o["first_life"][i]) if (o["lcos"] <= tgt).any() else float("nan")))
+be_r = pd.DataFrame(be_r); print(be_r.round(2).to_string(index=False))
 
 # ---------------------------------------------------------------- Monte Carlo cases
 boot = np.load(os.path.join(RES, "fade_bootstrap.npy"))
@@ -142,6 +156,6 @@ anchor_err = dict(max_abs_err_months_18=float(12 * np.max(np.abs(run(dict(N100=n
 print(anchor_err)
 
 save_json(dict(implied_N100=implied.to_dict("records"), deterministic=det.to_dict("records"), monte_carlo=mc.to_dict("records"),
-               breakeven_life=be.to_dict("records"), reported_life_months=[8, 24], T2_MIT=mit["T2_implied_median"],
+               breakeven_life=be.to_dict("records"), breakeven_life_r=be_r.to_dict("records"), reported_life_months=[8, 24], T2_MIT=mit["T2_implied_median"],
                T2_range=mit["T2_implied_range"], E_la_std=E_LA_STD, E_la_opt=E_LA_OPT, anchor=anchor_err, N=N),
           "leadacid_evidence.json")

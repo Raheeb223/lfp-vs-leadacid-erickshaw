@@ -70,7 +70,7 @@ with open(os.path.join(ROOT, "paper", "supp_corr.tex"), "w", encoding="utf-8") a
             "packs may contain worse cells (negative rank correlation between LFP price and fade multiplier), and longer-lived lead-acid "
             "batteries may cost more (positive correlation between lead-acid price and $N_{100}$). They were imposed as bracketing "
             "scenarios with a Gaussian copula, keeping the same marginal distributions and the model-only lead-acid inputs "
-            f"(Table~\\ref{{tab:Scorr}}). With N~=~{N} the standard error of a share near 0.6 is about 0.008.\n\n")
+            f"(Table~\\ref{{tab:Scorr}}). With N~=~{N} the standard error of a share near 0.5 is about 0.008.\n\n")
     f.write("\\begin{table}[!htbp]\n\\centering\n\\caption{Effect of assumed input correlations (Gaussian copula, same marginals, "
             f"N~=~{N}, model-only case). $P$ = share of samples in which LFP (scheduled charging) has the lower LCOS; LCOS in Tk~kWh$^{{-1}}$.}}"
             "\\label{tab:Scorr}\n\\small\n\\begin{tabular}{p{4.4cm}cccc}\n\\toprule\n"

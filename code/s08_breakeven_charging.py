@@ -41,12 +41,12 @@ for lab, m in mults.items():
     A = lfp_lcos(0.0, m)[0]; B = (lfp_lcos(10000.0, m)[0] - A) / 10000.0
     pstar[lab] = dict(A=A, B=B, p_star=(L_la - A) / B, p_star_vs_S1=(L_la_S1 - A) / B)
     # linearity check against a direct evaluation at the base price
-    assert abs(lfp_lcos(22000.0, m)[0] - (A + B * 22000)) < 1e-6 * (A + B * 22000)
+    assert abs(lfp_lcos(BASE["price_lfp"], m)[0] - (A + B * BASE["price_lfp"])) < 1e-6 * (A + B * BASE["price_lfp"])
 base_i = np.argmin(abs(N100 - 400))
 
-# N100 at which LFP (base price 22,000) and lead-acid break even, per multiplier
+# N100 at which LFP (base price) and lead-acid break even, per multiplier
 def n100_breakeven(m):
-    Lf = lfp_lcos(22000.0, m)[0]
+    Lf = lfp_lcos(BASE["price_lfp"], m)[0]
     f = lambda n: la_lcos(N100=n)[0] - Lf
     return brentq(f, 100, 20000) if f(100) * f(20000) < 0 else np.nan
 n_be = {lab: n100_breakeven(m) for lab, m in mults.items()}
@@ -71,7 +71,7 @@ gap = {}
 for lab, m in (("nominal", 1.0), ("field", m_field)):
     gap[lab] = la_lcos(tariff=tar) - sim_lfp(E_LFP, DOD, STRAT, tariff=tar, f_cal=m, f_cyc=m)["lcos"]
 dLdt_la = (la_lcos(tariff=12.0)[0] - la_lcos(tariff=11.0)[0])
-dLdt_lfp = (lfp_lcos(22000, tariff=12.0)[0] - lfp_lcos(22000, tariff=11.0)[0])
+dLdt_lfp = (lfp_lcos(BASE["price_lfp"], tariff=12.0)[0] - lfp_lcos(BASE["price_lfp"], tariff=11.0)[0])
 
 # ------------------------------------------------------------- deterministic external-multiplier case (sensitivity, not validation)
 ext_case = {}
@@ -108,7 +108,7 @@ from lifesim import DIURNAL_AMP
 T_night_min = float(DHAKA_T_MONTHLY.min() - DIURNAL_AMP)   # coldest hour of the coldest month in the ageing loop
 
 out = dict(
-    base=dict(E_lfp=E_LFP, dod=DOD, E_la_opt=E_LA_OPT, lcos_la_opt=float(la_lcos()[0]), lcos_lfp=float(lfp_lcos(22000.0)[0])),
+    base=dict(E_lfp=E_LFP, dod=DOD, E_la_opt=E_LA_OPT, lcos_la_opt=float(la_lcos()[0]), lcos_lfp=float(lfp_lcos(BASE["price_lfp"])[0])),
     breakeven_price={k: dict(A=v["A"], B=v["B"], p_star_at_N100_400=float(v["p_star"][base_i]),
                              p_star_range=[float(v["p_star"].min()), float(v["p_star"].max())],
                              p_star_vs_S1_at_N100_400=float(v["p_star_vs_S1"][base_i])) for k, v in pstar.items()},
@@ -124,12 +124,13 @@ for k, v in out.items():
 fig, ax = plt.subplots(1, 3, figsize=(7.4, 2.9))
 cols = [C["blue"], C["green"], C["orange"], C["red"]]
 for (lab, v), c, ls in zip(pstar.items(), cols, LS):
-    ax[0].plot(N100, v["p_star"] / 1000, color=c, ls=ls, label=lab)
-ax[0].axhspan(16, 32, color=C["grey"], alpha=0.15, lw=0)
-pass  # grey band (16-32 kTk/kWh): LFP price range sampled in the Monte Carlo; explained in the caption
-ax[0].axhline(22, color=C["grey"], lw=0.6, ls=":"); ax[0].axvline(400, color=C["grey"], lw=0.6, ls=":")
+    ax[0].plot(N100, v["p_star"] / 1000, color=c, ls=ls, label=lab.replace("field-anchored", "survey-anchored").replace("external test", "Sadil cells"))
+_pr = load_json("uncertainty.json")["ranges"]["price_lfp"]
+ax[0].axhspan(_pr[0] / 1000, _pr[1] / 1000, color=C["grey"], alpha=0.15, lw=0)
+pass  # grey band: LFP price range sampled in the Monte Carlo; explained in the caption
+ax[0].axhline(BASE["price_lfp"] / 1000, color=C["grey"], lw=0.6, ls=":"); ax[0].axvline(400, color=C["grey"], lw=0.6, ls=":")
 ax[0].set_xlabel("Lead-acid cycle life $N_{100}$ (cycles)"); ax[0].set_ylabel("Break-even LFP price (kTk kWh$^{-1}$)")
-ax[0].set_title("(a) Maximum affordable LFP price"); ax[0].set_ylim(0, 120)
+ax[0].set_title("(a) Maximum affordable LFP price"); ax[0].set_ylim(0, 100)
 ax[0].legend(frameon=False, fontsize=5.4, loc="upper right")
 lc = life_curve[np.isfinite(life_curve.lcos)]
 ax[1].plot(lc.life, lc.lcos, color=C["blue"], marker="o", ms=2)
@@ -140,8 +141,8 @@ for (n, v), ls in zip(min_life.items(), (":", "--", "-.")):
 ax[1].set_xlabel("LFP first-pack life (years)"); ax[1].set_ylabel("LCOS (Tk kWh$^{-1}$)")
 ax[1].set_title("(b) Minimum LFP life"); ax[1].legend(frameon=False, fontsize=5.6, loc="upper right"); ax[1].set_ylim(0, 160)
 for (lab, g), c, ls in zip(gap.items(), (C["blue"], C["orange"]), ("-", "--")):
-    ax[2].plot(tar, g, color=c, ls=ls, label=f"LFP {lab} cells")
+    ax[2].plot(tar, g, color=c, ls=ls, label=f"LFP {lab.replace('field', 'survey-anchored')} cells")
 ax[2].axvspan(9.6, 14.0, color=C["grey"], alpha=0.15, lw=0); ax[2].axhline(0, color="k", lw=0.6)
 ax[2].set_xlabel("Electricity tariff (Tk kWh$^{-1}$)"); ax[2].set_ylabel("LCOS lead-acid − LFP (Tk kWh$^{-1}$)")
-ax[2].set_title("(c) Effect of tariff"); ax[2].legend(frameon=False, fontsize=6); ax[2].set_ylim(0, 60)
+ax[2].set_title("(c) Effect of tariff"); ax[2].legend(frameon=False, fontsize=6); ax[2].set_ylim(0, 25)
 fig.tight_layout(); savefig(fig, "fig11_breakeven")

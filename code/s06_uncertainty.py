@@ -1,4 +1,4 @@
-﻿"""Step 6: Monte Carlo uncertainty propagation and Sobol global sensitivity analysis."""
+"""Step 6: Monte Carlo uncertainty propagation and Sobol global sensitivity analysis."""
 import os
 import numpy as np, pandas as pd
 from SALib.sample import sobol as sobol_sample
@@ -14,9 +14,9 @@ _mit = load_json("mit_sla_validation.json")
 T2_RANGE = (round(_mit["T2_implied_range"][0]), round(_mit["T2_implied_range"][1]))   # 12-34 K measured (MIT)
 
 RANGES = dict(  # name: (low, high)  -- uniform unless noted
-    price_lfp=(16000, 32000), price_la=(8000, 15000), tariff=(9.6, 14.0), r=(0.06, 0.18),
+    price_lfp=(16000, 23000), price_la=(7500, 10000), tariff=(9.6, 14.0), r=(0.06, 0.18),
     wh_km=(30, 50), km_day=(80, 130), dT_amb=(-1.0, 2.0), cell_mult=(1.0, 2.5),
-    N100=(210, 1020), k_la=(0.8, 1.3), T2_la=T2_RANGE, eta_la=(0.70, 0.85), scrap_la=(0.0, 0.25), charger_lfp=(0, 12000),
+    N100=(210, 1020), k_la=(0.8, 1.3), T2_la=T2_RANGE, eta_la=(0.70, 0.85), scrap_la=(0.0, 4160.0), charger_lfp=(5000, 10000),
 )
 LABELS = dict(price_lfp="LFP price", price_la="Lead-acid price", tariff="Electricity tariff", r="Discount rate",
               wh_km="Specific energy (Wh/km)", km_day="Daily distance", dT_amb="Ambient temperature offset",
@@ -105,10 +105,10 @@ ax[0].hist(lfp_u["first_life"], bins=bins, color=C["blue"], alpha=0.55, label="L
 ax[0].hist(lfp_s["first_life"], bins=bins, histtype="step", color=C["black"], lw=1.1, label="LFP, scheduled")
 ax[0].set_xlabel("First-pack life (years)"); ax[0].set_ylabel("Monte Carlo samples"); ax[0].set_title("(a) Battery life, N = 4000")
 ax[0].legend(frameon=False, fontsize=6.5, loc="upper right"); ax[0].text(14.9, ax[0].get_ylim()[1] * 0.3, "life capped\nat 15 y", ha="right", fontsize=6)
-b2 = np.linspace(10, 200, 77)
-ax[1].hist(np.clip(la["lcos"], 0, 199), bins=b2, color=C["red"], alpha=0.75, label="Lead-acid (S1)")
-ax[1].hist(np.clip(lfp_s["lcos"], 0, 199), bins=b2, color=C["blue"], alpha=0.6, label="LFP, scheduled")
-ax[1].set_xlabel("LCOS (Tk/kWh delivered)"); ax[1].set_title(f"(b) Cost; P(LFP cheaper) = {mc['p_lfp_cheaper']:.3f}")
+b2 = np.linspace(10, 120, 56)          # samples above 120 Tk/kWh are put in the last bin
+ax[1].hist(np.clip(la["lcos"], 0, 119.9), bins=b2, color=C["red"], alpha=0.75, label="Lead-acid (S1)")
+ax[1].hist(np.clip(lfp_s["lcos"], 0, 119.9), bins=b2, color=C["blue"], alpha=0.6, label="LFP, scheduled")
+ax[1].set_xlabel("LCOS (Tk/kWh delivered)"); ax[1].set_title(f"(b) Cost; LFP cheaper in {100 * mc['p_lfp_cheaper']:.0f}% of samples")
 ax[1].legend(frameon=False, fontsize=6.5, loc="upper right")
 df = sob["DIFF"].sort_values("ST")
 yy = np.arange(len(df))

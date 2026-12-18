@@ -119,7 +119,7 @@ lo_ax, mx = 0.4, 15
 xx = np.array([lo_ax, mx])
 ax[1].plot(xx, xx, color=C["grey"], lw=0.7)
 ax[1].plot(xx, 1.76 * xx, color=C["grey"], lw=0.7, ls="--")
-ax[1].text(2.7, 6.0, "×1.76\n(field-anchored)", fontsize=6, color=C["grey"], ha="right", va="center")
+ax[1].text(2.7, 6.0, "×1.76\n(survey-anchored)", fontsize=6, color=C["grey"], ha="right", va="center")
 ax[1].text(7.2, 5.6, "1:1", fontsize=6, color=C["grey"], ha="left")
 for _, r in res.iterrows():
     ec = col[r["mode"]]

@@ -217,7 +217,7 @@ out["operating_intensity"] = op
 
 # ------------------------------------------------------------------ (g) economics
 pr = []
-for p in (12000, 16000, 22000, 32000, 40000):
+for p in (12000, 16000, 20000, 23000, 32000, 40000):
     row = dict(price_lfp=p)
     for f, tag in ((1.0, "nom"), (1.19, "bath"), (F_SURVEY, "svy")):
         row[f"be_{tag}_mo"] = be_det(dict(f_cal=f, f_cyc=f, price_lfp=p))
@@ -260,8 +260,8 @@ la_cost = E_LA_STD * BASE["price_la"]; lfp_cost = E_LFP_STD * BASE["price_lfp"] 
 def la_outlay(life_mo):
     c = np.zeros(months.size); c[0] += la_cost
     t = life_mo
-    while t <= months[-1]:
-        c[int(np.ceil(t))] += la_cost * (1 - BASE["scrap_la"]); t += life_mo
+    while t < months[-1]:          # a purchase at month 120 would serve year 11, outside the horizon
+        c[int(np.ceil(t))] += (la_cost - BASE["scrap_la"] * E_LA_STD); t += life_mo
     c[1:] += e_grid_la
     return np.cumsum(c)
 
@@ -275,7 +275,7 @@ def lfp_outlay(life_y, rate=None, n_loan=24):
         i = rate / 12; pay = lfp_cost * i / (1 - (1 + i) ** -n_loan)
         c[1:n_loan + 1] += pay
     t = 12 * life_y
-    while t <= months[-1]:
+    while t < months[-1]:          # a purchase at month 120 would serve year 11, outside the horizon
         c[int(np.ceil(t))] += pack; t += 12 * life_y
     c[1:] += e_grid_lfp
     return np.cumsum(c)
@@ -297,7 +297,7 @@ for la_mo in (12, 18):
                          upfront_la=la_cost, monthly_loan=float(B[1] - B[0] - e_grid_lfp) if rate else 0.0,
                          crossover_month=crossover(A, B), saving_10y=float(A[-1] - B[-1])))
 print(pd.DataFrame(cash).round(0).to_string(index=False))
-la_month_equiv = {str(m): la_cost * (1 - BASE["scrap_la"]) / m + e_grid_la for m in (12, 18)}
+la_month_equiv = {str(m): (la_cost - BASE["scrap_la"] * E_LA_STD) / m + e_grid_la for m in (12, 18)}
 loan = {str(int(100 * rt)): dict(payment=lfp_cost * (rt / 12) / (1 - (1 + rt / 12) ** -24),
                                  interest=24 * lfp_cost * (rt / 12) / (1 - (1 + rt / 12) ** -24) - lfp_cost) for rt in (0.25, 0.40)}
 print("lead-acid monthly equivalent", la_month_equiv, "loan", loan, "LFP electricity", e_grid_lfp)
@@ -311,7 +311,7 @@ fig, (ax, bx) = plt.subplots(1, 2, figsize=(7.2, 3.1))
 x = Lg
 med = Bm; q25 = [r["be_mc_mo"]["q25"] for r in bmap]; q75 = [r["be_mc_mo"]["q75"] for r in bmap]
 l95 = [r["be_mc_mo"]["lo95"] for r in bmap]; h95 = [r["be_mc_mo"]["hi95"] for r in bmap]
-ax.axhspan(8, 18, color=C["red"], alpha=0.12, lw=0); ax.axhspan(18, 24, color=C["orange"], alpha=0.12, lw=0)
+ax.axhspan(12, 18, color=C["red"], alpha=0.12, lw=0); ax.axhspan(18, 24, color=C["orange"], alpha=0.12, lw=0)
 ax.fill_between(x, l95, h95, color=C["blue"], alpha=0.15, lw=0, label="95% interval")
 ax.fill_between(x, q25, q75, color=C["blue"], alpha=0.3, lw=0, label="interquartile")
 ax.plot(x, med, color=C["blue"], lw=1.6, label="median")
@@ -330,13 +330,14 @@ ax.text(L_bh * 1.08, 110, "780 FEC", fontsize=6.3, color=C["green"], rotation=90
 _bm = out["bharathamani"]
 ax.plot(_bm["mc_mult_lfp_life_y"]["median"], _bm["mc_mult"]["median"], "s", ms=3.5, color=C["green"])
 ax.annotate(f"e-rickshaw test (x{m_bh:.2f})", (_bm["mc_mult_lfp_life_y"]["median"], _bm["mc_mult"]["median"]),
-            xytext=(3, 3), textcoords="offset points", fontsize=6.3, color=C["green"])
-ax.text(0.14, 12, "reported 8-18", fontsize=6.3, ha="left", transform=ax.get_yaxis_transform())
+            xytext=(-4, 2), textcoords="offset points", fontsize=6.3, color=C["green"], ha="right")
+ax.text(0.03, 14.5, "flooded sets, reported 12-18", fontsize=6.3, ha="left", transform=ax.get_yaxis_transform())
+ax.text(0.03, 20.5, "sellers' claims to 24", fontsize=6.3, ha="left", transform=ax.get_yaxis_transform())
 ax.set_xscale("log"); ax.set_yscale("log")
 ax.set_xticks([0.5, 1, 2, 4, 8, 12]); ax.set_xticklabels(["0.5", "1", "2", "4", "8", "12"])
 ax.set_yticks([3, 6, 12, 24, 48, 96]); ax.set_yticklabels(["3", "6", "12", "24", "48", "96"])
 ax.set_xlim(0.45, 14); ax.set_ylim(2.5, 130)
-ax.set_xlabel("LFP pack life (years)"); ax.set_ylabel("Break-even lead-acid set life (months)")
+ax.set_xlabel("LFP pack life (years)"); ax.set_ylabel("Break-even flooded-set life (months)")
 ax.legend(fontsize=6.3, loc="lower right", frameon=False); ax.set_title("(a)", fontsize=8, loc="left")
 yrs = months / 12
 bx.plot(yrs, curves["la_12"] / 1000, color=C["red"], lw=1.4, label="lead-acid, 12-month sets")

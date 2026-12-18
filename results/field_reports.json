@@ -1,0 +1,54 @@
+{
+  "gautam2020": {
+    "E_lfp_kWh": 23.04,
+    "E_la_set_kWh": 17.28,
+    "price_lfp_npr": 900000.0,
+    "price_la_set_npr": 300000.0,
+    "price_lfp_per_kWh": 39062.5,
+    "price_la_per_kWh": 17361.11111111111,
+    "price_ratio_per_kWh": 2.25,
+    "paper_price_ratio_per_kWh": 2.2857142857142856,
+    "la_life_reported_mo": [
+      12,
+      18
+    ],
+    "la_two_set_life_mo": 19,
+    "lfp_in_service_since": "2017-01",
+    "thesis_date": "2020-01",
+    "lfp_max_service_at_thesis_mo": 36,
+    "lfp_life_assumed_mo": 72
+  },
+  "pureearth": {
+    "price_set_tk": 72000.0,
+    "set_kWh": 8.4,
+    "price_per_kWh": 8571.42857142857,
+    "life_mo": [
+      8,
+      11
+    ],
+    "price_per_kWh_vs_base": 0.9795918367346937,
+    "lfp_life_needed_det_y": {
+      "8": 1.6542245370370372,
+      "11": 2.3276067744259317
+    },
+    "ratio_mc_L3": {
+      "median": 2.4,
+      "lo95": 1.6421052631578947,
+      "hi95": 3.8048780487804876
+    },
+    "lfp_life_needed_mc_y": {
+      "8": 1.5999999999999999,
+      "11": 2.1999999999999997
+    }
+  },
+  "ramirezmeyers2023": {
+    "weibull_lambda": 0.6008,
+    "weibull_k": 6.741,
+    "service_years": 10,
+    "n_cells": 192,
+    "pic_p10": 0.4302770217016946,
+    "pic_median": 0.5690062371812153,
+    "pic_p90": 0.6799283532930073,
+    "share_below_80": 0.9989835703406027
+  }
+}

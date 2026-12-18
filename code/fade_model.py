@@ -39,3 +39,19 @@ def step_state(Q, k, dX, z):
     k = np.maximum(k, 1e-12)
     X_eq = np.where(Q > 0, (np.maximum(Q, 0) / k) ** (1 / z), 0.0)
     return k * (X_eq + dX) ** z
+
+
+def step_state_lin(Q, k, dX, z, X0):
+    """As step_state, but beyond the virtual time (or throughput) X0 the loss continues linearly at the slope it had
+    at X0 instead of decelerating as X^z (conservative extrapolation beyond the longest calibration test).
+    X0 = inf reproduces step_state exactly."""
+    X0 = np.broadcast_to(np.asarray(X0, float), np.shape(Q))
+    if np.all(np.isinf(X0)):
+        return step_state(Q, k, dX, z)
+    k = np.maximum(k, 1e-12)
+    Qm = np.maximum(Q, 0)
+    X0f = np.where(np.isinf(X0), 1e30, X0)
+    q0 = k * X0f ** z; slope = k * z * X0f ** (z - 1)
+    X_eq = np.where(Qm <= q0, (Qm / k) ** (1 / z), X0f + (Qm - q0) / slope)
+    X1 = X_eq + dX
+    return np.where(X1 <= X0f, k * X1 ** z, q0 + slope * (X1 - X0f))

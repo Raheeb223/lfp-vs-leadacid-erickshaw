@@ -243,7 +243,7 @@ APP = [
 THIS_APP = dict(key="", who="This study", year=2026, doi="", country="Bangladesh (Dhaka), e-rickshaw", chem="LFP vs lead-acid",
       life="Simulated from duty, climate and charging", sizing="Grid search (size, DoD limit), regret", charging="On arrival vs late night",
       degecon="Yes (LCOS, replacements)", unc="MC (N = 4000), Sobol, cell-quality cases", platform="Python + Simulink",
-      find="Break-even when the LFP pack lasts about 2$\\times$ the lead-acid set (95\\% range 0.9--3.7); against 8--18-month sets LFP must last 1.3--3~y; late-night charging +23\\% LFP life and $-$10\\% LCOS (12--14\\% life gain with SEI-based SOC dependence)",
+      find="Break-even by lead-acid set type: LFP must last about 2.3$\\times$ a flooded set (95\\% range 1.4--4.2; 2.3--3.5~y for 12--18-month sets), about 8$\\times$ a powder set and 1.3$\\times$ a branded set; late-night charging +23\\% LFP life and $-$9\\% LCOS in the model (12--14\\% life gain with SEI-based SOC dependence)",
       lim="Synthetic duty checked against one 72-min log; lead-acid not fitted; one calibration cell; break-even is model-derived", beyond="--", basis="--")
 
 EXCLUDED = [  # DOI verified on Crossref but abstract not retrievable -> no finding stated
@@ -343,8 +343,8 @@ with open(os.path.join(PAPER, "tab_lit_deg.tex"), "w", encoding="utf-8") as f:
         if r["chem"].startswith("Lead") and not lead_started:
             f.write("\\midrule\n\\multicolumn{5}{l}{\\textit{Lead-acid batteries}} \\\\\n"); lead_started = True
         b, e, h, fi = PLAIN[r["key"]]
-        f.write(f"{cite(r)} & {b} & {e} & {h} & {fi} \\\\\n")
-    f.write("\\midrule\n" + " & ".join(("\\textbf{This study}",) + THIS_PLAIN) + " \\\\\n")
+        f.write(f"{cite(r)} ({r['year']}) & {b} & {e} & {h} & {fi} \\\\\n")
+    f.write("\\midrule\n" + " & ".join(("\\textbf{This study} (2026)",) + THIS_PLAIN) + " \\\\\n")
     f.write("\\bottomrule\n\\end{tabular}\n\\end{table}\n")
 
 sel2 = ["rana2013", "lairenlakpam2017", "dhundhara2018", "hasan2020", "podder2021", "jin2024", "das2026", "agravatt2026", "hossain2026", "kheirkhah2026"]
@@ -356,7 +356,7 @@ with open(os.path.join(PAPER, "tab_lit_app.tex"), "w", encoding="utf-8") as f:
             "\\setlength{\\tabcolsep}{3pt}\n\\begin{tabular}{L{2.4cm}L{2.4cm}L{1.7cm}L{2.0cm}L{1.6cm}L{5.0cm}}\n\\toprule\n"
             "Study & Setting & Chemistry & Battery life & Charging & Main finding \\\\\n\\midrule\n")
     for r in rows + [THIS_APP]:
-        f.write(("\\midrule\n" if r is THIS_APP else "") + f"{cite(r)} & {r['country']} & {r['chem']} & {r['life']} & {r['charging']} & {r['find']} \\\\\n")
+        f.write(("\\midrule\n" if r is THIS_APP else "") + f"{cite(r)} ({r['year']}) & {r['country']} & {r['chem']} & {r['life']} & {r['charging']} & {r['find']} \\\\\n")
     f.write("\\bottomrule\n\\end{tabular}\n\\end{table}\n")
 
 # full supplementary tables: each split into (a) classification and (b) findings, so that no table needs 14 columns -----

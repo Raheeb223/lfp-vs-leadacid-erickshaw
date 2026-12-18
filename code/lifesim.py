@@ -1,4 +1,4 @@
-﻿"""Vectorised long-horizon ageing and cost simulator for e-rickshaw batteries (LFP and lead-acid).
+"""Vectorised long-horizon ageing and cost simulator for e-rickshaw batteries (LFP and lead-acid).
 
 All inputs may be scalars or arrays of length N (one value per scenario / Monte Carlo sample).
 Time step: one week (7 identical days), horizon for life: 15 years, cost horizon: 10 years.
@@ -18,8 +18,12 @@ P_CAL0 = np.array(_fit["p_cal"]); P_CYC0 = np.array(_fit["p_cyc"])
 
 BASE = dict(
     E_day=3.54, km_day=104.0, dT_amb=0.0,
-    price_lfp=22000.0, price_la=12000.0, tariff=11.36, r=0.12, eta_charger=0.90,
-    charger_lfp=6000.0, scrap_la=0.10, f_cal=1.0, f_cyc=1.0,
+    # prices (review 7, re-centred on the evidence): LFP 20,000 Tk/kWh = middle of three retail listings (16,600-22,900);
+    # lead-acid 8,750 Tk/kWh = middle of the flooded ("water") set prices reported in Dhaka (Tk 45,000-60,000 per
+    # 6 kWh set); LFP charger Tk 7,200 (retail listing Tk 7,190); lead-acid scrap credit in Tk per kWh of set
+    # (absolute, not a fraction of price): Tk 80/kg x 26 kg/kWh (12 V 100 Ah deep-cycle battery of 31.2 kg, Canbat CDC100-12 datasheet) = 2,080 Tk/kWh
+    price_lfp=20000.0, price_la=8750.0, tariff=11.36, r=0.12, eta_charger=0.90,
+    charger_lfp=7200.0, scrap_la=2080.0, f_cal=1.0, f_cyc=1.0,
     # lead-acid: T2 = 25 K is the median doubling interval measured on the MIT batteries (s05c: 12-34 K)
     N100=400.0, k_la=1.0, T2_la=25.0, eta_la=0.78, u_la=0.90, eta_dis_la=0.92, c_rate_ch_lfp=0.2,
     # operating days per week (7 = every day of the year); upper SOC bound of the LFP pack (1 = full charge);
@@ -31,6 +35,19 @@ BASE = dict(
     # dT_solar - peak extra battery temperature from sun on the enclosure, 07:00-18:00, half-sine (K)
     # cap_true - real capacity as a fraction of the labelled capacity (relabelled cells); cost uses the label
     soc_mid=0.5, c_clip=0.2, dT_solar=0.0, cap_true=1.0,
+    # review-7 sensitivity options (defaults reproduce the base model exactly):
+    # mT_beta  - temperature-aware cell-quality multiplier: above 25 C every fade rate is scaled by
+    #            clip(1 + mT_beta*(T - 25), 0.2, 1) (fitted to the Sadil ratios 1.61 at 25 C and 0.86 at 45 C: -0.0233/K)
+    # salvage  - factor on the end-of-horizon residual value (1 = prorated value, 0 = no residual value)
+    mT_beta=0.0, salvage=1.0,
+    # review-8 sensitivity options (defaults reproduce the base model exactly): pack-level resistance
+    # eta_dis_lfp - discharge efficiency of the LFP pack (ECM), eta_rt_lfp - round-trip efficiency (ECM),
+    # dTop_f      - factor on the operating temperature rise (e.g. higher pack resistance)
+    eta_dis_lfp=0.985, eta_rt_lfp=0.975, dTop_f=1.0,
+    # extrapolation options (defaults reproduce the base model exactly): beyond x0_cal hours of virtual calendar time
+    # or x0_cyc full equivalent cycles the loss continues linearly at its slope there (s22: conservative extrapolation
+    # beyond the longest TUM tests, 21,241 h and about 10,600 FEC)
+    x0_cal=np.inf, x0_cyc=np.inf,
 )
 SOLAR = np.where((H >= 7) & (H < 18), np.sin(np.pi * (H - 7) / 11), 0.0)   # daytime solar heating shape, peak 1
 E_LFP_STD = 5.12     # 16S 100 Ah LFP pack (kWh)
@@ -72,10 +89,10 @@ def sim_lfp(E_nom, dod_max, strategy, n=None, p_cal=None, p_cyc=None, record=Fal
     days = P["days"]
     pc = np.broadcast_to(P_CAL0 if p_cal is None else p_cal, (n, 5)).T
     py = np.broadcast_to(P_CYC0 if p_cyc is None else p_cyc, (n, 5)).T
-    E_req = P["E_day"] / 0.985                       # energy drawn from the OCV source (ECM discharge losses)
-    eta_rt = 0.975                                   # pack round-trip efficiency from the ECM (step 4)
+    E_req = P["E_day"] / P["eta_dis_lfp"]                      # energy drawn from the OCV source (ECM discharge losses)
+    eta_rt = P["eta_rt_lfp"]                          # pack round-trip efficiency from the ECM (step 4)
     E_grid = P["E_day"] / (eta_rt * P["eta_charger"])
-    dT_op = 4.3 * (4.0 / E_nom) ** 0.7               # operating temperature rise fitted to step-4 results
+    dT_op = P["dTop_f"] * 4.3 * (4.0 / E_nom) ** 0.7              # operating temperature rise fitted to step-4 results
     Qc = np.zeros(n); Qy = np.zeros(n)
     cost = P["price_lfp"] * E_lab + P["charger_lfp"]
     energy_pv = np.zeros(n); n_repl = np.zeros(n); first_life = np.full(n, np.nan)
@@ -131,26 +148,30 @@ def sim_lfp(E_nom, dod_max, strategy, n=None, p_cal=None, p_cyc=None, record=Fal
         charging = np.where(st == 2, charging2, np.where(st == 3, charging3, charging01))
         Tb = Tamb + dT_op[:, None] * (DRIVE[None, :] | charging) + P["dT_solar"][:, None] * SOLAR[None, :]
         # day-averaged calendar stress factor (Arrhenius x SOC term), hourly resolution
+        def gT(T_):                                    # temperature-aware multiplier (1 unless mT_beta != 0)
+            T_ = np.asarray(T_, float); b = P["mT_beta"].reshape((-1,) + (1,) * (T_.ndim - 1))
+            return np.where(T_ > 25, np.clip(1 + b * (T_ - 25), 0.2, 1.0), 1.0)
         def kcal(Tb_, soc_):
             return (np.exp(pc[0])[:, None] * np.exp(-pc[1][:, None] / fm.R_GAS * (1 / (Tb_ + 273.15) - 1 / fm.T_REF))
-                    * ((1 + pc[2][:, None] * np.clip(soc_, 0, 1) ** pc[3][:, None]) if soc_fn is None else soc_fn(np.clip(soc_, 0, 1)))).mean(1)
+                    * ((1 + pc[2][:, None] * np.clip(soc_, 0, 1) ** pc[3][:, None]) if soc_fn is None else soc_fn(np.clip(soc_, 0, 1)))
+                    * gT(Tb_)).mean(1)
         kc = kcal(Tb, soc)
         if np.any(days < 7):
             # rest days: the pack stands charged (at soc_max) at ambient temperature
             kc_idle = kcal(Tamb, np.broadcast_to(smax[:, None], (n, 24)))
             kc = (days * kc + (7 - days) * kc_idle) / 7
-        Qc = fm.step_state(Qc, kc * P["f_cal"], 7 * 24.0, pc[4])
+        Qc = fm.step_state_lin(Qc, kc * P["f_cal"], 7 * 24.0, pc[4], P["x0_cal"])
         T_op = (Tb * DRIVE[None, :]).sum(1) / DRIVE.sum()
         Cm = np.maximum(0.5 * (c + P["E_day"] / 8 / E_nom), P["c_clip"])  # clipped to calibration range by default
-        ky = np.exp(py[0]) * np.exp(-py[1] / fm.R_GAS * (1 / (T_op + 273.15) - 1 / fm.T_REF)) * np.clip(1 + py[2] * (dod - 0.8), 1e-3, None) * np.exp(py[3] * (Cm - 1))
-        Qy = fm.step_state(Qy, ky * P["f_cyc"], days * dod, py[4])
+        ky = np.exp(py[0]) * np.exp(-py[1] / fm.R_GAS * (1 / (T_op + 273.15) - 1 / fm.T_REF)) * np.clip(1 + py[2] * (dod - 0.8), 1e-3, None) * np.exp(py[3] * (Cm - 1)) * gT(T_op)
+        Qy = fm.step_state_lin(Qy, ky * P["f_cyc"], days * dod, py[4], P["x0_cyc"])
         if w < WEEKS_COST:
             dfac = disc(w, P["r"])
             cost = cost + days * E_grid * P["tariff"] * dfac
             energy_pv += days * P["E_day"] * dfac
         if w == WEEKS_COST - 1:
             soh_h = 1 - Qc - Qy
-            salvage = np.clip((soh_h - 0.8) / 0.2, 0, 1) * P["price_lfp"] * E_lab * disc(WEEKS_COST, P["r"])
+            salvage = P["salvage"] * np.clip((soh_h - 0.8) / 0.2, 0, 1) * P["price_lfp"] * E_lab * disc(WEEKS_COST, P["r"])
             cost = cost - salvage
         if record:
             traj.append(1 - Qc - Qy)
@@ -179,7 +200,7 @@ def sim_la(E_nom, n=None, record=False, **kw):
         if eol.any():
             first_life = np.where(eol & np.isnan(first_life), w / 52, first_life)
             if w < WEEKS_COST:
-                cost = cost + eol * P["price_la"] * E_nom * (1 - P["scrap_la"]) * disc(w, P["r"])
+                cost = cost + eol * np.maximum(P["price_la"] - P["scrap_la"], 0.0) * E_nom * disc(w, P["r"])
                 n_repl += eol
             D = np.where(eol, 0, D)
             soh = 1 - 0.2 * D
@@ -193,7 +214,7 @@ def sim_la(E_nom, n=None, record=False, **kw):
             cost = cost + P["days"] * E_grid * P["tariff"] * dfac
             energy_pv += P["days"] * P["E_day"] * dfac
         if w == WEEKS_COST - 1:
-            cost = cost - np.clip(1 - D, 0, 1) * P["price_la"] * E_nom * disc(WEEKS_COST, P["r"])
+            cost = cost - P["salvage"] * np.clip(1 - D, 0, 1) * P["price_la"] * E_nom * disc(WEEKS_COST, P["r"])
         if record:
             traj.append(1 - 0.2 * D)
     lcos = cost / energy_pv
